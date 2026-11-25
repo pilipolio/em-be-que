@@ -133,7 +133,7 @@
 <script>
   const PAIRS = 12;
   const MISMATCH_DELAY = 1200;
-  const PREVIEWS_WHILE_OPEN = 2; // the open card turns back on the 2nd card listened to
+  const PREVIEWS_WHILE_OPEN = 3; // with one card open, the 3rd card listened to turns over at once
   const voiced = __ANIMALS__.filter((animal) => animal.voice);
   const sounds = new Map(voiced.map((animal) => {
     const audio = new Audio("anki/" + animal.audio);
@@ -235,20 +235,26 @@
       return;
     }
     if (mismatch) turnBack();
-    if (selected !== card) {
-      select(card);
-      say(card.animal);
-      if (opened.length === 1 && ++previews >= PREVIEWS_WHILE_OPEN) turnBack();
+    if (selected === card) {
+      reveal(card);
       return;
     }
+    say(card.animal);
+    if (opened.length === 1 && ++previews >= PREVIEWS_WHILE_OPEN) reveal(card);
+    else select(card);
+  }
+
+  function reveal(card) {
     select(null);
     card.state = "open";
     card.button.classList.add("open");
     describe(card);
     opened.push(card);
-    previews = 0;
     flips++;
-    if (opened.length < 2) return;
+    if (opened.length < 2) {
+      previews = 0;
+      return;
+    }
     const [first, second] = opened;
     if (first.animal.id === second.animal.id) {
       opened = [];
