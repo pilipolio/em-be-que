@@ -48,7 +48,6 @@
   .tile.playing { border-color: var(--red); outline: 3px solid var(--red); transform: scale(1.03); }
   @media (prefers-reduced-motion: reduce) { .tile.playing { transform: none; } }
   button:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
-  .tile .by { font-size: 0.75rem; color: var(--muted); }
 
   /* Review mode (#review): choose the take of a family recording and move its start and end. */
   .review {
@@ -79,6 +78,7 @@
     <h1>L'imagier des animaux</h1>
     <nav>
       <a href="animaux.html">Le jeu</a>
+      <a href="memoire.html">Le memory</a>
       <a href="index.html">La chanson</a>
     </nav>
   </header>
@@ -129,12 +129,6 @@
     french.lang = "fr";
     french.textContent = animal.fr;
     button.append(image, vietnamese, french);
-    if (animal.voice) {
-      const by = document.createElement("span");
-      by.className = "by";
-      by.textContent = "voix : " + animal.audio_source;
-      button.append(by);
-    }
     button.addEventListener("click", () => {
       if (reviewMode() && animal.voice) select(animal, button);
       else play(animal, button);

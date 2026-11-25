@@ -1,4 +1,5 @@
-"""Build dist/index.html (the song), dist/animaux.html (the animal game) and dist/imagier.html (all animals).
+"""Build dist/index.html (the song), dist/animaux.html (the animal game) and dist/imagier.html (all animals),
+dist/memoire.html (memory game with the family voices).
 
 The song audio goes into the page as a data URI. The images stay as files in dist/img.
 The animal pages read anki/animal.json; its pictures and sounds stay as files in dist/anki.
@@ -41,7 +42,7 @@ def main() -> None:
     animals = json.loads((ROOT / "anki" / "animal.json").read_text())
     shutil.copytree(ROOT / "assets" / "anki", DIST / "anki", dirs_exist_ok=True)
     shutil.copytree(ROOT / "assets" / "voice", DIST / "voice", dirs_exist_ok=True)
-    for name in ("animaux.html", "imagier.html"):
+    for name in ("animaux.html", "imagier.html", "memoire.html"):
         page = (ROOT / "src" / name).read_text()
         write(page.replace("__ANIMALS__", json.dumps(animals, ensure_ascii=False)), name)
 

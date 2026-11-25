@@ -1,0 +1,293 @@
+<meta charset="utf-8">
+<title>Le memory des animaux</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>
+  /* Memory game by ear: the first tap on a card says its animal, a second tap on the same card turns it over. */
+  :root {
+    color-scheme: light;
+    --paper: #f5eedc;
+    --paper-deep: #eadfc4;
+    --ink: #221c18;
+    --muted: #6d6152;
+    --line: #c9ba98;
+    --red: #c0392b;
+    --green: #2f6b4f;
+    --font: "Be Vietnam Pro", system-ui, -apple-system, "Helvetica Neue", sans-serif;
+  }
+  [hidden] { display: none !important; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font);
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 12px;
+    box-sizing: border-box;
+  }
+  .page { height: 100%; max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; }
+  header h1 { margin: 0; font-size: 1.5rem; font-weight: 700; color: var(--red); }
+  header nav { display: flex; gap: 16px; font-size: 0.95rem; }
+  header a { color: var(--muted); }
+  .status { margin: 0; display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 0.95rem; }
+  .status span:last-child { white-space: nowrap; }
+  .status strong { color: var(--ink); font-variant-numeric: tabular-nums; }
+
+  .board {
+    flex: 1; min-height: 0;
+    display: grid; gap: 8px;
+    grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(0, 1fr));
+  }
+  @media (max-aspect-ratio: 1/1) {
+    .board { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(6, minmax(0, 1fr)); }
+  }
+  .card {
+    min-width: 0; min-height: 0; padding: 0; border: 0; background: none;
+    perspective: 800px; cursor: pointer; touch-action: manipulation; border-radius: 10px;
+  }
+  .card .inner {
+    display: block; position: relative; width: 100%; height: 100%;
+    transform-style: preserve-3d; transition: transform 350ms ease;
+  }
+  .card.open .inner, .card.found .inner { transform: rotateY(180deg); }
+  .card .face {
+    position: absolute; inset: 0; box-sizing: border-box;
+    backface-visibility: hidden; -webkit-backface-visibility: hidden;
+    border: 1px solid var(--line); border-radius: 10px;
+  }
+  .card .back { display: grid; place-items: center; background: var(--paper-deep); }
+  .card .back svg { width: 46%; max-height: 70%; color: var(--red); opacity: 0.8; }
+  .card .front {
+    transform: rotateY(180deg); background: #fff; padding: 4px 4px 2px;
+    display: flex; flex-direction: column; gap: 2px;
+  }
+  .card .front img { flex: 1; min-height: 0; width: 100%; object-fit: contain; display: block; }
+  .card .front span {
+    font: 700 clamp(0.7rem, 1.6vmin, 0.95rem) var(--font); color: var(--ink);
+    line-height: 1.2; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .card.found .front { border-color: var(--green); outline: 3px solid var(--green); outline-offset: -3px; }
+  .card.selected .back { animation: listen 1.4s ease-in-out infinite; border-color: var(--red); }
+  @keyframes listen {
+    0%, 100% { box-shadow: 0 0 0 2px var(--red); }
+    50% { box-shadow: 0 0 0 6px rgb(192 57 43 / 0.35); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .card .inner { transition: none; }
+    .card.selected .back { animation: none; box-shadow: 0 0 0 4px var(--red); }
+  }
+  .card:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+
+  .end {
+    flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+    text-align: center;
+  }
+  .end h2 { margin: 0; font-size: 2.2rem; color: var(--red); }
+  .end p { margin: 0; font-size: 1.1rem; }
+  .big {
+    min-height: 56px; padding: 0 28px; border: 0; border-radius: 12px;
+    background: var(--red); color: var(--paper); font: 700 1.2rem var(--font); cursor: pointer;
+  }
+  .big:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+  .credit { margin: 0; font-size: 0.75rem; color: var(--muted); text-align: center; }
+  .credit a { color: inherit; }
+</style>
+
+<div class="page">
+  <header>
+    <h1>Le memory des animaux</h1>
+    <nav>
+      <a href="animaux.html">Le jeu</a>
+      <a href="imagier.html">L'imagier</a>
+      <a href="index.html">La chanson</a>
+    </nav>
+  </header>
+  <p class="status">
+    <span>Touche une carte pour l'écouter, touche-la encore pour la retourner.</span>
+    <span>Paires : <strong id="found">0 / 0</strong></span>
+  </p>
+  <div class="board" id="board" aria-label="Cartes"></div>
+  <section class="end" id="end" hidden>
+    <h2>Bravo !</h2>
+    <p id="score"></p>
+    <button class="big" id="again" type="button">Rejouer</button>
+  </section>
+  <p class="credit">Images : deck Anki <a href="https://ankiweb.net/shared/info/1119829676" target="_blank" rel="noopener">Bé Học Tiếng Anh</a>.</p>
+</div>
+
+<template id="motif">
+  <svg viewBox="0 0 100 100" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width="5">
+      <circle cx="50" cy="50" r="12"/>
+      <path d="M50 8 C62 24 62 34 50 38 C38 34 38 24 50 8Z"/>
+      <path d="M50 92 C62 76 62 66 50 62 C38 66 38 76 50 92Z"/>
+      <path d="M8 50 C24 38 34 38 38 50 C34 62 24 62 8 50Z"/>
+      <path d="M92 50 C76 38 66 38 62 50 C66 62 76 62 92 50Z"/>
+    </g>
+  </svg>
+</template>
+
+<script>
+  const PAIRS = 12;
+  const MISMATCH_DELAY = 1200;
+  const voiced = __ANIMALS__.filter((animal) => animal.voice);
+  const sounds = new Map(voiced.map((animal) => {
+    const audio = new Audio("anki/" + animal.audio);
+    audio.preload = "auto";
+    return [animal.id, audio];
+  }));
+  const board = document.getElementById("board");
+  let cards = [];
+  let selected = null;
+  let opened = [];
+  let mismatch = null;
+  let flips = 0;
+  let sound = null;
+
+  function shuffle(list) {
+    const copy = [...list];
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
+  function say(animal) {
+    sounds.forEach((audio) => audio.pause());
+    const audio = sounds.get(animal.id);
+    audio.currentTime = 0;
+    audio.play().catch(() => {});
+  }
+
+  // A soft low tone when two cards are not a pair.
+  function softTone() {
+    sound ??= new AudioContext();
+    const at = sound.currentTime;
+    const oscillator = sound.createOscillator();
+    const gain = sound.createGain();
+    oscillator.type = "sine";
+    oscillator.frequency.value = 220;
+    gain.gain.setValueAtTime(0.0001, at);
+    gain.gain.exponentialRampToValueAtTime(0.08, at + 0.03);
+    gain.gain.exponentialRampToValueAtTime(0.0001, at + 0.35);
+    oscillator.connect(gain).connect(sound.destination);
+    oscillator.start(at);
+    oscillator.stop(at + 0.4);
+  }
+
+  function makeCard(animal, index) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "card";
+    const inner = document.createElement("span");
+    inner.className = "inner";
+    const back = document.createElement("span");
+    back.className = "face back";
+    back.append(document.getElementById("motif").content.cloneNode(true));
+    const front = document.createElement("span");
+    front.className = "face front";
+    const image = document.createElement("img");
+    image.src = "anki/" + animal.thumbnail;
+    image.alt = "";
+    const label = document.createElement("span");
+    label.lang = "vi";
+    label.textContent = animal.vi;
+    front.append(image, label);
+    inner.append(back, front);
+    button.append(inner);
+    const card = { animal, button, state: "down", number: index + 1 };
+    button.addEventListener("click", () => touch(card));
+    describe(card);
+    return card;
+  }
+
+  function describe(card) {
+    const name = card.state === "down" ? "face cachée" : card.animal.vi + ", " + card.animal.fr;
+    card.button.setAttribute("aria-label", "Carte " + card.number + ", " + name);
+  }
+
+  function select(card) {
+    selected?.button.classList.remove("selected");
+    selected = card;
+    card?.button.classList.add("selected");
+  }
+
+  function turnBack() {
+    clearTimeout(mismatch);
+    mismatch = null;
+    opened.forEach((card) => {
+      card.state = "down";
+      card.button.classList.remove("open");
+      describe(card);
+    });
+    opened = [];
+  }
+
+  function touch(card) {
+    if (card.state !== "down") {
+      say(card.animal);
+      return;
+    }
+    if (mismatch) turnBack();
+    if (selected !== card) {
+      select(card);
+      say(card.animal);
+      return;
+    }
+    select(null);
+    card.state = "open";
+    card.button.classList.add("open");
+    describe(card);
+    opened.push(card);
+    flips++;
+    if (opened.length < 2) return;
+    const [first, second] = opened;
+    if (first.animal.id === second.animal.id) {
+      opened = [];
+      [first, second].forEach((pair) => {
+        pair.state = "found";
+        pair.button.classList.replace("open", "found");
+        describe(pair);
+      });
+      say(first.animal);
+      refresh();
+    } else {
+      setTimeout(softTone, 350);
+      mismatch = setTimeout(turnBack, MISMATCH_DELAY);
+    }
+  }
+
+  function refresh() {
+    const found = cards.filter((card) => card.state === "found").length / 2;
+    document.getElementById("found").textContent = found + " / " + cards.length / 2;
+    if (found < cards.length / 2) return;
+    setTimeout(() => {
+      board.hidden = true;
+      document.getElementById("end").hidden = false;
+      document.getElementById("score").textContent =
+        "Toutes les " + found + " paires trouvées en " + flips + " cartes retournées.";
+      document.getElementById("again").focus();
+    }, 1500);
+  }
+
+  function start() {
+    const animals = shuffle(voiced).slice(0, PAIRS);
+    cards = shuffle([...animals, ...animals]).map(makeCard);
+    selected = null;
+    opened = [];
+    flips = 0;
+    clearTimeout(mismatch);
+    mismatch = null;
+    board.replaceChildren(...cards.map((card) => card.button));
+    board.hidden = false;
+    document.getElementById("end").hidden = true;
+    refresh();
+  }
+
+  document.getElementById("again").addEventListener("click", start);
+  start();
+</script>
