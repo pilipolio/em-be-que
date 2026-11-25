@@ -133,6 +133,7 @@
 <script>
   const PAIRS = 12;
   const MISMATCH_DELAY = 1200;
+  const PREVIEWS_WHILE_OPEN = 2; // the open card turns back on the 2nd card listened to
   const voiced = __ANIMALS__.filter((animal) => animal.voice);
   const sounds = new Map(voiced.map((animal) => {
     const audio = new Audio("anki/" + animal.audio);
@@ -145,6 +146,7 @@
   let opened = [];
   let mismatch = null;
   let flips = 0;
+  let previews = 0;
   let sound = null;
 
   function shuffle(list) {
@@ -236,6 +238,7 @@
     if (selected !== card) {
       select(card);
       say(card.animal);
+      if (opened.length === 1 && ++previews >= PREVIEWS_WHILE_OPEN) turnBack();
       return;
     }
     select(null);
@@ -243,6 +246,7 @@
     card.button.classList.add("open");
     describe(card);
     opened.push(card);
+    previews = 0;
     flips++;
     if (opened.length < 2) return;
     const [first, second] = opened;
