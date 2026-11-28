@@ -1,0 +1,2412 @@
+{
+ "title": "Chú nhím Hạt Dẻ",
+ "title_fr": "Noisette, le petit hérisson",
+ "audio": "story/hat-de.mp3",
+ "speakers": {
+  "conteuse": {
+   "vi": "Bà kể",
+   "fr": "la conteuse"
+  },
+  "hat-de": {
+   "vi": "Hạt Dẻ",
+   "fr": "Noisette",
+   "image": "story/img/herisson.jpg"
+  },
+  "soc": {
+   "vi": "Chú sóc",
+   "fr": "l'écureuil",
+   "image": "anki/img/1740155464694.jpg"
+  },
+  "chuot": {
+   "vi": "Cô bé chuột",
+   "fr": "la souris",
+   "image": "story/img/souris.jpg"
+  },
+  "tho": {
+   "vi": "Chú thỏ",
+   "fr": "le lapin",
+   "image": "anki/img/1739959104671.jpg"
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "title_fr": "Noisette, le petit hérisson",
+   "pictures": [
+    "story/img/herisson.jpg"
+   ],
+   "end": 16.65
+  },
+  {
+   "start": 16.65,
+   "title_fr": "Les câlins des autres",
+   "pictures": [
+    "anki/img/1740155464694.jpg",
+    "anki/img/1740220567961.jpg",
+    "anki/img/1739959104671.jpg"
+   ],
+   "end": 26.0
+  },
+  {
+   "start": 26.0,
+   "title_fr": "L'écureuil",
+   "pictures": [
+    "story/img/herisson.jpg",
+    "anki/img/1740155464694.jpg"
+   ],
+   "end": 48.7
+  },
+  {
+   "start": 48.7,
+   "title_fr": "La petite souris",
+   "pictures": [
+    "story/img/herisson.jpg",
+    "story/img/souris.jpg"
+   ],
+   "end": 65.0
+  },
+  {
+   "start": 65.0,
+   "title_fr": "Seul devant sa maison",
+   "pictures": [
+    "story/img/herisson.jpg"
+   ],
+   "end": 81.7
+  },
+  {
+   "start": 81.7,
+   "title_fr": "Le lapin blanc",
+   "pictures": [
+    "anki/img/1739959104671.jpg",
+    "story/img/herisson.jpg"
+   ],
+   "end": 96.0
+  },
+  {
+   "start": 96.0,
+   "title_fr": "Une idée",
+   "pictures": [
+    "anki/img/1739959104671.jpg"
+   ],
+   "end": 113.5
+  },
+  {
+   "start": 113.5,
+   "title_fr": "Le câlin",
+   "pictures": [
+    "story/img/titre.jpg"
+   ],
+   "end": 135.2
+  },
+  {
+   "start": 135.2,
+   "title_fr": "Ce que dit le lapin",
+   "pictures": [
+    "story/img/titre.jpg"
+   ],
+   "end": 147.5
+  },
+  {
+   "start": 147.5,
+   "title_fr": "Ce que Noisette a compris",
+   "pictures": [
+    "story/img/titre.jpg"
+   ],
+   "end": 164.3
+  }
+ ],
+ "sentences": [
+  {
+   "scene": 0,
+   "speaker": "conteuse",
+   "vi": "Ngày xưa ngày xưa, trong một khu rừng xinh đẹp,",
+   "fr": "Il était une fois, dans une jolie forêt,",
+   "words": [
+    {
+     "vi": "Ngày xưa",
+     "fr": "autrefois (« il était une fois »)",
+     "start": 1.28,
+     "end": 1.78
+    },
+    {
+     "vi": "ngày xưa,",
+     "fr": "autrefois (« il était une fois »)",
+     "start": 1.78,
+     "end": 2.43
+    },
+    {
+     "vi": "trong",
+     "fr": "dans",
+     "start": 2.54,
+     "end": 2.72
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 2.72,
+     "end": 2.9
+    },
+    {
+     "vi": "khu rừng",
+     "fr": "la forêt",
+     "start": 2.9,
+     "end": 3.38
+    },
+    {
+     "vi": "xinh đẹp,",
+     "fr": "joli",
+     "start": 3.4,
+     "end": 3.9
+    }
+   ],
+   "start": 1.13,
+   "end": 3.9
+  },
+  {
+   "scene": 0,
+   "speaker": "conteuse",
+   "vi": "có một cậu nhím tên là Hạt Dẻ.",
+   "fr": "un petit hérisson qui s'appelait Noisette.",
+   "words": [
+    {
+     "vi": "có",
+     "fr": "il y a, avoir",
+     "start": 4.72,
+     "end": 4.84
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 4.84,
+     "end": 5.0
+    },
+    {
+     "vi": "cậu",
+     "fr": "un petit",
+     "start": 5.02,
+     "end": 5.26
+    },
+    {
+     "vi": "nhím",
+     "fr": "hérisson",
+     "image": "story/img/herisson.jpg",
+     "start": 5.26,
+     "end": 5.63
+    },
+    {
+     "vi": "tên là",
+     "fr": "s'appeler",
+     "start": 5.76,
+     "end": 6.14
+    },
+    {
+     "vi": "Hạt Dẻ.",
+     "fr": "Noisette (la châtaigne)",
+     "image": "story/img/herisson.jpg",
+     "start": 6.14,
+     "end": 6.59
+    }
+   ],
+   "start": 4.57,
+   "end": 6.59
+  },
+  {
+   "scene": 0,
+   "speaker": "conteuse",
+   "vi": "Hạt Dẻ rất đáng yêu, luôn sẵn lòng giúp đỡ mọi người.",
+   "fr": "Noisette était adorable, toujours prêt à aider tout le monde.",
+   "words": [
+    {
+     "vi": "Hạt Dẻ",
+     "fr": "Noisette (la châtaigne)",
+     "image": "story/img/herisson.jpg",
+     "start": 7.84,
+     "end": 8.32
+    },
+    {
+     "vi": "rất",
+     "fr": "très",
+     "start": 8.32,
+     "end": 8.57
+    },
+    {
+     "vi": "đáng yêu,",
+     "fr": "adorable",
+     "start": 8.57,
+     "end": 9.73
+    },
+    {
+     "vi": "luôn",
+     "fr": "toujours",
+     "start": 9.73,
+     "end": 9.94
+    },
+    {
+     "vi": "sẵn lòng",
+     "fr": "prêt à, de bon cœur",
+     "start": 9.95,
+     "end": 10.41
+    },
+    {
+     "vi": "giúp đỡ",
+     "fr": "aider",
+     "start": 10.41,
+     "end": 10.85
+    },
+    {
+     "vi": "mọi người.",
+     "fr": "tout le monde",
+     "start": 10.85,
+     "end": 11.35
+    }
+   ],
+   "start": 7.69,
+   "end": 11.35
+  },
+  {
+   "scene": 0,
+   "speaker": "conteuse",
+   "vi": "Nhưng cậu có một vấn đề nhỏ.",
+   "fr": "Mais il avait un petit problème.",
+   "words": [
+    {
+     "vi": "Nhưng",
+     "fr": "mais",
+     "start": 12.31,
+     "end": 12.57
+    },
+    {
+     "vi": "cậu",
+     "fr": "il, le petit",
+     "start": 12.57,
+     "end": 12.73
+    },
+    {
+     "vi": "có",
+     "fr": "il y a, avoir",
+     "start": 12.81,
+     "end": 12.95
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 12.95,
+     "end": 13.09
+    },
+    {
+     "vi": "vấn đề",
+     "fr": "un problème",
+     "start": 13.13,
+     "end": 13.57
+    },
+    {
+     "vi": "nhỏ.",
+     "fr": "petit",
+     "start": 13.57,
+     "end": 14.93
+    }
+   ],
+   "start": 12.16,
+   "end": 14.93
+  },
+  {
+   "scene": 0,
+   "speaker": "conteuse",
+   "vi": "Không ai muốn ôm cậu cả.",
+   "fr": "Personne ne voulait lui faire de câlin.",
+   "words": [
+    {
+     "vi": "Không",
+     "fr": "non, ne… pas",
+     "start": 14.93,
+     "end": 15.21
+    },
+    {
+     "vi": "ai",
+     "fr": "qui, quelqu'un",
+     "start": 15.21,
+     "end": 15.33
+    },
+    {
+     "vi": "muốn",
+     "fr": "vouloir",
+     "start": 15.33,
+     "end": 15.61
+    },
+    {
+     "vi": "ôm",
+     "fr": "faire un câlin, serrer dans ses bras",
+     "start": 15.61,
+     "end": 15.81
+    },
+    {
+     "vi": "cậu",
+     "fr": "il, le petit",
+     "start": 15.81,
+     "end": 16.0
+    },
+    {
+     "vi": "cả.",
+     "fr": "du tout, tout",
+     "start": 16.09,
+     "end": 16.27
+    }
+   ],
+   "start": 14.78,
+   "end": 16.27
+  },
+  {
+   "scene": 1,
+   "speaker": "conteuse",
+   "vi": "Mỗi buổi sáng, cậu nhìn những chú sóc ôm nhau,",
+   "fr": "Chaque matin, il regardait les écureuils se faire des câlins,",
+   "words": [
+    {
+     "vi": "Mỗi",
+     "fr": "chaque",
+     "start": 17.03,
+     "end": 17.27
+    },
+    {
+     "vi": "buổi sáng,",
+     "fr": "le matin",
+     "start": 17.27,
+     "end": 17.85
+    },
+    {
+     "vi": "cậu",
+     "fr": "il, le petit",
+     "start": 18.33,
+     "end": 18.51
+    },
+    {
+     "vi": "nhìn",
+     "fr": "regarder",
+     "start": 18.51,
+     "end": 18.81
+    },
+    {
+     "vi": "những",
+     "fr": "les (plusieurs)",
+     "start": 18.81,
+     "end": 18.98
+    },
+    {
+     "vi": "chú sóc",
+     "fr": "ami écureuil",
+     "image": "anki/img/1740155464694.jpg",
+     "start": 18.99,
+     "end": 19.57
+    },
+    {
+     "vi": "ôm",
+     "fr": "faire un câlin, serrer dans ses bras",
+     "start": 19.57,
+     "end": 19.79
+    },
+    {
+     "vi": "nhau,",
+     "fr": "l'un l'autre",
+     "start": 19.79,
+     "end": 20.14
+    }
+   ],
+   "start": 16.88,
+   "end": 20.14
+  },
+  {
+   "scene": 1,
+   "speaker": "conteuse",
+   "vi": "những chú cáo con nép vào lòng mẹ,",
+   "fr": "les renardeaux se blottir contre leur maman,",
+   "words": [
+    {
+     "vi": "những",
+     "fr": "les (plusieurs)",
+     "start": 20.67,
+     "end": 20.87
+    },
+    {
+     "vi": "chú cáo con",
+     "fr": "ami renardeau",
+     "image": "anki/img/1740220567961.jpg",
+     "start": 20.87,
+     "end": 21.78
+    },
+    {
+     "vi": "nép vào lòng mẹ,",
+     "fr": "se blottir contre sa maman",
+     "start": 21.78,
+     "end": 23.32
+    }
+   ],
+   "start": 20.52,
+   "end": 23.32
+  },
+  {
+   "scene": 1,
+   "speaker": "conteuse",
+   "vi": "và những chú thỏ ngủ sát bên nhau.",
+   "fr": "et les lapins dormir tout contre les uns les autres.",
+   "words": [
+    {
+     "vi": "và",
+     "fr": "et",
+     "start": 23.32,
+     "end": 23.48
+    },
+    {
+     "vi": "những",
+     "fr": "les (plusieurs)",
+     "start": 23.48,
+     "end": 23.68
+    },
+    {
+     "vi": "chú thỏ",
+     "fr": "ami lapin",
+     "image": "anki/img/1739959104671.jpg",
+     "start": 23.68,
+     "end": 24.22
+    },
+    {
+     "vi": "ngủ",
+     "fr": "dormir",
+     "start": 24.22,
+     "end": 24.6
+    },
+    {
+     "vi": "sát bên",
+     "fr": "tout contre",
+     "start": 24.6,
+     "end": 25.16
+    },
+    {
+     "vi": "nhau.",
+     "fr": "l'un l'autre",
+     "start": 25.16,
+     "end": 25.39
+    }
+   ],
+   "start": 23.17,
+   "end": 25.39
+  },
+  {
+   "scene": 2,
+   "speaker": "conteuse",
+   "vi": "Thế rồi, một ngày nọ, cậu quyết định thử vận may.",
+   "fr": "Alors, un jour, il décida de tenter sa chance.",
+   "words": [
+    {
+     "vi": "Thế rồi,",
+     "fr": "alors",
+     "start": 26.72,
+     "end": 27.31
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 27.62,
+     "end": 27.82
+    },
+    {
+     "vi": "ngày nọ,",
+     "fr": "un jour",
+     "start": 27.82,
+     "end": 28.27
+    },
+    {
+     "vi": "cậu",
+     "fr": "il, le petit",
+     "start": 28.9,
+     "end": 29.07
+    },
+    {
+     "vi": "quyết định",
+     "fr": "décider",
+     "start": 29.08,
+     "end": 29.51
+    },
+    {
+     "vi": "thử",
+     "fr": "essayer",
+     "start": 29.62,
+     "end": 29.89
+    },
+    {
+     "vi": "vận may.",
+     "fr": "la chance",
+     "start": 29.9,
+     "end": 30.36
+    }
+   ],
+   "start": 26.57,
+   "end": 30.36
+  },
+  {
+   "scene": 2,
+   "speaker": "conteuse",
+   "vi": "Cậu tiến lại gần một chú sóc, và rụt rè hỏi:",
+   "fr": "Il s'approcha d'un écureuil et demanda timidement :",
+   "words": [
+    {
+     "vi": "Cậu",
+     "fr": "il, le petit",
+     "start": 31.28,
+     "end": 31.43
+    },
+    {
+     "vi": "tiến lại gần",
+     "fr": "s'approcher",
+     "start": 31.48,
+     "end": 32.29
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 32.43,
+     "end": 32.58
+    },
+    {
+     "vi": "chú sóc,",
+     "fr": "ami écureuil",
+     "image": "anki/img/1740155464694.jpg",
+     "start": 32.63,
+     "end": 32.99
+    },
+    {
+     "vi": "và",
+     "fr": "et",
+     "start": 33.73,
+     "end": 33.86
+    },
+    {
+     "vi": "rụt rè",
+     "fr": "timidement",
+     "start": 33.87,
+     "end": 34.53
+    },
+    {
+     "vi": "hỏi:",
+     "fr": "demander",
+     "start": 34.53,
+     "end": 35.54
+    }
+   ],
+   "start": 31.13,
+   "end": 35.54
+  },
+  {
+   "scene": 2,
+   "speaker": "hat-de",
+   "vi": "Này, cậu có muốn ôm tôi một cái không?",
+   "fr": "Dis, tu veux bien me faire un câlin ?",
+   "words": [
+    {
+     "vi": "Này,",
+     "fr": "dis !",
+     "start": 35.55,
+     "end": 35.85
+    },
+    {
+     "vi": "cậu",
+     "fr": "tu",
+     "start": 37.03,
+     "end": 37.17
+    },
+    {
+     "vi": "có",
+     "fr": "il y a, avoir",
+     "start": 37.21,
+     "end": 37.35
+    },
+    {
+     "vi": "muốn",
+     "fr": "vouloir",
+     "start": 37.35,
+     "end": 37.63
+    },
+    {
+     "vi": "ôm",
+     "fr": "faire un câlin, serrer dans ses bras",
+     "start": 37.63,
+     "end": 37.9
+    },
+    {
+     "vi": "tôi",
+     "fr": "je, moi",
+     "start": 37.91,
+     "end": 38.11
+    },
+    {
+     "vi": "một cái",
+     "fr": "une fois (un câlin)",
+     "start": 38.11,
+     "end": 38.57
+    },
+    {
+     "vi": "không?",
+     "fr": "est-ce que… ?",
+     "start": 38.63,
+     "end": 38.9
+    }
+   ],
+   "start": 35.4,
+   "end": 38.9
+  },
+  {
+   "scene": 2,
+   "speaker": "conteuse",
+   "vi": "Chú sóc lập tức lùi lại.",
+   "fr": "L'écureuil recula aussitôt.",
+   "words": [
+    {
+     "vi": "Chú sóc",
+     "fr": "ami écureuil",
+     "image": "anki/img/1740155464694.jpg",
+     "start": 39.85,
+     "end": 40.27
+    },
+    {
+     "vi": "lập tức",
+     "fr": "aussitôt",
+     "start": 40.27,
+     "end": 40.78
+    },
+    {
+     "vi": "lùi lại.",
+     "fr": "reculer",
+     "start": 40.79,
+     "end": 41.89
+    }
+   ],
+   "start": 39.7,
+   "end": 41.89
+  },
+  {
+   "scene": 2,
+   "speaker": "soc",
+   "vi": "Ôi trời ơi, với tất cả đống gai nhọn của cậu,",
+   "fr": "Oh là là, avec tous tes piquants,",
+   "words": [
+    {
+     "vi": "Ôi trời ơi,",
+     "fr": "oh là là !",
+     "start": 41.89,
+     "end": 42.74
+    },
+    {
+     "vi": "với",
+     "fr": "avec",
+     "start": 43.36,
+     "end": 43.52
+    },
+    {
+     "vi": "tất cả",
+     "fr": "tout, tous",
+     "start": 43.52,
+     "end": 43.89
+    },
+    {
+     "vi": "đống",
+     "fr": "un tas",
+     "start": 43.9,
+     "end": 44.11
+    },
+    {
+     "vi": "gai nhọn",
+     "fr": "les piquants",
+     "start": 44.12,
+     "end": 44.65
+    },
+    {
+     "vi": "của",
+     "fr": "de (à qui)",
+     "start": 44.72,
+     "end": 44.84
+    },
+    {
+     "vi": "cậu,",
+     "fr": "toi",
+     "start": 44.96,
+     "end": 45.16
+    }
+   ],
+   "start": 41.74,
+   "end": 45.16
+  },
+  {
+   "scene": 2,
+   "speaker": "soc",
+   "vi": "cậu muốn biến tôi thành cái rổ à?",
+   "fr": "tu veux me transformer en passoire ?",
+   "words": [
+    {
+     "vi": "cậu",
+     "fr": "tu",
+     "start": 45.9,
+     "end": 46.06
+    },
+    {
+     "vi": "muốn",
+     "fr": "vouloir",
+     "start": 46.06,
+     "end": 46.29
+    },
+    {
+     "vi": "biến",
+     "fr": "transformer",
+     "start": 46.3,
+     "end": 46.6
+    },
+    {
+     "vi": "tôi",
+     "fr": "je, moi",
+     "start": 46.64,
+     "end": 46.9
+    },
+    {
+     "vi": "thành",
+     "fr": "en",
+     "start": 46.9,
+     "end": 47.17
+    },
+    {
+     "vi": "cái rổ",
+     "fr": "un panier troué, une passoire",
+     "start": 47.26,
+     "end": 47.92
+    },
+    {
+     "vi": "à?",
+     "fr": "hein ?",
+     "start": 47.92,
+     "end": 48.05
+    }
+   ],
+   "start": 45.75,
+   "end": 48.05
+  },
+  {
+   "scene": 3,
+   "speaker": "conteuse",
+   "vi": "Hạt Dẻ cúi đầu buồn bã.",
+   "fr": "Noisette baissa la tête, tout triste.",
+   "words": [
+    {
+     "vi": "Hạt Dẻ",
+     "fr": "Noisette (la châtaigne)",
+     "image": "story/img/herisson.jpg",
+     "start": 49.36,
+     "end": 49.88
+    },
+    {
+     "vi": "cúi đầu",
+     "fr": "baisser la tête",
+     "start": 49.96,
+     "end": 50.39
+    },
+    {
+     "vi": "buồn bã.",
+     "fr": "triste",
+     "start": 50.4,
+     "end": 50.88
+    }
+   ],
+   "start": 49.21,
+   "end": 50.88
+  },
+  {
+   "scene": 3,
+   "speaker": "conteuse",
+   "vi": "Đi thêm một đoạn nữa, cậu tình cờ gặp một chú chuột nhỏ.",
+   "fr": "Un peu plus loin, il rencontra par hasard une petite souris.",
+   "words": [
+    {
+     "vi": "Đi",
+     "fr": "aller, marcher",
+     "start": 51.7,
+     "end": 51.85
+    },
+    {
+     "vi": "thêm",
+     "fr": "encore un peu",
+     "start": 51.86,
+     "end": 52.02
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 52.02,
+     "end": 52.2
+    },
+    {
+     "vi": "đoạn",
+     "fr": "un bout de chemin",
+     "start": 52.2,
+     "end": 52.47
+    },
+    {
+     "vi": "nữa,",
+     "fr": "encore, plus",
+     "start": 52.48,
+     "end": 52.75
+    },
+    {
+     "vi": "cậu",
+     "fr": "il, le petit",
+     "start": 53.17,
+     "end": 53.31
+    },
+    {
+     "vi": "tình cờ",
+     "fr": "par hasard",
+     "start": 53.33,
+     "end": 53.7
+    },
+    {
+     "vi": "gặp",
+     "fr": "rencontrer",
+     "start": 53.71,
+     "end": 53.92
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 53.93,
+     "end": 54.07
+    },
+    {
+     "vi": "chú chuột",
+     "fr": "amie souris",
+     "image": "story/img/souris.jpg",
+     "start": 54.13,
+     "end": 54.63
+    },
+    {
+     "vi": "nhỏ.",
+     "fr": "petit",
+     "start": 54.63,
+     "end": 56.13
+    }
+   ],
+   "start": 51.55,
+   "end": 56.13
+  },
+  {
+   "scene": 3,
+   "speaker": "conteuse",
+   "vi": "Nhưng Hạt Dẻ chưa kịp nói gì, cô bé chuột đã kêu lên:",
+   "fr": "Mais avant que Noisette ait pu dire un mot, la petite souris s'écria :",
+   "words": [
+    {
+     "vi": "Nhưng",
+     "fr": "mais",
+     "start": 56.13,
+     "end": 56.45
+    },
+    {
+     "vi": "Hạt Dẻ",
+     "fr": "Noisette (la châtaigne)",
+     "image": "story/img/herisson.jpg",
+     "start": 56.71,
+     "end": 57.19
+    },
+    {
+     "vi": "chưa kịp",
+     "fr": "ne pas avoir le temps de",
+     "start": 57.23,
+     "end": 57.66
+    },
+    {
+     "vi": "nói",
+     "fr": "dire",
+     "start": 57.67,
+     "end": 57.88
+    },
+    {
+     "vi": "gì,",
+     "fr": "quoi, rien",
+     "start": 57.91,
+     "end": 58.16
+    },
+    {
+     "vi": "cô bé",
+     "fr": "la petite (fille)",
+     "start": 58.61,
+     "end": 58.96
+    },
+    {
+     "vi": "chuột",
+     "fr": "souris",
+     "image": "story/img/souris.jpg",
+     "start": 58.99,
+     "end": 59.23
+    },
+    {
+     "vi": "đã",
+     "fr": "(c'est passé)",
+     "start": 59.29,
+     "end": 59.39
+    },
+    {
+     "vi": "kêu lên:",
+     "fr": "s'écrier",
+     "start": 59.45,
+     "end": 59.89
+    }
+   ],
+   "start": 55.98,
+   "end": 59.89
+  },
+  {
+   "scene": 3,
+   "speaker": "chuot",
+   "vi": "Không, không, không, tôi muốn giữ nguyên bộ lông của tôi.",
+   "fr": "Non, non, non, je veux garder mon pelage en entier !",
+   "words": [
+    {
+     "vi": "Không,",
+     "fr": "non, ne… pas",
+     "start": 60.85,
+     "end": 61.17
+    },
+    {
+     "vi": "không,",
+     "fr": "non, ne… pas",
+     "start": 61.18,
+     "end": 61.52
+    },
+    {
+     "vi": "không,",
+     "fr": "non, ne… pas",
+     "start": 61.52,
+     "end": 61.81
+    },
+    {
+     "vi": "tôi",
+     "fr": "je, moi",
+     "start": 62.34,
+     "end": 62.52
+    },
+    {
+     "vi": "muốn",
+     "fr": "vouloir",
+     "start": 62.52,
+     "end": 62.73
+    },
+    {
+     "vi": "giữ nguyên",
+     "fr": "garder tel quel",
+     "start": 62.74,
+     "end": 63.23
+    },
+    {
+     "vi": "bộ lông",
+     "fr": "le pelage",
+     "start": 63.24,
+     "end": 63.7
+    },
+    {
+     "vi": "của",
+     "fr": "de (à qui)",
+     "start": 63.7,
+     "end": 63.87
+    },
+    {
+     "vi": "tôi.",
+     "fr": "je, moi",
+     "start": 63.92,
+     "end": 64.15
+    }
+   ],
+   "start": 60.7,
+   "end": 64.15
+  },
+  {
+   "scene": 4,
+   "speaker": "conteuse",
+   "vi": "Chú nhím buồn bã trở về nhà với một trái tim nặng trĩu.",
+   "fr": "Le hérisson rentra chez lui, le cœur bien lourd.",
+   "words": [
+    {
+     "vi": "Chú nhím",
+     "fr": "ami hérisson",
+     "image": "story/img/herisson.jpg",
+     "start": 65.8,
+     "end": 66.29
+    },
+    {
+     "vi": "buồn bã",
+     "fr": "triste",
+     "start": 66.3,
+     "end": 66.85
+    },
+    {
+     "vi": "trở về",
+     "fr": "rentrer",
+     "start": 66.88,
+     "end": 67.23
+    },
+    {
+     "vi": "nhà",
+     "fr": "la maison",
+     "start": 67.24,
+     "end": 67.48
+    },
+    {
+     "vi": "với",
+     "fr": "avec",
+     "start": 67.48,
+     "end": 67.62
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 67.62,
+     "end": 67.79
+    },
+    {
+     "vi": "trái tim",
+     "fr": "le cœur",
+     "start": 67.84,
+     "end": 68.54
+    },
+    {
+     "vi": "nặng trĩu.",
+     "fr": "très lourd",
+     "start": 68.54,
+     "end": 69.25
+    }
+   ],
+   "start": 65.65,
+   "end": 69.25
+  },
+  {
+   "scene": 4,
+   "speaker": "conteuse",
+   "vi": "Ngồi trước ngôi nhà nhỏ của mình, cậu thì thầm:",
+   "fr": "Assis devant sa petite maison, il murmura :",
+   "words": [
+    {
+     "vi": "Ngồi",
+     "fr": "être assis",
+     "start": 70.45,
+     "end": 70.76
+    },
+    {
+     "vi": "trước",
+     "fr": "devant",
+     "start": 70.77,
+     "end": 70.95
+    },
+    {
+     "vi": "ngôi nhà",
+     "fr": "la maison",
+     "start": 70.99,
+     "end": 71.37
+    },
+    {
+     "vi": "nhỏ",
+     "fr": "petit",
+     "start": 71.37,
+     "end": 71.63
+    },
+    {
+     "vi": "của",
+     "fr": "de (à qui)",
+     "start": 71.69,
+     "end": 71.9
+    },
+    {
+     "vi": "mình,",
+     "fr": "lui",
+     "start": 71.91,
+     "end": 72.15
+    },
+    {
+     "vi": "cậu",
+     "fr": "il, le petit",
+     "start": 72.81,
+     "end": 72.97
+    },
+    {
+     "vi": "thì thầm:",
+     "fr": "murmurer",
+     "start": 73.01,
+     "end": 74.45
+    }
+   ],
+   "start": 70.3,
+   "end": 74.45
+  },
+  {
+   "scene": 4,
+   "speaker": "hat-de",
+   "vi": "Ước gì tôi có thể tháo bỏ đống gai nhọn này.",
+   "fr": "Si seulement je pouvais enlever tous ces piquants.",
+   "words": [
+    {
+     "vi": "Ước gì",
+     "fr": "si seulement",
+     "start": 74.45,
+     "end": 75.08
+    },
+    {
+     "vi": "tôi",
+     "fr": "je, moi",
+     "start": 75.23,
+     "end": 75.39
+    },
+    {
+     "vi": "có thể",
+     "fr": "pouvoir",
+     "start": 75.39,
+     "end": 75.7
+    },
+    {
+     "vi": "tháo bỏ",
+     "fr": "enlever",
+     "start": 75.71,
+     "end": 76.31
+    },
+    {
+     "vi": "đống",
+     "fr": "un tas",
+     "start": 76.31,
+     "end": 76.56
+    },
+    {
+     "vi": "gai nhọn",
+     "fr": "les piquants",
+     "start": 76.57,
+     "end": 77.12
+    },
+    {
+     "vi": "này.",
+     "fr": "ce, cette",
+     "start": 77.13,
+     "end": 77.34
+    }
+   ],
+   "start": 74.3,
+   "end": 77.34
+  },
+  {
+   "scene": 4,
+   "speaker": "hat-de",
+   "vi": "Có lẽ ai đó sẽ chịu ôm tôi vào lòng.",
+   "fr": "Peut-être que quelqu'un voudrait bien me serrer dans ses bras.",
+   "words": [
+    {
+     "vi": "Có lẽ",
+     "fr": "peut-être",
+     "start": 78.18,
+     "end": 79.14
+    },
+    {
+     "vi": "ai đó",
+     "fr": "quelqu'un",
+     "start": 79.14,
+     "end": 79.48
+    },
+    {
+     "vi": "sẽ",
+     "fr": "(plus tard, futur)",
+     "start": 79.48,
+     "end": 79.68
+    },
+    {
+     "vi": "chịu",
+     "fr": "bien vouloir",
+     "start": 79.68,
+     "end": 79.95
+    },
+    {
+     "vi": "ôm",
+     "fr": "faire un câlin, serrer dans ses bras",
+     "start": 79.96,
+     "end": 80.15
+    },
+    {
+     "vi": "tôi",
+     "fr": "je, moi",
+     "start": 80.16,
+     "end": 80.4
+    },
+    {
+     "vi": "vào lòng.",
+     "fr": "dans ses bras",
+     "start": 80.4,
+     "end": 80.83
+    }
+   ],
+   "start": 78.03,
+   "end": 80.83
+  },
+  {
+   "scene": 5,
+   "speaker": "conteuse",
+   "vi": "Đúng lúc đó, một chú thỏ trắng đã nghe thấy tất cả.",
+   "fr": "Juste à ce moment, un lapin blanc avait tout entendu.",
+   "words": [
+    {
+     "vi": "Đúng lúc đó,",
+     "fr": "juste à ce moment",
+     "start": 82.6,
+     "end": 83.36
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 83.82,
+     "end": 83.99
+    },
+    {
+     "vi": "chú thỏ",
+     "fr": "ami lapin",
+     "image": "anki/img/1739959104671.jpg",
+     "start": 84.0,
+     "end": 84.39
+    },
+    {
+     "vi": "trắng",
+     "fr": "blanc",
+     "start": 84.4,
+     "end": 84.84
+    },
+    {
+     "vi": "đã",
+     "fr": "(c'est passé)",
+     "start": 84.84,
+     "end": 84.94
+    },
+    {
+     "vi": "nghe thấy",
+     "fr": "entendre",
+     "start": 84.94,
+     "end": 85.41
+    },
+    {
+     "vi": "tất cả.",
+     "fr": "tout, tous",
+     "start": 85.43,
+     "end": 85.93
+    }
+   ],
+   "start": 82.45,
+   "end": 85.93
+  },
+  {
+   "scene": 5,
+   "speaker": "conteuse",
+   "vi": "Chú khẽ lại gần.",
+   "fr": "Il s'approcha doucement.",
+   "words": [
+    {
+     "vi": "Chú",
+     "fr": "il",
+     "start": 87.07,
+     "end": 87.3
+    },
+    {
+     "vi": "khẽ",
+     "fr": "doucement",
+     "start": 87.31,
+     "end": 87.54
+    },
+    {
+     "vi": "lại gần.",
+     "fr": "s'approcher",
+     "start": 87.55,
+     "end": 88.12
+    }
+   ],
+   "start": 86.92,
+   "end": 88.12
+  },
+  {
+   "scene": 5,
+   "speaker": "tho",
+   "vi": "Tại sao cậu lại muốn thay đổi?",
+   "fr": "Pourquoi veux-tu changer ?",
+   "words": [
+    {
+     "vi": "Tại sao",
+     "fr": "pourquoi",
+     "start": 88.93,
+     "end": 89.45
+    },
+    {
+     "vi": "cậu",
+     "fr": "tu",
+     "start": 89.49,
+     "end": 89.65
+    },
+    {
+     "vi": "lại",
+     "fr": "encore, donc",
+     "start": 89.65,
+     "end": 89.8
+    },
+    {
+     "vi": "muốn",
+     "fr": "vouloir",
+     "start": 89.81,
+     "end": 90.04
+    },
+    {
+     "vi": "thay đổi?",
+     "fr": "changer",
+     "start": 90.07,
+     "end": 90.62
+    }
+   ],
+   "start": 88.78,
+   "end": 90.62
+  },
+  {
+   "scene": 5,
+   "speaker": "conteuse",
+   "vi": "Chú thỏ hỏi.",
+   "fr": "demanda le lapin.",
+   "words": [
+    {
+     "vi": "Chú thỏ",
+     "fr": "ami lapin",
+     "image": "anki/img/1739959104671.jpg",
+     "start": 91.53,
+     "end": 91.99
+    },
+    {
+     "vi": "hỏi.",
+     "fr": "demander",
+     "start": 92.01,
+     "end": 93.29
+    }
+   ],
+   "start": 91.38,
+   "end": 93.29
+  },
+  {
+   "scene": 5,
+   "speaker": "hat-de",
+   "vi": "Vì chẳng ai muốn ôm tôi cả.",
+   "fr": "Parce que personne ne veut me faire de câlin.",
+   "words": [
+    {
+     "vi": "Vì",
+     "fr": "parce que",
+     "start": 93.3,
+     "end": 93.56
+    },
+    {
+     "vi": "chẳng ai",
+     "fr": "personne",
+     "start": 93.66,
+     "end": 94.13
+    },
+    {
+     "vi": "muốn",
+     "fr": "vouloir",
+     "start": 94.14,
+     "end": 94.4
+    },
+    {
+     "vi": "ôm",
+     "fr": "faire un câlin, serrer dans ses bras",
+     "start": 94.4,
+     "end": 94.62
+    },
+    {
+     "vi": "tôi",
+     "fr": "je, moi",
+     "start": 94.62,
+     "end": 94.84
+    },
+    {
+     "vi": "cả.",
+     "fr": "du tout, tout",
+     "start": 94.88,
+     "end": 95.09
+    }
+   ],
+   "start": 93.15,
+   "end": 95.09
+  },
+  {
+   "scene": 6,
+   "speaker": "conteuse",
+   "vi": "Chú thỏ suy nghĩ vài giây.",
+   "fr": "Le lapin réfléchit quelques secondes.",
+   "words": [
+    {
+     "vi": "Chú thỏ",
+     "fr": "ami lapin",
+     "image": "anki/img/1739959104671.jpg",
+     "start": 96.58,
+     "end": 97.07
+    },
+    {
+     "vi": "suy nghĩ",
+     "fr": "réfléchir",
+     "start": 97.08,
+     "end": 97.68
+    },
+    {
+     "vi": "vài",
+     "fr": "quelques",
+     "start": 97.68,
+     "end": 97.93
+    },
+    {
+     "vi": "giây.",
+     "fr": "une seconde",
+     "start": 97.94,
+     "end": 98.24
+    }
+   ],
+   "start": 96.43,
+   "end": 98.24
+  },
+  {
+   "scene": 6,
+   "speaker": "conteuse",
+   "vi": "Đôi tai của chú bỗng dựng đứng lên.",
+   "fr": "Soudain, ses oreilles se dressèrent.",
+   "words": [
+    {
+     "vi": "Đôi tai",
+     "fr": "les oreilles",
+     "start": 98.96,
+     "end": 99.4
+    },
+    {
+     "vi": "của",
+     "fr": "de (à qui)",
+     "start": 99.4,
+     "end": 99.57
+    },
+    {
+     "vi": "chú",
+     "fr": "lui",
+     "start": 99.58,
+     "end": 99.87
+    },
+    {
+     "vi": "bỗng",
+     "fr": "soudain",
+     "start": 99.88,
+     "end": 100.14
+    },
+    {
+     "vi": "dựng đứng lên.",
+     "fr": "se dresser",
+     "start": 100.14,
+     "end": 100.98
+    }
+   ],
+   "start": 98.81,
+   "end": 100.98
+  },
+  {
+   "scene": 6,
+   "speaker": "tho",
+   "vi": "Đợi tôi một chút, tôi có ý kiến này.",
+   "fr": "Attends-moi un peu, j'ai une idée.",
+   "words": [
+    {
+     "vi": "Đợi",
+     "fr": "attendre",
+     "start": 101.97,
+     "end": 102.19
+    },
+    {
+     "vi": "tôi",
+     "fr": "je, moi",
+     "start": 102.21,
+     "end": 102.39
+    },
+    {
+     "vi": "một chút,",
+     "fr": "un peu",
+     "start": 102.39,
+     "end": 102.83
+    },
+    {
+     "vi": "tôi",
+     "fr": "je, moi",
+     "start": 103.17,
+     "end": 103.32
+    },
+    {
+     "vi": "có",
+     "fr": "il y a, avoir",
+     "start": 103.33,
+     "end": 103.51
+    },
+    {
+     "vi": "ý kiến",
+     "fr": "une idée",
+     "start": 103.51,
+     "end": 103.93
+    },
+    {
+     "vi": "này.",
+     "fr": "voici",
+     "start": 103.93,
+     "end": 104.15
+    }
+   ],
+   "start": 101.82,
+   "end": 104.15
+  },
+  {
+   "scene": 6,
+   "speaker": "conteuse",
+   "vi": "Chú biến mất sau những bụi cây,",
+   "fr": "Il disparut derrière les buissons,",
+   "words": [
+    {
+     "vi": "Chú",
+     "fr": "il",
+     "start": 105.45,
+     "end": 105.65
+    },
+    {
+     "vi": "biến mất",
+     "fr": "disparaître",
+     "start": 105.65,
+     "end": 106.13
+    },
+    {
+     "vi": "sau",
+     "fr": "derrière",
+     "start": 106.45,
+     "end": 106.65
+    },
+    {
+     "vi": "những",
+     "fr": "les (plusieurs)",
+     "start": 106.65,
+     "end": 106.84
+    },
+    {
+     "vi": "bụi cây,",
+     "fr": "le buisson",
+     "start": 106.85,
+     "end": 107.41
+    }
+   ],
+   "start": 105.3,
+   "end": 107.41
+  },
+  {
+   "scene": 6,
+   "speaker": "conteuse",
+   "vi": "và quay trở về vài phút sau với một cái chăn êm ái.",
+   "fr": "et revint quelques minutes plus tard avec une couverture toute douce.",
+   "words": [
+    {
+     "vi": "và",
+     "fr": "et",
+     "start": 108.45,
+     "end": 108.77
+    },
+    {
+     "vi": "quay trở về",
+     "fr": "revenir",
+     "start": 108.85,
+     "end": 109.59
+    },
+    {
+     "vi": "vài",
+     "fr": "quelques",
+     "start": 109.6,
+     "end": 109.79
+    },
+    {
+     "vi": "phút",
+     "fr": "une minute",
+     "start": 109.82,
+     "end": 110.07
+    },
+    {
+     "vi": "sau",
+     "fr": "plus tard",
+     "start": 110.1,
+     "end": 110.34
+    },
+    {
+     "vi": "với",
+     "fr": "avec",
+     "start": 110.96,
+     "end": 111.14
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 111.14,
+     "end": 111.26
+    },
+    {
+     "vi": "cái chăn",
+     "fr": "la couverture",
+     "start": 111.32,
+     "end": 112.01
+    },
+    {
+     "vi": "êm ái.",
+     "fr": "tout doux",
+     "start": 112.02,
+     "end": 112.53
+    }
+   ],
+   "start": 108.3,
+   "end": 112.53
+  },
+  {
+   "scene": 7,
+   "speaker": "conteuse",
+   "vi": "Chú nhẹ nhàng quấn nó quanh người Hạt Dẻ,",
+   "fr": "Il l'enroula délicatement autour de Noisette,",
+   "words": [
+    {
+     "vi": "Chú",
+     "fr": "il",
+     "start": 114.42,
+     "end": 114.57
+    },
+    {
+     "vi": "nhẹ nhàng",
+     "fr": "délicatement",
+     "start": 114.58,
+     "end": 115.09
+    },
+    {
+     "vi": "quấn",
+     "fr": "enrouler",
+     "start": 115.16,
+     "end": 115.4
+    },
+    {
+     "vi": "nó",
+     "fr": "le, la, ça",
+     "start": 115.4,
+     "end": 115.52
+    },
+    {
+     "vi": "quanh người",
+     "fr": "autour de",
+     "start": 115.64,
+     "end": 116.09
+    },
+    {
+     "vi": "Hạt Dẻ,",
+     "fr": "Noisette (la châtaigne)",
+     "image": "story/img/herisson.jpg",
+     "start": 116.1,
+     "end": 116.55
+    }
+   ],
+   "start": 114.27,
+   "end": 116.55
+  },
+  {
+   "scene": 7,
+   "speaker": "conteuse",
+   "vi": "rồi dang rộng đôi tay nhỏ nhắn của mình.",
+   "fr": "puis ouvrit grand ses petits bras.",
+   "words": [
+    {
+     "vi": "rồi",
+     "fr": "puis",
+     "start": 117.46,
+     "end": 117.65
+    },
+    {
+     "vi": "dang rộng",
+     "fr": "ouvrir grand",
+     "start": 117.66,
+     "end": 118.29
+    },
+    {
+     "vi": "đôi tay",
+     "fr": "les bras",
+     "start": 118.3,
+     "end": 118.84
+    },
+    {
+     "vi": "nhỏ nhắn",
+     "fr": "tout petit",
+     "start": 118.84,
+     "end": 119.46
+    },
+    {
+     "vi": "của",
+     "fr": "de (à qui)",
+     "start": 119.47,
+     "end": 119.67
+    },
+    {
+     "vi": "mình.",
+     "fr": "lui",
+     "start": 119.67,
+     "end": 119.89
+    }
+   ],
+   "start": 117.31,
+   "end": 119.89
+  },
+  {
+   "scene": 7,
+   "speaker": "conteuse",
+   "vi": "Rồi họ ôm nhau.",
+   "fr": "Et ils se firent un câlin.",
+   "words": [
+    {
+     "vi": "Rồi",
+     "fr": "puis",
+     "start": 120.85,
+     "end": 121.04
+    },
+    {
+     "vi": "họ",
+     "fr": "ils",
+     "start": 121.05,
+     "end": 121.32
+    },
+    {
+     "vi": "ôm",
+     "fr": "faire un câlin, serrer dans ses bras",
+     "start": 121.33,
+     "end": 121.53
+    },
+    {
+     "vi": "nhau.",
+     "fr": "l'un l'autre",
+     "start": 121.53,
+     "end": 121.84
+    }
+   ],
+   "start": 120.7,
+   "end": 121.84
+  },
+  {
+   "scene": 7,
+   "speaker": "conteuse",
+   "vi": "Hạt Dẻ không tin vào mắt mình.",
+   "fr": "Noisette n'en croyait pas ses yeux.",
+   "words": [
+    {
+     "vi": "Hạt Dẻ",
+     "fr": "Noisette (la châtaigne)",
+     "image": "story/img/herisson.jpg",
+     "start": 122.61,
+     "end": 123.16
+    },
+    {
+     "vi": "không",
+     "fr": "non, ne… pas",
+     "start": 123.19,
+     "end": 123.51
+    },
+    {
+     "vi": "tin",
+     "fr": "croire",
+     "start": 123.59,
+     "end": 123.89
+    },
+    {
+     "vi": "vào",
+     "fr": "dans, en",
+     "start": 123.89,
+     "end": 124.03
+    },
+    {
+     "vi": "mắt",
+     "fr": "les yeux",
+     "start": 124.03,
+     "end": 124.29
+    },
+    {
+     "vi": "mình.",
+     "fr": "ses",
+     "start": 124.29,
+     "end": 125.43
+    }
+   ],
+   "start": 122.46,
+   "end": 125.43
+  },
+  {
+   "scene": 7,
+   "speaker": "conteuse",
+   "vi": "Lần đầu tiên trong đời, có người ôm cậu thật dịu dàng.",
+   "fr": "Pour la première fois de sa vie, quelqu'un le serrait tendrement dans ses bras.",
+   "words": [
+    {
+     "vi": "Lần đầu tiên",
+     "fr": "la première fois",
+     "start": 125.43,
+     "end": 126.21
+    },
+    {
+     "vi": "trong đời,",
+     "fr": "de sa vie",
+     "start": 126.23,
+     "end": 126.8
+    },
+    {
+     "vi": "có người",
+     "fr": "quelqu'un",
+     "start": 127.21,
+     "end": 127.73
+    },
+    {
+     "vi": "ôm",
+     "fr": "faire un câlin, serrer dans ses bras",
+     "start": 127.73,
+     "end": 127.93
+    },
+    {
+     "vi": "cậu",
+     "fr": "il, le petit",
+     "start": 127.97,
+     "end": 128.15
+    },
+    {
+     "vi": "thật",
+     "fr": "vraiment",
+     "start": 128.39,
+     "end": 128.61
+    },
+    {
+     "vi": "dịu dàng.",
+     "fr": "tendrement",
+     "start": 128.69,
+     "end": 129.41
+    }
+   ],
+   "start": 125.28,
+   "end": 129.41
+  },
+  {
+   "scene": 7,
+   "speaker": "conteuse",
+   "vi": "Cậu sung sướng đến nỗi một giọt nước mắt nhỏ lăn trên má.",
+   "fr": "Il était si heureux qu'une petite larme roula sur sa joue.",
+   "words": [
+    {
+     "vi": "Cậu",
+     "fr": "il, le petit",
+     "start": 130.14,
+     "end": 130.36
+    },
+    {
+     "vi": "sung sướng",
+     "fr": "heureux",
+     "start": 130.36,
+     "end": 130.96
+    },
+    {
+     "vi": "đến nỗi",
+     "fr": "tellement que",
+     "start": 130.96,
+     "end": 131.38
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 131.98,
+     "end": 132.28
+    },
+    {
+     "vi": "giọt nước mắt",
+     "fr": "une larme",
+     "start": 132.28,
+     "end": 133.08
+    },
+    {
+     "vi": "nhỏ",
+     "fr": "petit",
+     "start": 133.08,
+     "end": 133.75
+    },
+    {
+     "vi": "lăn",
+     "fr": "rouler",
+     "start": 133.76,
+     "end": 134.05
+    },
+    {
+     "vi": "trên",
+     "fr": "sur",
+     "start": 134.1,
+     "end": 134.37
+    },
+    {
+     "vi": "má.",
+     "fr": "la joue",
+     "start": 134.38,
+     "end": 134.63
+    }
+   ],
+   "start": 129.99,
+   "end": 134.63
+  },
+  {
+   "scene": 8,
+   "speaker": "tho",
+   "vi": "Cậu thấy đấy,",
+   "fr": "Tu vois,",
+   "words": [
+    {
+     "vi": "Cậu",
+     "fr": "tu",
+     "start": 135.86,
+     "end": 135.99
+    },
+    {
+     "vi": "thấy",
+     "fr": "voir",
+     "start": 136.06,
+     "end": 136.32
+    },
+    {
+     "vi": "đấy,",
+     "fr": "(tu vois !)",
+     "start": 136.32,
+     "end": 136.58
+    }
+   ],
+   "start": 135.71,
+   "end": 136.58
+  },
+  {
+   "scene": 8,
+   "speaker": "conteuse",
+   "vi": "chú thỏ thì thầm,",
+   "fr": "murmura le lapin,",
+   "words": [
+    {
+     "vi": "chú thỏ",
+     "fr": "ami lapin",
+     "image": "anki/img/1739959104671.jpg",
+     "start": 137.18,
+     "end": 137.6
+    },
+    {
+     "vi": "thì thầm,",
+     "fr": "murmurer",
+     "start": 137.62,
+     "end": 138.2
+    }
+   ],
+   "start": 137.03,
+   "end": 138.2
+  },
+  {
+   "scene": 8,
+   "speaker": "tho",
+   "vi": "không phải gai của cậu ngăn cản mình ôm nhau đâu.",
+   "fr": "ce ne sont pas tes piquants qui nous empêchent de nous faire un câlin.",
+   "words": [
+    {
+     "vi": "không phải",
+     "fr": "ce n'est pas",
+     "start": 139.07,
+     "end": 139.45
+    },
+    {
+     "vi": "gai",
+     "fr": "un piquant",
+     "start": 139.45,
+     "end": 139.69
+    },
+    {
+     "vi": "của",
+     "fr": "de (à qui)",
+     "start": 139.69,
+     "end": 139.87
+    },
+    {
+     "vi": "cậu",
+     "fr": "toi",
+     "start": 139.93,
+     "end": 140.21
+    },
+    {
+     "vi": "ngăn cản",
+     "fr": "empêcher",
+     "start": 140.21,
+     "end": 140.77
+    },
+    {
+     "vi": "mình",
+     "fr": "nous",
+     "start": 140.77,
+     "end": 141.03
+    },
+    {
+     "vi": "ôm",
+     "fr": "faire un câlin, serrer dans ses bras",
+     "start": 141.03,
+     "end": 141.21
+    },
+    {
+     "vi": "nhau",
+     "fr": "l'un l'autre",
+     "start": 141.21,
+     "end": 142.05
+    },
+    {
+     "vi": "đâu.",
+     "fr": "pas du tout",
+     "start": 142.05,
+     "end": 142.97
+    }
+   ],
+   "start": 138.92,
+   "end": 142.97
+  },
+  {
+   "scene": 8,
+   "speaker": "tho",
+   "vi": "Mình chỉ cần tìm một cách để không bị gai chích thôi.",
+   "fr": "Il suffit de trouver un moyen pour ne pas se piquer.",
+   "words": [
+    {
+     "vi": "Mình",
+     "fr": "nous",
+     "start": 142.97,
+     "end": 143.15
+    },
+    {
+     "vi": "chỉ cần",
+     "fr": "il suffit de",
+     "start": 143.15,
+     "end": 143.71
+    },
+    {
+     "vi": "tìm",
+     "fr": "chercher, trouver",
+     "start": 143.99,
+     "end": 144.23
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 144.23,
+     "end": 144.39
+    },
+    {
+     "vi": "cách",
+     "fr": "un moyen",
+     "start": 144.6,
+     "end": 145.18
+    },
+    {
+     "vi": "để",
+     "fr": "pour",
+     "start": 145.18,
+     "end": 145.34
+    },
+    {
+     "vi": "không",
+     "fr": "non, ne… pas",
+     "start": 145.34,
+     "end": 145.62
+    },
+    {
+     "vi": "bị",
+     "fr": "(subir)",
+     "start": 145.62,
+     "end": 145.84
+    },
+    {
+     "vi": "gai",
+     "fr": "un piquant",
+     "start": 145.84,
+     "end": 146.03
+    },
+    {
+     "vi": "chích",
+     "fr": "piquer",
+     "start": 146.1,
+     "end": 146.3
+    },
+    {
+     "vi": "thôi.",
+     "fr": "c'est tout",
+     "start": 146.4,
+     "end": 146.92
+    }
+   ],
+   "start": 142.82,
+   "end": 146.92
+  },
+  {
+   "scene": 9,
+   "speaker": "conteuse",
+   "vi": "Kể từ đó, Hạt Dẻ không mơ ước trở thành ai khác nữa,",
+   "fr": "Depuis ce jour, Noisette ne rêva plus de devenir quelqu'un d'autre,",
+   "words": [
+    {
+     "vi": "Kể từ đó,",
+     "fr": "depuis ce jour",
+     "start": 148.12,
+     "end": 148.87
+    },
+    {
+     "vi": "Hạt Dẻ",
+     "fr": "Noisette (la châtaigne)",
+     "image": "story/img/herisson.jpg",
+     "start": 149.2,
+     "end": 149.71
+    },
+    {
+     "vi": "không",
+     "fr": "non, ne… pas",
+     "start": 149.72,
+     "end": 150.02
+    },
+    {
+     "vi": "mơ ước",
+     "fr": "rêver",
+     "start": 150.02,
+     "end": 150.48
+    },
+    {
+     "vi": "trở thành",
+     "fr": "devenir",
+     "start": 150.54,
+     "end": 151.09
+    },
+    {
+     "vi": "ai",
+     "fr": "qui, quelqu'un",
+     "start": 151.1,
+     "end": 151.29
+    },
+    {
+     "vi": "khác",
+     "fr": "autre",
+     "start": 151.34,
+     "end": 151.75
+    },
+    {
+     "vi": "nữa,",
+     "fr": "encore, plus",
+     "start": 151.75,
+     "end": 152.04
+    }
+   ],
+   "start": 147.97,
+   "end": 152.04
+  },
+  {
+   "scene": 9,
+   "speaker": "conteuse",
+   "vi": "vì cậu đã hiểu một điều:",
+   "fr": "car il avait compris une chose :",
+   "words": [
+    {
+     "vi": "vì",
+     "fr": "parce que",
+     "start": 152.55,
+     "end": 152.75
+    },
+    {
+     "vi": "cậu",
+     "fr": "il, le petit",
+     "start": 152.75,
+     "end": 152.99
+    },
+    {
+     "vi": "đã",
+     "fr": "(c'est passé)",
+     "start": 152.99,
+     "end": 153.16
+    },
+    {
+     "vi": "hiểu",
+     "fr": "comprendre",
+     "start": 153.17,
+     "end": 153.46
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 153.47,
+     "end": 153.68
+    },
+    {
+     "vi": "điều:",
+     "fr": "une chose",
+     "start": 153.69,
+     "end": 154.01
+    }
+   ],
+   "start": 152.4,
+   "end": 154.01
+  },
+  {
+   "scene": 9,
+   "speaker": "conteuse",
+   "vi": "những người thực sự quan tâm đến chúng ta",
+   "fr": "ceux qui tiennent vraiment à nous",
+   "words": [
+    {
+     "vi": "những",
+     "fr": "les (plusieurs)",
+     "start": 154.81,
+     "end": 154.99
+    },
+    {
+     "vi": "người",
+     "fr": "les gens",
+     "start": 154.99,
+     "end": 155.31
+    },
+    {
+     "vi": "thực sự",
+     "fr": "vraiment",
+     "start": 155.31,
+     "end": 155.82
+    },
+    {
+     "vi": "quan tâm",
+     "fr": "tenir à",
+     "start": 155.97,
+     "end": 156.53
+    },
+    {
+     "vi": "đến",
+     "fr": "à",
+     "start": 156.53,
+     "end": 156.75
+    },
+    {
+     "vi": "chúng ta",
+     "fr": "nous",
+     "start": 156.75,
+     "end": 157.29
+    }
+   ],
+   "start": 154.66,
+   "end": 157.29
+  },
+  {
+   "scene": 9,
+   "speaker": "conteuse",
+   "vi": "không tìm cách xóa bỏ những khác biệt.",
+   "fr": "ne cherchent pas à effacer nos différences.",
+   "words": [
+    {
+     "vi": "không",
+     "fr": "non, ne… pas",
+     "start": 157.79,
+     "end": 158.11
+    },
+    {
+     "vi": "tìm",
+     "fr": "chercher, trouver",
+     "start": 158.13,
+     "end": 158.4
+    },
+    {
+     "vi": "cách",
+     "fr": "un moyen",
+     "start": 158.45,
+     "end": 158.79
+    },
+    {
+     "vi": "xóa bỏ",
+     "fr": "effacer",
+     "start": 158.83,
+     "end": 159.4
+    },
+    {
+     "vi": "những",
+     "fr": "les (plusieurs)",
+     "start": 159.41,
+     "end": 159.57
+    },
+    {
+     "vi": "khác biệt.",
+     "fr": "une différence",
+     "start": 159.61,
+     "end": 160.14
+    }
+   ],
+   "start": 157.64,
+   "end": 160.14
+  },
+  {
+   "scene": 9,
+   "speaker": "conteuse",
+   "vi": "Họ tìm cách yêu thương cả những điều đó.",
+   "fr": "Ils cherchent à les aimer, elles aussi.",
+   "words": [
+    {
+     "vi": "Họ",
+     "fr": "ils",
+     "start": 160.74,
+     "end": 160.9
+    },
+    {
+     "vi": "tìm",
+     "fr": "chercher, trouver",
+     "start": 160.96,
+     "end": 161.28
+    },
+    {
+     "vi": "cách",
+     "fr": "un moyen",
+     "start": 161.28,
+     "end": 162.02
+    },
+    {
+     "vi": "yêu thương",
+     "fr": "aimer",
+     "start": 162.02,
+     "end": 162.6
+    },
+    {
+     "vi": "cả",
+     "fr": "du tout, tout",
+     "start": 162.84,
+     "end": 163.18
+    },
+    {
+     "vi": "những",
+     "fr": "les (plusieurs)",
+     "start": 163.18,
+     "end": 163.41
+    },
+    {
+     "vi": "điều",
+     "fr": "une chose",
+     "start": 163.42,
+     "end": 163.68
+    },
+    {
+     "vi": "đó.",
+     "fr": "ce, cela",
+     "start": 163.68,
+     "end": 163.92
+    }
+   ],
+   "start": 160.59,
+   "end": 163.92
+  }
+ ],
+ "credits": {
+  "anki/img/1739959104671.jpg": "Image : deck Anki Bé Học Tiếng Anh",
+  "anki/img/1740155464694.jpg": "Image : deck Anki Bé Học Tiếng Anh",
+  "anki/img/1740220567961.jpg": "Image : deck Anki Bé Học Tiếng Anh",
+  "story/img/herisson.jpg": "Image envoyée par la famille",
+  "story/img/souris.jpg": "Image envoyée par la famille",
+  "story/img/titre.jpg": "Image envoyée par la famille"
+ }
+}

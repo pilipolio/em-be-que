@@ -1,0 +1,74 @@
+# Chú_nhím Hạt Dẻ, told by bà. scripts/make_story.py turns this file into story/hat-de.json.
+# "## start | French scene title | pictures": a new scene. The start is in seconds, in a pause.
+# "speaker | Vietnamese | French": one sentence. Speakers: conteuse, hat-de, soc, chuot, tho.
+# "_" joins the syllables of one word. "word{meaning}" gives the meaning in this sentence only;
+# other words take their meaning from story/glossaire.tsv.
+
+## 0 | Noisette, le petit hérisson | story/img/herisson.jpg
+conteuse | Ngày_xưa ngày_xưa, trong một khu_rừng xinh_đẹp, | Il était une fois, dans une jolie forêt,
+conteuse | có một cậu{un petit} nhím tên_là Hạt_Dẻ. | un petit hérisson qui s'appelait Noisette.
+conteuse | Hạt_Dẻ rất đáng_yêu, luôn sẵn_lòng giúp_đỡ mọi_người. | Noisette était adorable, toujours prêt à aider tout le monde.
+conteuse | Nhưng cậu có một vấn_đề nhỏ. | Mais il avait un petit problème.
+conteuse | Không ai muốn ôm cậu cả. | Personne ne voulait lui faire de câlin.
+
+## 16.65 | Les câlins des autres | anki/img/1740155464694.jpg anki/img/1740220567961.jpg anki/img/1739959104671.jpg
+conteuse | Mỗi buổi_sáng, cậu nhìn những chú_sóc ôm nhau, | Chaque matin, il regardait les écureuils se faire des câlins,
+conteuse | những chú_cáo_con nép_vào_lòng_mẹ, | les renardeaux se blottir contre leur maman,
+conteuse | và những chú_thỏ ngủ sát_bên nhau. | et les lapins dormir tout contre les uns les autres.
+
+## 26 | L'écureuil | story/img/herisson.jpg anki/img/1740155464694.jpg
+conteuse | Thế_rồi, một ngày_nọ, cậu quyết_định thử vận_may. | Alors, un jour, il décida de tenter sa chance.
+conteuse | Cậu tiến_lại_gần một chú_sóc, và rụt_rè hỏi: | Il s'approcha d'un écureuil et demanda timidement :
+hat-de | Này{dis !}, cậu{tu} có muốn ôm tôi một_cái không{est-ce que… ?}? | Dis, tu veux bien me faire un câlin ?
+conteuse | Chú_sóc lập_tức lùi_lại. | L'écureuil recula aussitôt.
+soc | Ôi_trời_ơi, với tất_cả đống gai_nhọn của cậu{toi}, | Oh là là, avec tous tes piquants,
+soc | cậu{tu} muốn biến tôi thành cái_rổ à? | tu veux me transformer en passoire ?
+
+## 48.7 | La petite souris | story/img/herisson.jpg story/img/souris.jpg
+conteuse | Hạt_Dẻ cúi_đầu buồn_bã. | Noisette baissa la tête, tout triste.
+conteuse | Đi thêm một đoạn nữa, cậu tình_cờ gặp một chú_chuột nhỏ. | Un peu plus loin, il rencontra par hasard une petite souris.
+conteuse | Nhưng Hạt_Dẻ chưa_kịp nói gì, cô_bé chuột đã kêu_lên: | Mais avant que Noisette ait pu dire un mot, la petite souris s'écria :
+chuot | Không, không, không, tôi muốn giữ_nguyên bộ_lông của tôi. | Non, non, non, je veux garder mon pelage en entier !
+
+## 65 | Seul devant sa maison | story/img/herisson.jpg
+conteuse | Chú_nhím buồn_bã trở_về nhà với một trái_tim nặng_trĩu. | Le hérisson rentra chez lui, le cœur bien lourd.
+conteuse | Ngồi trước ngôi_nhà nhỏ của mình{lui}, cậu thì_thầm: | Assis devant sa petite maison, il murmura :
+hat-de | Ước_gì tôi có_thể tháo_bỏ đống gai_nhọn này. | Si seulement je pouvais enlever tous ces piquants.
+hat-de | Có_lẽ ai_đó sẽ chịu ôm tôi vào_lòng. | Peut-être que quelqu'un voudrait bien me serrer dans ses bras.
+
+## 81.7 | Le lapin blanc | anki/img/1739959104671.jpg story/img/herisson.jpg
+conteuse | Đúng_lúc_đó, một chú_thỏ trắng đã nghe_thấy tất_cả. | Juste à ce moment, un lapin blanc avait tout entendu.
+conteuse | Chú{il} khẽ lại_gần. | Il s'approcha doucement.
+tho | Tại_sao cậu{tu} lại muốn thay_đổi? | Pourquoi veux-tu changer ?
+conteuse | Chú_thỏ hỏi. | demanda le lapin.
+hat-de | Vì chẳng_ai muốn ôm tôi cả. | Parce que personne ne veut me faire de câlin.
+
+## 96 | Une idée | anki/img/1739959104671.jpg
+conteuse | Chú_thỏ suy_nghĩ vài giây. | Le lapin réfléchit quelques secondes.
+conteuse | Đôi_tai của chú{lui} bỗng dựng_đứng_lên. | Soudain, ses oreilles se dressèrent.
+tho | Đợi tôi một_chút, tôi có ý_kiến này{voici}. | Attends-moi un peu, j'ai une idée.
+conteuse | Chú{il} biến_mất sau{derrière} những bụi_cây, | Il disparut derrière les buissons,
+conteuse | và quay_trở_về vài phút sau{plus tard} với một cái_chăn êm_ái. | et revint quelques minutes plus tard avec une couverture toute douce.
+
+## 113.5 | Le câlin | story/img/titre.jpg
+conteuse | Chú{il} nhẹ_nhàng quấn nó quanh_người Hạt_Dẻ, | Il l'enroula délicatement autour de Noisette,
+conteuse | rồi dang_rộng đôi_tay nhỏ_nhắn của mình{lui}. | puis ouvrit grand ses petits bras.
+conteuse | Rồi họ ôm nhau. | Et ils se firent un câlin.
+conteuse | Hạt_Dẻ không tin vào mắt mình{ses}. | Noisette n'en croyait pas ses yeux.
+conteuse | Lần_đầu_tiên trong_đời, có_người ôm cậu thật dịu_dàng. | Pour la première fois de sa vie, quelqu'un le serrait tendrement dans ses bras.
+conteuse | Cậu sung_sướng đến_nỗi một giọt_nước_mắt nhỏ lăn trên má. | Il était si heureux qu'une petite larme roula sur sa joue.
+
+## 135.2 | Ce que dit le lapin | story/img/titre.jpg
+tho | Cậu{tu} thấy đấy, | Tu vois,
+conteuse | chú_thỏ thì_thầm, | murmura le lapin,
+tho | không_phải gai của cậu{toi} ngăn_cản mình{nous} ôm nhau đâu. | ce ne sont pas tes piquants qui nous empêchent de nous faire un câlin.
+tho | Mình{nous} chỉ_cần tìm một cách để không bị gai chích thôi. | Il suffit de trouver un moyen pour ne pas se piquer.
+
+## 147.5 | Ce que Noisette a compris | story/img/titre.jpg
+conteuse | Kể_từ_đó, Hạt_Dẻ không mơ_ước trở_thành ai khác nữa, | Depuis ce jour, Noisette ne rêva plus de devenir quelqu'un d'autre,
+conteuse | vì cậu đã hiểu một điều: | car il avait compris une chose :
+conteuse | những người thực_sự quan_tâm đến chúng_ta | ceux qui tiennent vraiment à nous
+conteuse | không tìm cách xóa_bỏ những khác_biệt. | ne cherchent pas à effacer nos différences.
+conteuse | Họ tìm cách yêu_thương cả những điều đó. | Ils cherchent à les aimer, elles aussi.
+
+## 164.3 | end
