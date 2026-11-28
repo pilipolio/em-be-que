@@ -1,0 +1,56 @@
+<style>
+  /* Picture navigation shared by all pages: a child finds a page by its picture. The name shows on hover. */
+  .site-nav { --tile: clamp(44px, 13vw, 56px); display: flex; justify-content: center; align-items: center; gap: clamp(6px, 2vw, 10px); flex: none; }
+  .site-nav a {
+    position: relative; display: flex; height: var(--tile); width: var(--tile); flex: none;
+    border: 2px solid var(--line); border-radius: 12px; overflow: hidden;
+    background: #fff; touch-action: manipulation;
+    transition: transform 150ms ease, border-color 150ms ease;
+  }
+  .site-nav a.wide { width: calc(var(--tile) * 1.85); }
+  .site-nav a:hover { transform: translateY(-2px); border-color: var(--ink); }
+  .site-nav a[aria-current="page"] { border-color: var(--red); outline: 3px solid var(--red); outline-offset: 1px; }
+  .site-nav a:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+  .site-nav img { flex: 1; min-width: 0; height: 100%; object-fit: cover; display: block; }
+  .site-nav img + img { border-left: 2px solid var(--line); }
+  .site-nav .card-back { flex: 1; display: grid; place-items: center; background: var(--paper-deep); }
+  .site-nav .card-back svg { width: 62%; color: var(--red); opacity: 0.85; }
+  .site-tip {
+    position: fixed; z-index: 10; pointer-events: none;
+    padding: 4px 10px; border-radius: 8px; background: var(--ink); color: var(--paper);
+    font: 600 0.9rem var(--font); white-space: nowrap;
+    transform: translateX(-50%);
+  }
+  @media (prefers-reduced-motion: reduce) { .site-nav a { transition: none; } .site-nav a:hover { transform: none; } }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+<nav class="site-nav" aria-label="Pages">
+  <a href="index.html" aria-label="La chanson"><img src="img/word-trau.jpg" alt="" style="object-position: 58% 65%; transform: scale(1.8); transform-origin: 54% 64%"></a>
+  <a href="imagier.html" aria-label="L'imagier"><img src="anki/thumb/1733652908435.jpg" alt="" style="object-position: 100% 50%"></a>
+  <a href="memoire.html" aria-label="Le memory"><span class="card-back"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="7"><circle cx="50" cy="50" r="12"/><path d="M50 8 C62 24 62 34 50 38 C38 34 38 24 50 8Z"/><path d="M50 92 C62 76 62 66 50 62 C38 66 38 76 50 92Z"/><path d="M8 50 C24 38 34 38 38 50 C34 62 24 62 8 50Z"/><path d="M92 50 C76 38 66 38 62 50 C66 62 76 62 92 50Z"/></g></svg></span></a>
+  <a href="animaux.html" class="wide" aria-label="Le jeu des animaux"><img src="anki/thumb/1740068464913.jpg" alt="" style="object-position: 62% 40%"><img src="anki/thumb/1740058580938.jpg" alt="" style="object-position: 58% 40%"></a>
+  <a href="histoire.html" aria-label="L'histoire"><img src="story/img/herisson.jpg" alt="" style="object-position: 45% 40%"></a>
+</nav>
+<script>
+  // One tooltip for the whole nav: it shows the page name on hover or keyboard focus, and never covers the nav.
+  (() => {
+    const tip = document.createElement("div");
+    tip.className = "site-tip";
+    tip.hidden = true;
+    document.body.append(tip);
+    const show = (event) => {
+      const box = event.currentTarget.getBoundingClientRect();
+      tip.textContent = event.currentTarget.getAttribute("aria-label");
+      tip.style.left = Math.min(Math.max(box.left + box.width / 2, 60), innerWidth - 60) + "px";
+      tip.style.top = box.bottom + 8 + "px";
+      tip.hidden = false;
+    };
+    const hide = () => { tip.hidden = true; };
+    for (const link of document.querySelectorAll(".site-nav a")) {
+      link.addEventListener("pointerenter", show);
+      link.addEventListener("focus", show);
+      link.addEventListener("pointerleave", hide);
+      link.addEventListener("blur", hide);
+    }
+  })();
+</script>

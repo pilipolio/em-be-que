@@ -44,8 +44,6 @@
   }
   .headline h1 { margin: 0; font-size: clamp(1.3rem, 4vw, 1.8rem); font-weight: 700; line-height: 1.1; }
   .headline p { margin: 0; font-size: 0.9rem; }
-  nav.links { display: flex; justify-content: center; gap: 16px; font-size: 0.9rem; }
-  nav.links a { color: var(--muted); }
 
   .steps { display: flex; justify-content: center; gap: 6px; }
   .steps button {
@@ -159,19 +157,16 @@
 </style>
 
 <div class="page">
-  <header class="headline">
+  <header>
+    __NAV__
+  </header>
+  <div class="headline">
     <img src="story/img/titre.jpg" alt="Le hérisson et le lapin sur un banc">
     <div class="title">
       <h1 lang="vi" id="title"></h1>
       <p lang="fr" id="title-fr"></p>
     </div>
-  </header>
-  <nav class="links">
-    <a href="index.html">La chanson</a>
-    <a href="animaux.html">Le jeu</a>
-    <a href="imagier.html">L'imagier</a>
-    <a href="memoire.html">Le memory</a>
-  </nav>
+  </div>
 
   <nav class="steps" id="steps" aria-label="Scènes de l'histoire"></nav>
 

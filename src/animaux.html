@@ -31,10 +31,6 @@
     height: 100%; max-width: 860px; margin: 0 auto;
     display: flex; flex-direction: column; gap: 12px; text-align: center;
   }
-  header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-  header h1 { margin: 0; font-size: 1.5rem; font-weight: 700; color: var(--red); }
-  header nav { display: flex; gap: 12px; }
-  header a { color: var(--muted); font-size: 0.95rem; }
   .progress { margin: 0; font-size: 0.95rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 
   .slide { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 12px; }
@@ -96,10 +92,10 @@
 
 <div class="page">
   <header>
-    <h1>Les animaux</h1>
-    <p class="progress" id="progress"></p>
-    <nav><a href="imagier.html">L'imagier</a> <a href="memoire.html">Le memory</a> <a href="histoire.html">L'histoire</a> <a href="index.html">La chanson</a></nav>
+    __NAV__
+    <h1 class="visually-hidden">Le jeu des animaux</h1>
   </header>
+  <p class="progress" id="progress"></p>
 
   <section class="start" id="start">
     <p>Écoute le mot, puis touche la bonne image.</p>

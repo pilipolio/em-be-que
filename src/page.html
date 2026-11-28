@@ -36,9 +36,7 @@
     gap: 12px;
     text-align: center;
   }
-  header h1 { margin: 0; font-size: 1.5rem; font-weight: 700; color: var(--red); }
-  header p { margin: 0; font-size: 0.95rem; color: var(--muted); }
-  header a { color: inherit; }
+  header p { margin: 4px 0 0; font-size: 0.9rem; color: var(--muted); }
 
   .steps { display: flex; justify-content: center; gap: 6px; }
   .steps button {
@@ -144,8 +142,9 @@
 
 <div class="page">
   <header>
-    <h1>Em bé quê</h1>
-    <p>L'enfant de la campagne, une chanson de Phạm Duy · <a href="animaux.html">Le jeu des animaux</a> · <a href="imagier.html">L'imagier</a> · <a href="memoire.html">Le memory</a> · <a href="histoire.html">L'histoire</a></p>
+    __NAV__
+    <h1 class="visually-hidden">Em bé quê</h1>
+    <p><span lang="vi">Em bé quê</span>, l'enfant de la campagne, une chanson de Phạm Duy</p>
   </header>
 
   <nav class="steps" id="steps" aria-label="Phrases de la chanson"></nav>

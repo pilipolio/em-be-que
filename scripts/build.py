@@ -4,6 +4,7 @@ dist/histoire.html (the story told by bà, from story/hat-de.json).
 
 The song audio goes into the page as a data URI. The images stay as files in dist/img.
 The animal pages read anki/animal.json; its pictures and sounds stay as files in dist/anki.
+Each page gets the picture navigation of src/nav.html in place of __NAV__.
 The Claude artifact host wraps the page in a document itself. Any other host needs --standalone.
 Usage: python3 scripts/build.py [--standalone]
 """
@@ -54,6 +55,10 @@ def main() -> None:
 
 
 def write(page: str, name: str) -> None:
+    nav = (ROOT / "src" / "nav.html").read_text()
+    current = f'href="{name}"'
+    assert nav.count(current) == 1, f"no nav link for {name}"
+    page = page.replace("__NAV__", nav.replace(current, f'{current} aria-current="page"'))
     if "--standalone" in sys.argv:
         page = STANDALONE_HEAD + page + "</body>\n</html>\n"
     (DIST / name).write_text(page)

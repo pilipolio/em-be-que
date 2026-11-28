@@ -26,10 +26,6 @@
     padding-block: 12px 24px;
   }
   .page { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
-  header { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; }
-  header h1 { margin: 0; font-size: 1.5rem; font-weight: 700; color: var(--red); }
-  header nav { display: flex; gap: 16px; font-size: 0.95rem; }
-  header a { color: var(--muted); }
   .hint { margin: 0; color: var(--muted); }
 
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 10px; }
@@ -75,13 +71,8 @@
 
 <div class="page">
   <header>
-    <h1>L'imagier des animaux</h1>
-    <nav>
-      <a href="animaux.html">Le jeu</a>
-      <a href="memoire.html">Le memory</a>
-      <a href="histoire.html">L'histoire</a>
-      <a href="index.html">La chanson</a>
-    </nav>
+    __NAV__
+    <h1 class="visually-hidden">L'imagier des animaux</h1>
   </header>
   <p class="hint">Touche une image pour entendre le mot.</p>
   <section class="review" id="review" aria-label="Réglage des voix" hidden>
