@@ -15,7 +15,8 @@ pause between takes. Speech in another language (an introduction) is skipped.
    segment thus does not move the later words. An animal with no take keeps the deck word sound.
 
 Usage: uv run scripts/import_voice.py assets/voice/<file> --from "rùa biển" [--speaker "grand-père"]
-Then check the table, listen in imagier.html#review, and run scripts/prepare_anki_media.py.
+Then run scripts/prepare_anki_media.py and scripts/check_voice.py, and listen in imagier.html#review.
+To correct a take by hand, scripts/word_times.py gives word times and sound levels.
 """
 
 import argparse
