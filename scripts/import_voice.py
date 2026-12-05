@@ -10,7 +10,9 @@ pause between takes. Speech in another language (an introduction) is skipped.
 1. Pauses (ffmpeg silencedetect) cut the recording into segments. A very short segment ("con"
    alone) joins the next one when the gap is short.
 2. Whisper transcribes each segment. It only labels the segments: the pauses set the times.
-3. Each segment goes to the current animal or to the next one, whichever name is closer.
+3. One pass over the whole recording gives the segments to the animals in deck order: it keeps the
+   order that matches the most segments with the best scores. A missed animal or a misheard
+   segment thus does not move the later words. An animal with no take keeps the deck word sound.
 
 Usage: uv run scripts/import_voice.py assets/voice/<file> --from "rùa biển" [--speaker "grand-père"]
 Then check the table, listen in imagier.html#review, and run scripts/prepare_anki_media.py.
@@ -44,7 +46,45 @@ def plain(text: str) -> str:
 
 
 def score(heard: str, word: str) -> float:
-    return SequenceMatcher(None, plain(heard).replace(" ", ""), plain(word).replace(" ", "")).ratio()
+    target = plain(word).replace(" ", "")
+    heard = plain(heard).replace(" ", "")
+    forms = [heard, heard.removeprefix("con")]  # Whisper sometimes joins "con" to the word: "Convoy"
+    return max(SequenceMatcher(None, form, target).ratio() for form in forms)
+
+
+def align(heard: list[str], words: list[str]) -> list[int | None]:
+    """Give each segment a word index, or None, keeping deck order, so that the sum of the scores above MIN_SCORE is the highest."""
+    gains = [[score(text, word) - MIN_SCORE for word in words] for text in heard]
+    best = [0.0] * len(words)  # best[j]: best total so far with the last word used at j or before
+    steps = []
+    for gain in gains:
+        row, step = [], []
+        for j, value in enumerate(gain):
+            options = [(best[j], "skip")]
+            if value > 0:
+                options.append((best[j] + value, "take"))
+            if j:
+                options.append((row[j - 1], "earlier"))
+            total, kind = max(options, key=lambda option: option[0])
+            row.append(total)
+            step.append(kind)
+        best = row
+        steps.append(step)
+    owners: list[int | None] = [None] * len(heard)
+    i, j = len(heard) - 1, len(words) - 1
+    while i >= 0 and j >= 0:
+        kind = steps[i][j]
+        if kind == "earlier":
+            j -= 1
+            continue
+        if kind == "take":
+            owners[i] = j
+        i -= 1
+    return owners
+
+
+def with_con(word: str) -> str:
+    return word if word.startswith("con ") else "con " + word
 
 
 def segments(path: Path, duration: float) -> list[tuple[float, float]]:
@@ -84,24 +124,28 @@ def main() -> None:
     notes = json.loads((ROOT / "anki" / "deck.json").read_text())["notes"]
     animals = [note for note in notes if note["category"] == arguments.category and "excluded" not in note]
     index = next(i for i, note in enumerate(animals) if arguments.first in (note["word"], note["vi"]))
+    animals = animals[index:]
 
     audio = load_audio(str(recording))
-    clips, current = [], None
+    heard = []
     for start, end in segments(recording, len(audio) / SAMPLE_RATE):
         piece = audio[int(start * SAMPLE_RATE) : int(end * SAMPLE_RATE)]
-        heard = mlx_whisper.transcribe(piece, path_or_hf_repo=MODEL, language="vi")["text"].strip()
-        stay = score(heard, animals[current]["word"]) if current is not None else 0.0
-        move = score(heard, animals[index]["word"]) if index < len(animals) else 0.0
-        if max(stay, move) < MIN_SCORE:
-            print(f"{start:6.2f}-{end:6.2f}  skipped       {heard}")
+        text = mlx_whisper.transcribe(piece, path_or_hf_repo=MODEL, language="vi")["text"].strip()
+        heard.append((start, end, text))
+
+    owners = align([text for _, _, text in heard], [note["word"] for note in animals])
+    clips: dict[int, dict] = {}
+    for (start, end, text), owner in zip(heard, owners):
+        if owner is None:
+            print(f"{start:6.2f}-{end:6.2f}  skipped       {text}")
             continue
-        if move > stay:
-            current, index = index, index + 1
-            note = animals[current]
-            word = note["word"] if note["word"].startswith("con ") else "con " + note["word"]
-            clips.append({"id": note["id"], "vi": word, "fr": note["fr"], "use": 0, "takes": []})
-        clips[-1]["takes"].append({"start": round(start, 2), "end": round(end, 2), "heard": heard})
-        print(f"{start:6.2f}-{end:6.2f}  {clips[-1]['vi']:<14} {heard}")
+        note = animals[owner]
+        clip = clips.setdefault(
+            owner, {"id": note["id"], "vi": with_con(note["word"]), "fr": note["fr"], "use": 0, "takes": []}
+        )
+        clip["takes"].append({"start": round(start, 2), "end": round(end, 2), "heard": text})
+        print(f"{start:6.2f}-{end:6.2f}  {clip['vi']:<14} {text}")
+    clips = [clips[owner] for owner in sorted(clips)]
 
     entry = {
         "file": str(recording.relative_to(ROOT)),

@@ -216,6 +216,702 @@
      ]
     }
    ]
+  },
+  {
+   "file": "assets/voice/2026-12-05-animaux-2.m4a",
+   "speaker": "grand-père",
+   "clips": [
+    {
+     "id": 1733730545222,
+     "vi": "con hươu cao cổ",
+     "fr": "girafe",
+     "use": 1,
+     "takes": [
+      {
+       "start": 14.47,
+       "end": 17.09,
+       "heard": "Hữu cao góu"
+      },
+      {
+       "start": 17.99,
+       "end": 19.91,
+       "heard": "Hưu, cao, cổ."
+      }
+     ]
+    },
+    {
+     "id": 1733731405189,
+     "vi": "con báo đốm",
+     "fr": "jaguar",
+     "use": 0,
+     "takes": [
+      {
+       "start": 27.03,
+       "end": 29.23,
+       "heard": "Con, báo, đúng."
+      },
+      {
+       "start": 29.94,
+       "end": 32.27,
+       "heard": "Con báo đúng."
+      }
+     ]
+    },
+    {
+     "id": 1733736382285,
+     "vi": "con voi",
+     "fr": "éléphant",
+     "use": 0,
+     "takes": [
+      {
+       "start": 38.51,
+       "end": 40.0,
+       "heard": "con voi"
+      },
+      {
+       "start": 40.8,
+       "end": 43.21,
+       "heard": "Convoy"
+      }
+     ]
+    },
+    {
+     "id": 1733801455233,
+     "vi": "con ngựa vằn",
+     "fr": "zèbre",
+     "use": 0,
+     "takes": [
+      {
+       "start": 48.72,
+       "end": 50.65,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 45.8,
+       "end": 48.01,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1733802701762,
+     "vi": "con gấu trúc",
+     "fr": "panda",
+     "use": 0,
+     "takes": [
+      {
+       "start": 60.64,
+       "end": 63.45,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 58.34,
+       "end": 60.16,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1733817002991,
+     "vi": "con nai",
+     "fr": "cerf",
+     "use": 0,
+     "takes": [
+      {
+       "start": 79.46,
+       "end": 80.83,
+       "heard": "Con này."
+      },
+      {
+       "start": 82.0,
+       "end": 83.7,
+       "heard": "Con, nai"
+      }
+     ]
+    },
+    {
+     "id": 1733818438441,
+     "vi": "con hà mã",
+     "fr": "hippopotame",
+     "use": 0,
+     "takes": [
+      {
+       "start": 93.08,
+       "end": 94.91,
+       "heard": "Con Hà Mã"
+      },
+      {
+       "start": 95.73,
+       "end": 97.58,
+       "heard": "con à maar"
+      }
+     ]
+    },
+    {
+     "id": 1737688691741,
+     "vi": "con chuồn chuồn",
+     "fr": "libellule",
+     "use": 0,
+     "takes": [
+      {
+       "start": 101.0,
+       "end": 102.83,
+       "heard": "Con chuồn chuồn."
+      },
+      {
+       "start": 103.59,
+       "end": 105.92,
+       "heard": "Con chuồn chuồn."
+      }
+     ]
+    },
+    {
+     "id": 1737689233912,
+     "vi": "con bọ rùa",
+     "fr": "coccinelle",
+     "use": 0,
+     "takes": [
+      {
+       "start": 112.13,
+       "end": 114.08,
+       "heard": "Hân bọc dùa"
+      }
+     ]
+    },
+    {
+     "id": 1737689992707,
+     "vi": "con dế",
+     "fr": "grillons",
+     "use": 0,
+     "takes": [
+      {
+       "start": 125.12,
+       "end": 126.54,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 127.48,
+       "end": 128.87,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1737690842783,
+     "vi": "con kiến",
+     "fr": "fourmi",
+     "use": 0,
+     "takes": [
+      {
+       "start": 133.98,
+       "end": 135.96,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 131.39,
+       "end": 133.51,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1737691497121,
+     "vi": "con mối",
+     "fr": "termite",
+     "use": 0,
+     "takes": [
+      {
+       "start": 139.76,
+       "end": 141.13,
+       "heard": "Còn mối..."
+      },
+      {
+       "start": 141.9,
+       "end": 143.21,
+       "heard": "con môi"
+      }
+     ]
+    },
+    {
+     "id": 1737691843372,
+     "vi": "con muỗi",
+     "fr": "moustique",
+     "use": 0,
+     "takes": [
+      {
+       "start": 146.42,
+       "end": 147.56,
+       "heard": "con mũi"
+      },
+      {
+       "start": 148.41,
+       "end": 150.8,
+       "heard": "Còn mùi"
+      }
+     ]
+    },
+    {
+     "id": 1737697869502,
+     "vi": "con nhện",
+     "fr": "araignée",
+     "use": 0,
+     "takes": [
+      {
+       "start": 153.32,
+       "end": 154.75,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 155.34,
+       "end": 157.48,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1737707161235,
+     "vi": "con ong",
+     "fr": "abeille",
+     "use": 0,
+     "takes": [
+      {
+       "start": 160.19,
+       "end": 161.41,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 162.58,
+       "end": 163.68,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1737708223882,
+     "vi": "con bọ hung",
+     "fr": "scarabée",
+     "use": 0,
+     "takes": [
+      {
+       "start": 168.21,
+       "end": 170.05,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 170.86,
+       "end": 172.53,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1737709458272,
+     "vi": "con châu chấu",
+     "fr": "sauterelle",
+     "use": 0,
+     "takes": [
+      {
+       "start": 175.71,
+       "end": 177.49,
+       "heard": "Con châu châu."
+      },
+      {
+       "start": 178.03,
+       "end": 179.94,
+       "heard": "con châu châu"
+      }
+     ]
+    },
+    {
+     "id": 1738748669175,
+     "vi": "con gấu Bắc Cực",
+     "fr": "ours polaire",
+     "use": 0,
+     "takes": [
+      {
+       "start": 183.15,
+       "end": 185.17,
+       "heard": "con gấu bắc cực"
+      },
+      {
+       "start": 185.68,
+       "end": 188.16,
+       "heard": "con gấu bắc cực"
+      }
+     ]
+    },
+    {
+     "id": 1738834491523,
+     "vi": "con chim cánh cụt",
+     "fr": "pingouin",
+     "use": 0,
+     "takes": [
+      {
+       "start": 196.08,
+       "end": 198.0,
+       "heard": "Con chim cánh cụt."
+      },
+      {
+       "start": 198.73,
+       "end": 201.39,
+       "heard": "Con chim cánh cột"
+      }
+     ]
+    },
+    {
+     "id": 1738909122112,
+     "vi": "con sư tử biển",
+     "fr": "lion de mer",
+     "use": 0,
+     "takes": [
+      {
+       "start": 213.19,
+       "end": 215.61,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 216.25,
+       "end": 218.84,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1739889851106,
+     "vi": "con cáo bắc cực",
+     "fr": "renard polaire",
+     "use": 0,
+     "takes": [
+      {
+       "start": 228.71,
+       "end": 230.51,
+       "heard": "con cáo Bắc Cực"
+      },
+      {
+       "start": 230.94,
+       "end": 233.47,
+       "heard": "Con cáo bắc cực"
+      }
+     ]
+    },
+    {
+     "id": 1739891004659,
+     "vi": "con hải cẩu",
+     "fr": "phoque",
+     "use": 0,
+     "takes": [
+      {
+       "start": 243.79,
+       "end": 245.9,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 240.81,
+       "end": 243.05,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1739893654827,
+     "vi": "con cá voi sát thủ",
+     "fr": "orque",
+     "use": 0,
+     "takes": [
+      {
+       "start": 257.95,
+       "end": 260.9,
+       "heard": "Còn cá vòi xóa tủ."
+      },
+      {
+       "start": 261.51,
+       "end": 263.66,
+       "heard": "còn cả vòi sát thủ"
+      }
+     ]
+    },
+    {
+     "id": 1739894742074,
+     "vi": "con cừu",
+     "fr": "mouton",
+     "use": 0,
+     "takes": [
+      {
+       "start": 272.31,
+       "end": 273.93,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 274.46,
+       "end": 275.87,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1739895465097,
+     "vi": "con dê",
+     "fr": "chèvre",
+     "use": 0,
+     "takes": [
+      {
+       "start": 279.89,
+       "end": 281.19,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 278.24,
+       "end": 279.3,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1739897315399,
+     "vi": "con bò sữa",
+     "fr": "vache laitière",
+     "use": 0,
+     "takes": [
+      {
+       "start": 284.56,
+       "end": 286.1,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1739898266030,
+     "vi": "con vịt",
+     "fr": "canard",
+     "use": 0,
+     "takes": [
+      {
+       "start": 291.84,
+       "end": 292.81,
+       "heard": "con vịt"
+      },
+      {
+       "start": 293.8,
+       "end": 295.08,
+       "heard": "con vịt."
+      }
+     ]
+    },
+    {
+     "id": 1739957491947,
+     "vi": "con lợn",
+     "fr": "cochon",
+     "use": 0,
+     "takes": [
+      {
+       "start": 307.41,
+       "end": 308.12,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1739959104671,
+     "vi": "con thỏ",
+     "fr": "lapin",
+     "use": 0,
+     "takes": [
+      {
+       "start": 314.2,
+       "end": 315.31,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1739959633561,
+     "vi": "con ngựa",
+     "fr": "cheval",
+     "use": 0,
+     "takes": [
+      {
+       "start": 319.78,
+       "end": 321.05,
+       "heard": "con ngựa"
+      }
+     ]
+    },
+    {
+     "id": 1739960615287,
+     "vi": "con gà mái",
+     "fr": "poule",
+     "use": 0,
+     "takes": [
+      {
+       "start": 323.29,
+       "end": 325.83,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 326.5,
+       "end": 328.46,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1739961819031,
+     "vi": "con gà trống",
+     "fr": "coq",
+     "use": 0,
+     "takes": [
+      {
+       "start": 330.3,
+       "end": 332.2,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 332.2,
+       "end": 334.9,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1739970827729,
+     "vi": "con lừa",
+     "fr": "âne",
+     "use": 0,
+     "takes": [
+      {
+       "start": 337.32,
+       "end": 338.88,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 339.62,
+       "end": 341.0,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1740056652333,
+     "vi": "con bò",
+     "fr": "taureau",
+     "use": 0,
+     "takes": [
+      {
+       "start": 346.19,
+       "end": 348.01,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 344.03,
+       "end": 345.29,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 350.72,
+       "end": 352.3,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1740057813183,
+     "vi": "con gà tây",
+     "fr": "dinde",
+     "use": 0,
+     "takes": [
+      {
+       "start": 354.6,
+       "end": 356.2,
+       "heard": "con gà Tây."
+      },
+      {
+       "start": 356.88,
+       "end": 358.33,
+       "heard": "Con gà Tây."
+      }
+     ]
+    },
+    {
+     "id": 1740058580938,
+     "vi": "con chó",
+     "fr": "chien",
+     "use": 0,
+     "takes": [
+      {
+       "start": 361.03,
+       "end": 362.34,
+       "heard": "Con chó."
+      },
+      {
+       "start": 363.07,
+       "end": 364.82,
+       "heard": "Còn cho"
+      }
+     ]
+    },
+    {
+     "id": 1740068464913,
+     "vi": "con mèo",
+     "fr": "chat",
+     "use": 0,
+     "takes": [
+      {
+       "start": 368.71,
+       "end": 370.43,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 366.09,
+       "end": 368.1,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1740072527515,
+     "vi": "con ngỗng",
+     "fr": "oie",
+     "use": 0,
+     "takes": [
+      {
+       "start": 372.41,
+       "end": 373.64,
+       "heard": "Còn ngậu ủng."
+      }
+     ]
+    },
+    {
+     "id": 1740077241536,
+     "vi": "con trâu",
+     "fr": "buffle, buffle d'eau",
+     "use": 0,
+     "takes": [
+      {
+       "start": 377.71,
+       "end": 379.31,
+       "heard": "corrigé à la main"
+      },
+      {
+       "start": 379.31,
+       "end": 381.56,
+       "heard": "corrigé à la main"
+      }
+     ]
+    },
+    {
+     "id": 1740154651886,
+     "vi": "con khỉ",
+     "fr": "singe",
+     "use": 0,
+     "takes": [
+      {
+       "start": 383.96,
+       "end": 385.32,
+       "heard": "Còn khi"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

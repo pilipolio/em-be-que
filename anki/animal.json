@@ -85,7 +85,7 @@
      "end": 39.98
     },
     {
-     "start": 41,
+     "start": 41.0,
      "end": 42.98
     }
    ]
@@ -277,8 +277,22 @@
   "fr": "girafe",
   "image": "img/1733730545222.jpg",
   "thumbnail": "thumb/1733730545222.jpg",
-  "audio": "audio/1733730545222.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1733730545222.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 1,
+   "takes": [
+    {
+     "start": 14.47,
+     "end": 17.09
+    },
+    {
+     "start": 17.99,
+     "end": 19.91
+    }
+   ]
+  }
  },
  {
   "id": 1733731405189,
@@ -286,8 +300,22 @@
   "fr": "jaguar",
   "image": "img/1733731405189.jpg",
   "thumbnail": "thumb/1733731405189.jpg",
-  "audio": "audio/1733731405189.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1733731405189.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 27.03,
+     "end": 29.23
+    },
+    {
+     "start": 29.94,
+     "end": 32.27
+    }
+   ]
+  }
  },
  {
   "id": 1733736382285,
@@ -295,8 +323,22 @@
   "fr": "éléphant",
   "image": "img/1733736382285.jpg",
   "thumbnail": "thumb/1733736382285.jpg",
-  "audio": "audio/1733736382285.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1733736382285.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 38.51,
+     "end": 40.0
+    },
+    {
+     "start": 40.8,
+     "end": 43.21
+    }
+   ]
+  }
  },
  {
   "id": 1733801455233,
@@ -304,8 +346,22 @@
   "fr": "zèbre",
   "image": "img/1733801455233.jpg",
   "thumbnail": "thumb/1733801455233.jpg",
-  "audio": "audio/1733801455233.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1733801455233.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 48.72,
+     "end": 50.65
+    },
+    {
+     "start": 45.8,
+     "end": 48.01
+    }
+   ]
+  }
  },
  {
   "id": 1733802701762,
@@ -313,8 +369,22 @@
   "fr": "panda",
   "image": "img/1733802701762.jpg",
   "thumbnail": "thumb/1733802701762.jpg",
-  "audio": "audio/1733802701762.mp3",
-  "audio_source": "deck"
+  "audio": "voice/1733802701762.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 60.64,
+     "end": 63.45
+    },
+    {
+     "start": 58.34,
+     "end": 60.16
+    }
+   ]
+  }
  },
  {
   "id": 1733817002991,
@@ -322,8 +392,22 @@
   "fr": "cerf",
   "image": "img/1733817002991.jpg",
   "thumbnail": "thumb/1733817002991.jpg",
-  "audio": "audio/1733817002991.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1733817002991.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 79.46,
+     "end": 80.83
+    },
+    {
+     "start": 82.0,
+     "end": 83.7
+    }
+   ]
+  }
  },
  {
   "id": 1733818438441,
@@ -331,8 +415,22 @@
   "fr": "hippopotame",
   "image": "img/1733818438441.jpg",
   "thumbnail": "thumb/1733818438441.jpg",
-  "audio": "audio/1733818438441.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1733818438441.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 93.08,
+     "end": 94.91
+    },
+    {
+     "start": 95.73,
+     "end": 97.58
+    }
+   ]
+  }
  },
  {
   "id": 1737688691741,
@@ -340,8 +438,22 @@
   "fr": "libellule",
   "image": "img/1737688691741.jpg",
   "thumbnail": "thumb/1737688691741.jpg",
-  "audio": "audio/1737688691741.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1737688691741.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 101.0,
+     "end": 102.83
+    },
+    {
+     "start": 103.59,
+     "end": 105.92
+    }
+   ]
+  }
  },
  {
   "id": 1737689233912,
@@ -349,8 +461,18 @@
   "fr": "coccinelle",
   "image": "img/1737689233912.jpg",
   "thumbnail": "thumb/1737689233912.jpg",
-  "audio": "audio/1737689233912.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1737689233912.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 112.13,
+     "end": 114.08
+    }
+   ]
+  }
  },
  {
   "id": 1737689992707,
@@ -358,8 +480,22 @@
   "fr": "grillons",
   "image": "img/1737689992707.jpg",
   "thumbnail": "thumb/1737689992707.jpg",
-  "audio": "audio/1737689992707.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1737689992707.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 125.12,
+     "end": 126.54
+    },
+    {
+     "start": 127.48,
+     "end": 128.87
+    }
+   ]
+  }
  },
  {
   "id": 1737690842783,
@@ -367,8 +503,22 @@
   "fr": "fourmi",
   "image": "img/1737690842783.jpg",
   "thumbnail": "thumb/1737690842783.jpg",
-  "audio": "audio/1737690842783.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1737690842783.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 133.98,
+     "end": 135.96
+    },
+    {
+     "start": 131.39,
+     "end": 133.51
+    }
+   ]
+  }
  },
  {
   "id": 1737691497121,
@@ -376,8 +526,22 @@
   "fr": "termite",
   "image": "img/1737691497121.jpg",
   "thumbnail": "thumb/1737691497121.jpg",
-  "audio": "audio/1737691497121.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1737691497121.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 139.76,
+     "end": 141.13
+    },
+    {
+     "start": 141.9,
+     "end": 143.21
+    }
+   ]
+  }
  },
  {
   "id": 1737691843372,
@@ -385,8 +549,22 @@
   "fr": "moustique",
   "image": "img/1737691843372.jpg",
   "thumbnail": "thumb/1737691843372.jpg",
-  "audio": "audio/1737691843372.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1737691843372.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 146.42,
+     "end": 147.56
+    },
+    {
+     "start": 148.41,
+     "end": 150.8
+    }
+   ]
+  }
  },
  {
   "id": 1737697869502,
@@ -394,8 +572,22 @@
   "fr": "araignée",
   "image": "img/1737697869502.jpg",
   "thumbnail": "thumb/1737697869502.jpg",
-  "audio": "audio/1737697869502.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1737697869502.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 153.32,
+     "end": 154.75
+    },
+    {
+     "start": 155.34,
+     "end": 157.48
+    }
+   ]
+  }
  },
  {
   "id": 1737707161235,
@@ -403,8 +595,22 @@
   "fr": "abeille",
   "image": "img/1737707161235.jpg",
   "thumbnail": "thumb/1737707161235.jpg",
-  "audio": "audio/1737707161235.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1737707161235.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 160.19,
+     "end": 161.41
+    },
+    {
+     "start": 162.58,
+     "end": 163.68
+    }
+   ]
+  }
  },
  {
   "id": 1737708223882,
@@ -412,8 +618,22 @@
   "fr": "scarabée",
   "image": "img/1737708223882.jpg",
   "thumbnail": "thumb/1737708223882.jpg",
-  "audio": "audio/1737708223882.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1737708223882.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 168.21,
+     "end": 170.05
+    },
+    {
+     "start": 170.86,
+     "end": 172.53
+    }
+   ]
+  }
  },
  {
   "id": 1737709458272,
@@ -421,62 +641,160 @@
   "fr": "sauterelle",
   "image": "img/1737709458272.jpg",
   "thumbnail": "thumb/1737709458272.jpg",
-  "audio": "audio/1737709458272.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1737709458272.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 175.71,
+     "end": 177.49
+    },
+    {
+     "start": 178.03,
+     "end": 179.94
+    }
+   ]
+  }
  },
  {
   "id": 1738748669175,
-  "vi": "gấu Bắc Cực",
+  "vi": "con gấu Bắc Cực",
   "fr": "ours polaire",
   "image": "img/1738748669175.jpg",
   "thumbnail": "thumb/1738748669175.jpg",
-  "audio": "audio/1738748669175.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1738748669175.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 183.15,
+     "end": 185.17
+    },
+    {
+     "start": 185.68,
+     "end": 188.16
+    }
+   ]
+  }
  },
  {
   "id": 1738834491523,
-  "vi": "chim cánh cụt",
+  "vi": "con chim cánh cụt",
   "fr": "pingouin",
   "image": "img/1738834491523.jpg",
   "thumbnail": "thumb/1738834491523.jpg",
-  "audio": "audio/1738834491523.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1738834491523.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 196.08,
+     "end": 198.0
+    },
+    {
+     "start": 198.73,
+     "end": 201.39
+    }
+   ]
+  }
  },
  {
   "id": 1738909122112,
-  "vi": "sư tử biển",
+  "vi": "con sư tử biển",
   "fr": "lion de mer",
   "image": "img/1738909122112.jpg",
   "thumbnail": "thumb/1738909122112.jpg",
-  "audio": "audio/1738909122112.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1738909122112.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 213.19,
+     "end": 215.61
+    },
+    {
+     "start": 216.25,
+     "end": 218.84
+    }
+   ]
+  }
  },
  {
   "id": 1739889851106,
-  "vi": "cáo bắc cực",
+  "vi": "con cáo bắc cực",
   "fr": "renard polaire",
   "image": "img/1739889851106.jpg",
   "thumbnail": "thumb/1739889851106.jpg",
-  "audio": "audio/1739889851106.mp3",
-  "audio_source": "deck"
+  "audio": "voice/1739889851106.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 228.71,
+     "end": 230.51
+    },
+    {
+     "start": 230.94,
+     "end": 233.47
+    }
+   ]
+  }
  },
  {
   "id": 1739891004659,
-  "vi": "hải cẩu thật sự",
+  "vi": "con hải cẩu",
   "fr": "phoque",
   "image": "img/1739891004659.jpg",
   "thumbnail": "thumb/1739891004659.jpg",
-  "audio": "audio/1739891004659.mp3",
-  "audio_source": "deck"
+  "audio": "voice/1739891004659.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 243.79,
+     "end": 245.9
+    },
+    {
+     "start": 240.81,
+     "end": 243.05
+    }
+   ]
+  }
  },
  {
   "id": 1739893654827,
-  "vi": "cá voi sát thủ",
+  "vi": "con cá voi sát thủ",
   "fr": "orque",
   "image": "img/1739893654827.jpg",
   "thumbnail": "thumb/1739893654827.jpg",
-  "audio": "audio/1739893654827.mp3",
-  "audio_source": "deck"
+  "audio": "voice/1739893654827.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 257.95,
+     "end": 260.9
+    },
+    {
+     "start": 261.51,
+     "end": 263.66
+    }
+   ]
+  }
  },
  {
   "id": 1739894742074,
@@ -484,8 +802,22 @@
   "fr": "mouton",
   "image": "img/1739894742074.jpg",
   "thumbnail": "thumb/1739894742074.jpg",
-  "audio": "audio/1739894742074.mp3",
-  "audio_source": "deck"
+  "audio": "voice/1739894742074.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 272.31,
+     "end": 273.93
+    },
+    {
+     "start": 274.46,
+     "end": 275.87
+    }
+   ]
+  }
  },
  {
   "id": 1739895465097,
@@ -493,17 +825,41 @@
   "fr": "chèvre",
   "image": "img/1739895465097.jpg",
   "thumbnail": "thumb/1739895465097.jpg",
-  "audio": "audio/1739895465097.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1739895465097.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 279.89,
+     "end": 281.19
+    },
+    {
+     "start": 278.24,
+     "end": 279.3
+    }
+   ]
+  }
  },
  {
   "id": 1739897315399,
-  "vi": "bò sữa",
+  "vi": "con bò sữa",
   "fr": "vache laitière",
   "image": "img/1739897315399.jpg",
   "thumbnail": "thumb/1739897315399.jpg",
-  "audio": "audio/1739897315399.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1739897315399.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 284.56,
+     "end": 286.1
+    }
+   ]
+  }
  },
  {
   "id": 1739898266030,
@@ -511,8 +867,22 @@
   "fr": "canard",
   "image": "img/1739898266030.jpg",
   "thumbnail": "thumb/1739898266030.jpg",
-  "audio": "audio/1739898266030.mp3",
-  "audio_source": "deck"
+  "audio": "voice/1739898266030.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 291.84,
+     "end": 292.81
+    },
+    {
+     "start": 293.8,
+     "end": 295.08
+    }
+   ]
+  }
  },
  {
   "id": 1739957491947,
@@ -520,8 +890,18 @@
   "fr": "cochon",
   "image": "img/1739957491947.jpg",
   "thumbnail": "thumb/1739957491947.jpg",
-  "audio": "audio/1739957491947.mp3",
-  "audio_source": "deck"
+  "audio": "voice/1739957491947.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 307.41,
+     "end": 308.12
+    }
+   ]
+  }
  },
  {
   "id": 1739959104671,
@@ -529,8 +909,18 @@
   "fr": "lapin",
   "image": "img/1739959104671.jpg",
   "thumbnail": "thumb/1739959104671.jpg",
-  "audio": "audio/1739959104671.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1739959104671.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 314.2,
+     "end": 315.31
+    }
+   ]
+  }
  },
  {
   "id": 1739959633561,
@@ -538,26 +928,64 @@
   "fr": "cheval",
   "image": "img/1739959633561.jpg",
   "thumbnail": "thumb/1739959633561.jpg",
-  "audio": "audio/1739959633561.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1739959633561.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 319.78,
+     "end": 321.05
+    }
+   ]
+  }
  },
  {
   "id": 1739960615287,
-  "vi": "gà mái",
+  "vi": "con gà mái",
   "fr": "poule",
   "image": "img/1739960615287.jpg",
   "thumbnail": "thumb/1739960615287.jpg",
-  "audio": "audio/1739960615287.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1739960615287.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 323.29,
+     "end": 325.83
+    },
+    {
+     "start": 326.5,
+     "end": 328.46
+    }
+   ]
+  }
  },
  {
   "id": 1739961819031,
-  "vi": "gà trống",
+  "vi": "con gà trống",
   "fr": "coq",
   "image": "img/1739961819031.jpg",
   "thumbnail": "thumb/1739961819031.jpg",
-  "audio": "audio/1739961819031.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1739961819031.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 330.3,
+     "end": 332.2
+    },
+    {
+     "start": 332.2,
+     "end": 334.9
+    }
+   ]
+  }
  },
  {
   "id": 1739970827729,
@@ -565,8 +993,22 @@
   "fr": "âne",
   "image": "img/1739970827729.jpg",
   "thumbnail": "thumb/1739970827729.jpg",
-  "audio": "audio/1739970827729.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1739970827729.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 337.32,
+     "end": 338.88
+    },
+    {
+     "start": 339.62,
+     "end": 341.0
+    }
+   ]
+  }
  },
  {
   "id": 1740056652333,
@@ -574,17 +1016,49 @@
   "fr": "taureau",
   "image": "img/1740056652333.jpg",
   "thumbnail": "thumb/1740056652333.jpg",
-  "audio": "audio/1740056652333.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1740056652333.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 346.19,
+     "end": 348.01
+    },
+    {
+     "start": 344.03,
+     "end": 345.29
+    },
+    {
+     "start": 350.72,
+     "end": 352.3
+    }
+   ]
+  }
  },
  {
   "id": 1740057813183,
-  "vi": "gà tây",
+  "vi": "con gà tây",
   "fr": "dinde",
   "image": "img/1740057813183.jpg",
   "thumbnail": "thumb/1740057813183.jpg",
-  "audio": "audio/1740057813183.mp3",
-  "audio_source": "deck"
+  "audio": "voice/1740057813183.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 354.6,
+     "end": 356.2
+    },
+    {
+     "start": 356.88,
+     "end": 358.33
+    }
+   ]
+  }
  },
  {
   "id": 1740058580938,
@@ -592,8 +1066,22 @@
   "fr": "chien",
   "image": "img/1740058580938.jpg",
   "thumbnail": "thumb/1740058580938.jpg",
-  "audio": "audio/1740058580938.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1740058580938.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 361.03,
+     "end": 362.34
+    },
+    {
+     "start": 363.07,
+     "end": 364.82
+    }
+   ]
+  }
  },
  {
   "id": 1740068464913,
@@ -601,8 +1089,22 @@
   "fr": "chat",
   "image": "img/1740068464913.jpg",
   "thumbnail": "thumb/1740068464913.jpg",
-  "audio": "audio/1740068464913.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1740068464913.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 368.71,
+     "end": 370.43
+    },
+    {
+     "start": 366.09,
+     "end": 368.1
+    }
+   ]
+  }
  },
  {
   "id": 1740072527515,
@@ -610,8 +1112,18 @@
   "fr": "oie",
   "image": "img/1740072527515.jpg",
   "thumbnail": "thumb/1740072527515.jpg",
-  "audio": "audio/1740072527515.mp3",
-  "audio_source": "deck"
+  "audio": "voice/1740072527515.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 372.41,
+     "end": 373.64
+    }
+   ]
+  }
  },
  {
   "id": 1740077241536,
@@ -619,8 +1131,22 @@
   "fr": "buffle, buffle d'eau",
   "image": "img/1740077241536.jpg",
   "thumbnail": "thumb/1740077241536.jpg",
-  "audio": "audio/1740077241536.mp3",
-  "audio_source": "deck"
+  "audio": "voice/1740077241536.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 377.71,
+     "end": 379.31
+    },
+    {
+     "start": 379.31,
+     "end": 381.56
+    }
+   ]
+  }
  },
  {
   "id": 1740154651886,
@@ -628,8 +1154,18 @@
   "fr": "singe",
   "image": "img/1740154651886.jpg",
   "thumbnail": "thumb/1740154651886.jpg",
-  "audio": "audio/1740154651886.m4a",
-  "audio_source": "macOS voice Linh"
+  "audio": "voice/1740154651886.m4a",
+  "audio_source": "grand-père",
+  "voice": {
+   "recording": "voice/2026-12-05-animaux-2.m4a",
+   "use": 0,
+   "takes": [
+    {
+     "start": 383.96,
+     "end": 385.32
+    }
+   ]
+  }
  },
  {
   "id": 1740155464694,
