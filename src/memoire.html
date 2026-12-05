@@ -3,7 +3,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
 <style>
-  /* Memory game by ear: the first tap on a card says its animal, a second tap on the same card turns it over. */
+  /* Memory game by ear: the first card turns over at once. For the second card, a tap says its animal and a second tap turns it over. */
   :root {
     color-scheme: light;
     --paper: #f5eedc;
@@ -98,7 +98,7 @@
     <h1 class="visually-hidden">Le memory des animaux</h1>
   </header>
   <p class="status">
-    <span>Touche une carte pour l'écouter, touche-la encore pour la retourner.</span>
+    <span>Retourne une carte. Puis touche une carte pour l'écouter, touche-la encore pour la retourner.</span>
     <span>Paires : <strong id="found">0 / 0</strong></span>
   </p>
   <div class="board" id="board" aria-label="Cartes"></div>
@@ -232,7 +232,7 @@
       return;
     }
     say(card.animal);
-    if (opened.length === 1 && ++previews >= PREVIEWS_WHILE_OPEN) reveal(card);
+    if (opened.length === 0 || ++previews >= PREVIEWS_WHILE_OPEN) reveal(card);
     else select(card);
   }
 
