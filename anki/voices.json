@@ -279,7 +279,7 @@
      "id": 1733801455233,
      "vi": "con ngựa vằn",
      "fr": "zèbre",
-     "use": 0,
+     "use": 1,
      "takes": [
       {
        "start": 48.72,
@@ -300,7 +300,7 @@
      "use": 0,
      "takes": [
       {
-       "start": 60.64,
+       "start": 61.3,
        "end": 63.45,
        "heard": "corrigé à la main"
       },
@@ -333,7 +333,7 @@
      "id": 1733818438441,
      "vi": "con hà mã",
      "fr": "hippopotame",
-     "use": 0,
+     "use": 1,
      "takes": [
       {
        "start": 93.08,
@@ -371,6 +371,11 @@
      "fr": "coccinelle",
      "use": 0,
      "takes": [
+      {
+       "start": 109.71,
+       "end": 111.57,
+       "heard": "corrigé à la main"
+      },
       {
        "start": 112.13,
        "end": 114.08,
@@ -598,7 +603,7 @@
      "id": 1739891004659,
      "vi": "con hải cẩu",
      "fr": "phoque",
-     "use": 0,
+     "use": 1,
      "takes": [
       {
        "start": 243.79,
@@ -606,7 +611,7 @@
        "heard": "corrigé à la main"
       },
       {
-       "start": 240.81,
+       "start": 241.3,
        "end": 243.05,
        "heard": "corrigé à la main"
       }
@@ -853,7 +858,7 @@
      "id": 1740068464913,
      "vi": "con mèo",
      "fr": "chat",
-     "use": 0,
+     "use": 1,
      "takes": [
       {
        "start": 368.71,
@@ -861,7 +866,7 @@
        "heard": "corrigé à la main"
       },
       {
-       "start": 366.09,
+       "start": 366.6,
        "end": 368.1,
        "heard": "corrigé à la main"
       }

@@ -350,7 +350,7 @@
   "audio_source": "grand-père",
   "voice": {
    "recording": "voice/2026-12-05-animaux-2.m4a",
-   "use": 0,
+   "use": 1,
    "takes": [
     {
      "start": 48.72,
@@ -376,7 +376,7 @@
    "use": 0,
    "takes": [
     {
-     "start": 60.64,
+     "start": 61.3,
      "end": 63.45
     },
     {
@@ -419,7 +419,7 @@
   "audio_source": "grand-père",
   "voice": {
    "recording": "voice/2026-12-05-animaux-2.m4a",
-   "use": 0,
+   "use": 1,
    "takes": [
     {
      "start": 93.08,
@@ -467,6 +467,10 @@
    "recording": "voice/2026-12-05-animaux-2.m4a",
    "use": 0,
    "takes": [
+    {
+     "start": 109.71,
+     "end": 111.57
+    },
     {
      "start": 112.13,
      "end": 114.08
@@ -760,14 +764,14 @@
   "audio_source": "grand-père",
   "voice": {
    "recording": "voice/2026-12-05-animaux-2.m4a",
-   "use": 0,
+   "use": 1,
    "takes": [
     {
      "start": 243.79,
      "end": 245.9
     },
     {
-     "start": 240.81,
+     "start": 241.3,
      "end": 243.05
     }
    ]
@@ -1093,14 +1097,14 @@
   "audio_source": "grand-père",
   "voice": {
    "recording": "voice/2026-12-05-animaux-2.m4a",
-   "use": 0,
+   "use": 1,
    "takes": [
     {
      "start": 368.71,
      "end": 370.43
     },
     {
-     "start": 366.09,
+     "start": 366.6,
      "end": 368.1
     }
    ]
