@@ -2,12 +2,12 @@
 # requires-python = ">=3.11,<3.13"
 # dependencies = ["torch==2.5.1", "torchaudio==2.5.1", "numpy<2.3"]
 # ///
-"""Force-align the story text to the recording and write word and sentence times into story/hat-de.json.
+"""Force-align the story text to the recording and write word and sentence times into story/<name>.json.
 
 Same aligner as scripts/align_words.py (MMS, one syllable per token), but one clip per scene: the
 scene starts sit in pauses that were found by ear and by silence detection. The sentence times
 come from the words, so the story needs no sentence times by hand.
-Usage: uv run scripts/align_story.py [--dry-run]
+Usage: uv run scripts/align_story.py <name> [--dry-run]
 """
 
 import argparse
@@ -17,8 +17,6 @@ from pathlib import Path
 from align_words import Aligner, decode_audio, energy_decibels, sound_end
 
 ROOT = Path(__file__).resolve().parent.parent
-STORY = ROOT / "story" / "hat-de.json"
-AUDIO = ROOT / "assets" / "story" / "hat-de.mp3"
 LEAD = 0.15  # seconds before the first word of a sentence, so a repeat does not clip it
 MINIMUM_WORD = 0.1
 LOW_SCORE = 0.3
@@ -26,15 +24,18 @@ LOW_SCORE = 0.3
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("name", help="story name, for example hat-de")
     parser.add_argument("--dry-run", action="store_true")
     arguments = parser.parse_args()
-    story = json.loads(STORY.read_text())
+    story_path = ROOT / "story" / f"{arguments.name}.json"
+    story = json.loads(story_path.read_text())
+    audio_path = ROOT / "assets" / story["audio"]
     aligner = Aligner()
     flagged = 0
     for number, scene in enumerate(story["scenes"]):
         sentences = [s for s in story["sentences"] if s["scene"] == number]
         words = [word for sentence in sentences for word in sentence["words"]]
-        samples = decode_audio(AUDIO, scene["start"], scene["end"])
+        samples = decode_audio(audio_path, scene["start"], scene["end"])
         decibels = energy_decibels(samples)
         syllables = [syllable for word in words for syllable in word["vi"].split()]
         spans = aligner.align(samples, syllables)
@@ -68,8 +69,8 @@ def main() -> None:
                 print("      check: " + "; ".join(notes))
     print(f"\n{flagged} word(s) to check by ear")
     if not arguments.dry_run:
-        STORY.write_text(json.dumps(story, ensure_ascii=False, indent=1) + "\n")
-        print(f"wrote {STORY}")
+        story_path.write_text(json.dumps(story, ensure_ascii=False, indent=1) + "\n")
+        print(f"wrote {story_path}")
 
 
 if __name__ == "__main__":

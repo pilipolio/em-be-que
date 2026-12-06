@@ -1,0 +1,56 @@
+# Chú chim nhỏ, told by bà (voice note of 2 Dec 2026). scripts/make_story.py turns this file into story/chim-nho.json.
+# "@title | Vietnamese | French", "@banner | picture | French description | crop position".
+# "@speaker | id | Vietnamese name | French name | picture (optional)". The narrator id is conteuse.
+# "## start | French scene title | pictures": a new scene. The start is in seconds, in a pause.
+# "speaker | Vietnamese | French": one sentence.
+# "_" joins the syllables of one word. "word{meaning}" gives the meaning in this sentence only;
+# other words take their meaning from story/glossaire.tsv.
+@title | Chú chim nhỏ | Le petit oiseau qui voulait découvrir le monde
+@banner | story/img/arbre-ete.jpg | Le petit oiseau s'envole du vieil arbre | 60% 55%
+@speaker | conteuse | Bà kể | la conteuse
+@speaker | chim | Chú chim nhỏ | le petit oiseau | story/img/oiseau.jpg
+@speaker | ong-cay | Ông cây | le vieil arbre | story/img/arbre.jpg
+
+## 0 | Le petit oiseau qui voulait découvrir le monde | story/img/arbre-ete.jpg
+conteuse | Chuyện{l'histoire} chú_chim nhỏ muốn đi khám_phá thế_giới. | L'histoire du petit oiseau qui voulait découvrir le monde.
+
+## 6 | Le petit oiseau et le vieil arbre | story/img/arbre-ete.jpg
+conteuse | Ngày_xưa ngày_xưa, có một chú_chim nhỏ sống trên một ông_cây lớn. | Il était une fois un petit oiseau qui vivait dans un grand vieil arbre.
+conteuse | Từ lúc mới chào_đời, ông_cây ấy đã che_chở chú khỏi gió_sương và giông_bão, | Depuis sa naissance, cet arbre le protégeait du vent, du froid et des orages,
+conteuse | và sưởi_ấm chú dưới những tàn_lá của ông{lui (l'arbre)}. | et le réchauffait sous ses feuilles.
+
+## 25.4 | Le départ | story/img/oiseau.jpg story/img/arbre.jpg
+conteuse | Một ngày_nọ, chú_chim nhỏ nói: | Un jour, le petit oiseau dit :
+chim | Tôi muốn đi khám_phá thế_giới. | Je veux partir découvrir le monde.
+conteuse | Chú nói với ông_cây: | Il dit au vieil arbre :
+chim | Tôi không cần ông{toi (le vieil arbre)} nữa. | Je n'ai plus besoin de toi.
+conteuse | Ông_cây không tìm_cách giữ chú_chim lại{(près de lui)}, | Le vieil arbre ne chercha pas à retenir le petit oiseau,
+conteuse | mà chỉ nhẹ_nhàng chúc chú một chuyến_đi du_lịch thật bình_an. | il lui souhaita seulement, tout doucement, un bon voyage, sans danger.
+
+## 48.7 | Le voyage | story/img/oiseau.jpg
+conteuse | Ngày qua ngày, tháng qua tháng, rồi năm qua năm, | Les jours passèrent, puis les mois, puis les années,
+conteuse | chú_chim nhỏ đã được thấy bao cảnh đẹp tuyệt_vời, | le petit oiseau vit tant de paysages merveilleux,
+conteuse | gặp_gỡ nhiều loài chim khác. | et rencontra beaucoup d'autres oiseaux.
+
+## 63.5 | Les tempêtes | story/img/tempete.jpg
+conteuse | Nhưng đôi_lúc, chú cũng cảm_thấy buồn vì{parce qu'il était} cô_đơn, | Mais parfois, il se sentait aussi triste d'être tout seul,
+conteuse | và chú cũng phải đối_phó với những cơn bão_tố thật đáng_sợ. | et il devait aussi affronter des tempêtes vraiment effrayantes.
+
+## 76.3 | Le retour | story/img/arbre-hiver.jpg
+conteuse | Vào một buổi_tối mùa_đông, mệt_mỏi và lạnh_căm_buốt, | Un soir d'hiver, fatigué et transi de froid,
+conteuse | chú quay_trở_về bên ông_cây già năm_xưa. | il revint auprès du vieil arbre d'autrefois.
+conteuse | Lúc_này, ông_cây đã rụng hết lá, | À ce moment-là, le vieil arbre avait perdu toutes ses feuilles,
+conteuse | và cành_cây cũng trở_nên cằn_cỗi. | et ses branches étaient devenues toutes sèches.
+conteuse | Thế_nhưng, vừa thoáng thấy bóng_dáng chú_chim nhỏ, | Pourtant, dès qu'il aperçut la silhouette du petit oiseau,
+conteuse | ông_cây liền khẽ thì_thầm: | le vieil arbre murmura aussitôt, tout doucement :
+
+## 100.3 | Une place pour toi | story/img/arbre-hiver.jpg
+ong-cay | Lại_đây nào, lúc_nào ông{je (grand-père)} cũng có một chỗ cho con{toi (mon enfant)}. | Viens ici, j'ai toujours une place pour toi.
+
+## 106.1 | Ce que le petit oiseau a compris | story/img/arbre-hiver.jpg
+conteuse | Và ngày{le jour} hôm_đấy, chú_chim nhỏ đã hiểu rằng: | Et ce jour-là, le petit oiseau comprit que
+conteuse | những ai{qui} thật_sự yêu_thương ta | ceux qui nous aiment vraiment
+conteuse | sẽ không bao_giờ trói_buộc ta, | ne nous retiendront jamais,
+conteuse | và họ lúc_nào cũng dành một chỗ cho ta trong lòng họ. | et qu'ils gardent toujours une place pour nous dans leur cœur.
+
+## 122.5 | end

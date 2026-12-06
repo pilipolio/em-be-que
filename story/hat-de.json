@@ -1,7 +1,13 @@
 {
  "title": "Chú nhím Hạt Dẻ",
  "title_fr": "Noisette, le petit hérisson",
+ "source": "story/hat-de.json",
  "audio": "story/hat-de.mp3",
+ "banner": {
+  "image": "story/img/titre.jpg",
+  "alt": "Le hérisson et le lapin sur un banc",
+  "position": "50% 48%"
+ },
  "speakers": {
   "conteuse": {
    "vi": "Bà kể",

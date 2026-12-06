@@ -1,8 +1,17 @@
 # Chú_nhím Hạt Dẻ, told by bà. scripts/make_story.py turns this file into story/hat-de.json.
+# "@title | Vietnamese | French", "@banner | picture | French description | crop position".
+# "@speaker | id | Vietnamese name | French name | picture (optional)". The narrator id is conteuse.
 # "## start | French scene title | pictures": a new scene. The start is in seconds, in a pause.
-# "speaker | Vietnamese | French": one sentence. Speakers: conteuse, hat-de, soc, chuot, tho.
+# "speaker | Vietnamese | French": one sentence.
 # "_" joins the syllables of one word. "word{meaning}" gives the meaning in this sentence only;
 # other words take their meaning from story/glossaire.tsv.
+@title | Chú nhím Hạt Dẻ | Noisette, le petit hérisson
+@banner | story/img/titre.jpg | Le hérisson et le lapin sur un banc | 50% 48%
+@speaker | conteuse | Bà kể | la conteuse
+@speaker | hat-de | Hạt Dẻ | Noisette | story/img/herisson.jpg
+@speaker | soc | Chú sóc | l'écureuil | anki/img/1740155464694.jpg
+@speaker | chuot | Cô bé chuột | la souris | story/img/souris.jpg
+@speaker | tho | Chú thỏ | le lapin | anki/img/1739959104671.jpg
 
 ## 0 | Noisette, le petit hérisson | story/img/herisson.jpg
 conteuse | Ngày_xưa ngày_xưa, trong một khu_rừng xinh_đẹp, | Il était une fois, dans une jolie forêt,

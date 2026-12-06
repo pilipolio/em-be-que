@@ -1,5 +1,5 @@
 <meta charset="utf-8">
-<title>Chú nhím Hạt Dẻ</title>
+<title>Bà kể chuyện</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
 <style>
@@ -36,7 +36,7 @@
     position: relative; flex: none; height: clamp(84px, 15vh, 150px);
     border-radius: 10px; overflow: hidden; border: 1px solid var(--ink);
   }
-  .headline img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 48%; display: block; }
+  .headline img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .headline .title {
     position: absolute; left: 0; right: 0; bottom: 0; padding: 18px 12px 8px;
     background: linear-gradient(transparent, rgb(34 28 24 / 0.7));
@@ -161,7 +161,7 @@
     __NAV__
   </header>
   <div class="headline">
-    <img src="story/img/titre.jpg" alt="Le hérisson et le lapin sur un banc">
+    <img id="banner" src="" alt="">
     <div class="title">
       <h1 lang="vi" id="title"></h1>
       <p lang="fr" id="title-fr"></p>
@@ -213,14 +213,14 @@
       <span aria-hidden="true">Lent</span>
     </button>
   </div>
-  <p class="credit">Images : deck Anki <a href="https://ankiweb.net/shared/info/1119829676" target="_blank" rel="noopener">Bé Học Tiếng Anh</a> et la famille.</p>
+  <p class="credit">Images : <span id="credit-deck">deck Anki <a href="https://ankiweb.net/shared/info/1119829676" target="_blank" rel="noopener">Bé Học Tiếng Anh</a> et </span>la famille.</p>
 
   <section class="review" id="review" aria-label="Réglage des mots" hidden>
     <h2>Réglage des mots</h2>
     <p>Appuie sur Répéter, puis touche le gros bouton (ou Espace) à chaque mot dit.</p>
     <button class="tap" id="review-tap" type="button">Mot !</button>
     <p id="review-status" aria-live="polite"></p>
-    <label for="review-output" id="review-label">À copier dans story/hat-de.json</label>
+    <label for="review-output" id="review-label"></label>
     <textarea id="review-output" readonly spellcheck="false"></textarea>
   </section>
 </div>
@@ -246,6 +246,13 @@
 
   document.getElementById("title").textContent = story.title;
   document.getElementById("title-fr").textContent = story.title_fr;
+  document.title = story.title;
+  const banner = document.getElementById("banner");
+  banner.src = story.banner.image;
+  banner.alt = story.banner.alt;
+  banner.style.objectPosition = story.banner.position;
+  document.getElementById("review-label").textContent = "À copier dans " + story.source;
+  document.getElementById("credit-deck").hidden = !Object.keys(story.credits).some((picture) => picture.startsWith("anki/"));
 
   const scenes = story.scenes.map((scene, number) => {
     const view = document.createElement("div");
@@ -422,7 +429,7 @@
       word.end = i + 1 < taps.length ? taps[i + 1] : sentence.end;
     });
     document.getElementById("review-label").textContent =
-      "Phrase " + (recording.index + 1) + " : remplace « words » dans story/hat-de.json par :";
+      "Phrase " + (recording.index + 1) + " : remplace « words » dans " + story.source + " par :";
     document.getElementById("review-output").value = JSON.stringify(sentence.words, null, 2);
     document.getElementById("review-status").textContent = "C'est noté ! Phrase " + (recording.index + 1) + " corrigée.";
     recording = null;

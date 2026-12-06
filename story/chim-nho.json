@@ -1,0 +1,1532 @@
+{
+ "title": "Chú chim nhỏ",
+ "title_fr": "Le petit oiseau qui voulait découvrir le monde",
+ "source": "story/chim-nho.json",
+ "audio": "story/chim-nho.mp3",
+ "banner": {
+  "image": "story/img/arbre-ete.jpg",
+  "alt": "Le petit oiseau s'envole du vieil arbre",
+  "position": "60% 55%"
+ },
+ "speakers": {
+  "conteuse": {
+   "vi": "Bà kể",
+   "fr": "la conteuse"
+  },
+  "chim": {
+   "vi": "Chú chim nhỏ",
+   "fr": "le petit oiseau",
+   "image": "story/img/oiseau.jpg"
+  },
+  "ong-cay": {
+   "vi": "Ông cây",
+   "fr": "le vieil arbre",
+   "image": "story/img/arbre.jpg"
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "title_fr": "Le petit oiseau qui voulait découvrir le monde",
+   "pictures": [
+    "story/img/arbre-ete.jpg"
+   ],
+   "end": 6.0
+  },
+  {
+   "start": 6.0,
+   "title_fr": "Le petit oiseau et le vieil arbre",
+   "pictures": [
+    "story/img/arbre-ete.jpg"
+   ],
+   "end": 25.4
+  },
+  {
+   "start": 25.4,
+   "title_fr": "Le départ",
+   "pictures": [
+    "story/img/oiseau.jpg",
+    "story/img/arbre.jpg"
+   ],
+   "end": 48.7
+  },
+  {
+   "start": 48.7,
+   "title_fr": "Le voyage",
+   "pictures": [
+    "story/img/oiseau.jpg"
+   ],
+   "end": 63.5
+  },
+  {
+   "start": 63.5,
+   "title_fr": "Les tempêtes",
+   "pictures": [
+    "story/img/tempete.jpg"
+   ],
+   "end": 76.3
+  },
+  {
+   "start": 76.3,
+   "title_fr": "Le retour",
+   "pictures": [
+    "story/img/arbre-hiver.jpg"
+   ],
+   "end": 100.3
+  },
+  {
+   "start": 100.3,
+   "title_fr": "Une place pour toi",
+   "pictures": [
+    "story/img/arbre-hiver.jpg"
+   ],
+   "end": 106.1
+  },
+  {
+   "start": 106.1,
+   "title_fr": "Ce que le petit oiseau a compris",
+   "pictures": [
+    "story/img/arbre-hiver.jpg"
+   ],
+   "end": 122.5
+  }
+ ],
+ "sentences": [
+  {
+   "scene": 0,
+   "speaker": "conteuse",
+   "vi": "Chuyện chú chim nhỏ muốn đi khám phá thế giới.",
+   "fr": "L'histoire du petit oiseau qui voulait découvrir le monde.",
+   "words": [
+    {
+     "vi": "Chuyện",
+     "fr": "l'histoire",
+     "start": 2.15,
+     "end": 2.5
+    },
+    {
+     "vi": "chú chim",
+     "fr": "ami oiseau",
+     "image": "story/img/oiseau.jpg",
+     "start": 2.55,
+     "end": 3.01
+    },
+    {
+     "vi": "nhỏ",
+     "fr": "petit",
+     "start": 3.01,
+     "end": 3.57
+    },
+    {
+     "vi": "muốn",
+     "fr": "vouloir",
+     "start": 3.57,
+     "end": 3.79
+    },
+    {
+     "vi": "đi",
+     "fr": "aller, marcher",
+     "start": 3.79,
+     "end": 3.94
+    },
+    {
+     "vi": "khám phá",
+     "fr": "découvrir",
+     "start": 3.95,
+     "end": 4.49
+    },
+    {
+     "vi": "thế giới.",
+     "fr": "le monde",
+     "start": 4.54,
+     "end": 6.0
+    }
+   ],
+   "start": 2.0,
+   "end": 6.0
+  },
+  {
+   "scene": 1,
+   "speaker": "conteuse",
+   "vi": "Ngày xưa ngày xưa, có một chú chim nhỏ sống trên một ông cây lớn.",
+   "fr": "Il était une fois un petit oiseau qui vivait dans un grand vieil arbre.",
+   "words": [
+    {
+     "vi": "Ngày xưa",
+     "fr": "autrefois (« il était une fois »)",
+     "start": 6.74,
+     "end": 7.54
+    },
+    {
+     "vi": "ngày xưa,",
+     "fr": "autrefois (« il était une fois »)",
+     "start": 7.54,
+     "end": 8.41
+    },
+    {
+     "vi": "có",
+     "fr": "il y a, avoir",
+     "start": 9.12,
+     "end": 9.27
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 9.28,
+     "end": 9.44
+    },
+    {
+     "vi": "chú chim",
+     "fr": "ami oiseau",
+     "image": "story/img/oiseau.jpg",
+     "start": 9.5,
+     "end": 10.0
+    },
+    {
+     "vi": "nhỏ",
+     "fr": "petit",
+     "start": 10.0,
+     "end": 10.88
+    },
+    {
+     "vi": "sống",
+     "fr": "vivre",
+     "start": 10.89,
+     "end": 11.19
+    },
+    {
+     "vi": "trên",
+     "fr": "sur",
+     "start": 11.71,
+     "end": 11.91
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 11.91,
+     "end": 12.23
+    },
+    {
+     "vi": "ông cây",
+     "fr": "le vieil arbre (« grand-père arbre »)",
+     "image": "story/img/arbre.jpg",
+     "start": 12.23,
+     "end": 12.83
+    },
+    {
+     "vi": "lớn.",
+     "fr": "grand",
+     "start": 12.83,
+     "end": 13.13
+    }
+   ],
+   "start": 6.59,
+   "end": 13.13
+  },
+  {
+   "scene": 1,
+   "speaker": "conteuse",
+   "vi": "Từ lúc mới chào đời, ông cây ấy đã che chở chú khỏi gió sương và giông bão,",
+   "fr": "Depuis sa naissance, cet arbre le protégeait du vent, du froid et des orages,",
+   "words": [
+    {
+     "vi": "Từ",
+     "fr": "depuis",
+     "start": 14.29,
+     "end": 14.49
+    },
+    {
+     "vi": "lúc",
+     "fr": "le moment",
+     "start": 14.49,
+     "end": 14.76
+    },
+    {
+     "vi": "mới",
+     "fr": "tout juste",
+     "start": 14.77,
+     "end": 14.97
+    },
+    {
+     "vi": "chào đời,",
+     "fr": "naître",
+     "start": 14.99,
+     "end": 16.57
+    },
+    {
+     "vi": "ông cây",
+     "fr": "le vieil arbre (« grand-père arbre »)",
+     "image": "story/img/arbre.jpg",
+     "start": 16.57,
+     "end": 16.98
+    },
+    {
+     "vi": "ấy",
+     "fr": "ce, cet",
+     "start": 16.99,
+     "end": 17.19
+    },
+    {
+     "vi": "đã",
+     "fr": "(c'est passé)",
+     "start": 17.19,
+     "end": 17.36
+    },
+    {
+     "vi": "che chở",
+     "fr": "protéger",
+     "start": 17.45,
+     "end": 18.05
+    },
+    {
+     "vi": "chú",
+     "fr": "il (un animal)",
+     "start": 18.11,
+     "end": 18.37
+    },
+    {
+     "vi": "khỏi",
+     "fr": "de (loin de)",
+     "start": 19.09,
+     "end": 19.3
+    },
+    {
+     "vi": "gió sương",
+     "fr": "le vent et le froid",
+     "start": 19.31,
+     "end": 19.94
+    },
+    {
+     "vi": "và",
+     "fr": "et",
+     "start": 20.31,
+     "end": 20.48
+    },
+    {
+     "vi": "giông bão,",
+     "fr": "l'orage",
+     "start": 20.49,
+     "end": 21.02
+    }
+   ],
+   "start": 14.14,
+   "end": 21.02
+  },
+  {
+   "scene": 1,
+   "speaker": "conteuse",
+   "vi": "và sưởi ấm chú dưới những tàn lá của ông.",
+   "fr": "et le réchauffait sous ses feuilles.",
+   "words": [
+    {
+     "vi": "và",
+     "fr": "et",
+     "start": 21.88,
+     "end": 22.06
+    },
+    {
+     "vi": "sưởi ấm",
+     "fr": "réchauffer",
+     "start": 22.08,
+     "end": 22.53
+    },
+    {
+     "vi": "chú",
+     "fr": "il (un animal)",
+     "start": 22.6,
+     "end": 23.18
+    },
+    {
+     "vi": "dưới",
+     "fr": "sous",
+     "start": 23.18,
+     "end": 23.43
+    },
+    {
+     "vi": "những",
+     "fr": "les (plusieurs)",
+     "start": 23.44,
+     "end": 23.62
+    },
+    {
+     "vi": "tàn lá",
+     "fr": "le feuillage",
+     "start": 23.66,
+     "end": 24.13
+    },
+    {
+     "vi": "của",
+     "fr": "de (à qui)",
+     "start": 24.22,
+     "end": 24.46
+    },
+    {
+     "vi": "ông.",
+     "fr": "lui (l'arbre)",
+     "start": 24.46,
+     "end": 24.6
+    }
+   ],
+   "start": 21.73,
+   "end": 24.6
+  },
+  {
+   "scene": 2,
+   "speaker": "conteuse",
+   "vi": "Một ngày nọ, chú chim nhỏ nói:",
+   "fr": "Un jour, le petit oiseau dit :",
+   "words": [
+    {
+     "vi": "Một",
+     "fr": "un, une",
+     "start": 26.22,
+     "end": 26.44
+    },
+    {
+     "vi": "ngày nọ,",
+     "fr": "un jour",
+     "start": 26.44,
+     "end": 26.9
+    },
+    {
+     "vi": "chú chim",
+     "fr": "ami oiseau",
+     "image": "story/img/oiseau.jpg",
+     "start": 27.56,
+     "end": 27.98
+    },
+    {
+     "vi": "nhỏ",
+     "fr": "petit",
+     "start": 27.98,
+     "end": 28.24
+    },
+    {
+     "vi": "nói:",
+     "fr": "dire",
+     "start": 28.24,
+     "end": 28.57
+    }
+   ],
+   "start": 26.07,
+   "end": 28.57
+  },
+  {
+   "scene": 2,
+   "speaker": "chim",
+   "vi": "Tôi muốn đi khám phá thế giới.",
+   "fr": "Je veux partir découvrir le monde.",
+   "words": [
+    {
+     "vi": "Tôi",
+     "fr": "je, moi",
+     "start": 29.82,
+     "end": 29.98
+    },
+    {
+     "vi": "muốn",
+     "fr": "vouloir",
+     "start": 29.98,
+     "end": 30.16
+    },
+    {
+     "vi": "đi",
+     "fr": "aller, marcher",
+     "start": 30.16,
+     "end": 30.42
+    },
+    {
+     "vi": "khám phá",
+     "fr": "découvrir",
+     "start": 30.42,
+     "end": 30.92
+    },
+    {
+     "vi": "thế giới.",
+     "fr": "le monde",
+     "start": 30.96,
+     "end": 31.46
+    }
+   ],
+   "start": 29.67,
+   "end": 31.46
+  },
+  {
+   "scene": 2,
+   "speaker": "conteuse",
+   "vi": "Chú nói với ông cây:",
+   "fr": "Il dit au vieil arbre :",
+   "words": [
+    {
+     "vi": "Chú",
+     "fr": "il (un animal)",
+     "start": 33.19,
+     "end": 33.43
+    },
+    {
+     "vi": "nói",
+     "fr": "dire",
+     "start": 33.43,
+     "end": 33.67
+    },
+    {
+     "vi": "với",
+     "fr": "avec",
+     "start": 33.69,
+     "end": 33.9
+    },
+    {
+     "vi": "ông cây:",
+     "fr": "le vieil arbre (« grand-père arbre »)",
+     "image": "story/img/arbre.jpg",
+     "start": 33.91,
+     "end": 34.31
+    }
+   ],
+   "start": 33.04,
+   "end": 34.31
+  },
+  {
+   "scene": 2,
+   "speaker": "chim",
+   "vi": "Tôi không cần ông nữa.",
+   "fr": "Je n'ai plus besoin de toi.",
+   "words": [
+    {
+     "vi": "Tôi",
+     "fr": "je, moi",
+     "start": 35.49,
+     "end": 35.67
+    },
+    {
+     "vi": "không",
+     "fr": "non, ne… pas",
+     "start": 35.67,
+     "end": 35.88
+    },
+    {
+     "vi": "cần",
+     "fr": "avoir besoin de",
+     "start": 36.01,
+     "end": 36.39
+    },
+    {
+     "vi": "ông",
+     "fr": "toi (le vieil arbre)",
+     "start": 36.39,
+     "end": 36.59
+    },
+    {
+     "vi": "nữa.",
+     "fr": "encore, plus",
+     "start": 36.59,
+     "end": 38.67
+    }
+   ],
+   "start": 35.34,
+   "end": 38.67
+  },
+  {
+   "scene": 2,
+   "speaker": "conteuse",
+   "vi": "Ông cây không tìm cách giữ chú chim lại,",
+   "fr": "Le vieil arbre ne chercha pas à retenir le petit oiseau,",
+   "words": [
+    {
+     "vi": "Ông cây",
+     "fr": "le vieil arbre (« grand-père arbre »)",
+     "image": "story/img/arbre.jpg",
+     "start": 38.67,
+     "end": 39.23
+    },
+    {
+     "vi": "không",
+     "fr": "non, ne… pas",
+     "start": 39.49,
+     "end": 39.72
+    },
+    {
+     "vi": "tìm cách",
+     "fr": "chercher à",
+     "start": 39.73,
+     "end": 40.21
+    },
+    {
+     "vi": "giữ",
+     "fr": "garder, retenir",
+     "start": 40.25,
+     "end": 40.48
+    },
+    {
+     "vi": "chú chim",
+     "fr": "ami oiseau",
+     "image": "story/img/oiseau.jpg",
+     "start": 40.49,
+     "end": 40.97
+    },
+    {
+     "vi": "lại,",
+     "fr": "(près de lui)",
+     "start": 40.97,
+     "end": 42.04
+    }
+   ],
+   "start": 38.52,
+   "end": 42.04
+  },
+  {
+   "scene": 2,
+   "speaker": "conteuse",
+   "vi": "mà chỉ nhẹ nhàng chúc chú một chuyến đi du lịch thật bình an.",
+   "fr": "il lui souhaita seulement, tout doucement, un bon voyage, sans danger.",
+   "words": [
+    {
+     "vi": "mà",
+     "fr": "mais plutôt",
+     "start": 42.05,
+     "end": 42.2
+    },
+    {
+     "vi": "chỉ",
+     "fr": "seulement",
+     "start": 42.23,
+     "end": 42.43
+    },
+    {
+     "vi": "nhẹ nhàng",
+     "fr": "délicatement",
+     "start": 42.43,
+     "end": 42.96
+    },
+    {
+     "vi": "chúc",
+     "fr": "souhaiter",
+     "start": 43.02,
+     "end": 43.19
+    },
+    {
+     "vi": "chú",
+     "fr": "il (un animal)",
+     "start": 43.3,
+     "end": 44.1
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 44.1,
+     "end": 44.24
+    },
+    {
+     "vi": "chuyến đi",
+     "fr": "un voyage",
+     "start": 44.3,
+     "end": 44.77
+    },
+    {
+     "vi": "du lịch",
+     "fr": "voyager",
+     "start": 44.78,
+     "end": 45.22
+    },
+    {
+     "vi": "thật",
+     "fr": "vraiment",
+     "start": 45.66,
+     "end": 46.15
+    },
+    {
+     "vi": "bình an.",
+     "fr": "sans danger, en paix",
+     "start": 46.16,
+     "end": 48.7
+    }
+   ],
+   "start": 41.9,
+   "end": 48.7
+  },
+  {
+   "scene": 3,
+   "speaker": "conteuse",
+   "vi": "Ngày qua ngày, tháng qua tháng, rồi năm qua năm,",
+   "fr": "Les jours passèrent, puis les mois, puis les années,",
+   "words": [
+    {
+     "vi": "Ngày",
+     "fr": "le jour",
+     "start": 49.54,
+     "end": 49.84
+    },
+    {
+     "vi": "qua",
+     "fr": "passer",
+     "start": 49.96,
+     "end": 50.2
+    },
+    {
+     "vi": "ngày,",
+     "fr": "le jour",
+     "start": 50.2,
+     "end": 50.46
+    },
+    {
+     "vi": "tháng",
+     "fr": "le mois",
+     "start": 51.34,
+     "end": 51.64
+    },
+    {
+     "vi": "qua",
+     "fr": "passer",
+     "start": 51.74,
+     "end": 51.92
+    },
+    {
+     "vi": "tháng,",
+     "fr": "le mois",
+     "start": 52.0,
+     "end": 53.24
+    },
+    {
+     "vi": "rồi",
+     "fr": "puis",
+     "start": 53.25,
+     "end": 53.56
+    },
+    {
+     "vi": "năm",
+     "fr": "l'année",
+     "start": 53.57,
+     "end": 53.8
+    },
+    {
+     "vi": "qua",
+     "fr": "passer",
+     "start": 53.97,
+     "end": 54.22
+    },
+    {
+     "vi": "năm,",
+     "fr": "l'année",
+     "start": 54.23,
+     "end": 54.43
+    }
+   ],
+   "start": 49.39,
+   "end": 54.43
+  },
+  {
+   "scene": 3,
+   "speaker": "conteuse",
+   "vi": "chú chim nhỏ đã được thấy bao cảnh đẹp tuyệt vời,",
+   "fr": "le petit oiseau vit tant de paysages merveilleux,",
+   "words": [
+    {
+     "vi": "chú chim",
+     "fr": "ami oiseau",
+     "image": "story/img/oiseau.jpg",
+     "start": 56.33,
+     "end": 56.77
+    },
+    {
+     "vi": "nhỏ",
+     "fr": "petit",
+     "start": 56.77,
+     "end": 57.0
+    },
+    {
+     "vi": "đã",
+     "fr": "(c'est passé)",
+     "start": 57.19,
+     "end": 57.36
+    },
+    {
+     "vi": "được",
+     "fr": "avoir la chance de",
+     "start": 57.37,
+     "end": 57.59
+    },
+    {
+     "vi": "thấy",
+     "fr": "voir",
+     "start": 57.67,
+     "end": 58.27
+    },
+    {
+     "vi": "bao",
+     "fr": "tant de",
+     "start": 58.27,
+     "end": 58.59
+    },
+    {
+     "vi": "cảnh",
+     "fr": "le paysage",
+     "start": 58.69,
+     "end": 59.0
+    },
+    {
+     "vi": "đẹp",
+     "fr": "beau",
+     "start": 59.01,
+     "end": 59.19
+    },
+    {
+     "vi": "tuyệt vời,",
+     "fr": "merveilleux",
+     "start": 59.31,
+     "end": 60.91
+    }
+   ],
+   "start": 56.18,
+   "end": 60.91
+  },
+  {
+   "scene": 3,
+   "speaker": "conteuse",
+   "vi": "gặp gỡ nhiều loài chim khác.",
+   "fr": "et rencontra beaucoup d'autres oiseaux.",
+   "words": [
+    {
+     "vi": "gặp gỡ",
+     "fr": "rencontrer",
+     "start": 60.92,
+     "end": 61.67
+    },
+    {
+     "vi": "nhiều",
+     "fr": "beaucoup de",
+     "start": 61.68,
+     "end": 61.99
+    },
+    {
+     "vi": "loài",
+     "fr": "une espèce",
+     "start": 62.0,
+     "end": 62.24
+    },
+    {
+     "vi": "chim",
+     "fr": "oiseau",
+     "image": "story/img/oiseau.jpg",
+     "start": 62.3,
+     "end": 62.63
+    },
+    {
+     "vi": "khác.",
+     "fr": "autre",
+     "start": 62.64,
+     "end": 62.9
+    }
+   ],
+   "start": 60.77,
+   "end": 62.9
+  },
+  {
+   "scene": 4,
+   "speaker": "conteuse",
+   "vi": "Nhưng đôi lúc, chú cũng cảm thấy buồn vì cô đơn,",
+   "fr": "Mais parfois, il se sentait aussi triste d'être tout seul,",
+   "words": [
+    {
+     "vi": "Nhưng",
+     "fr": "mais",
+     "start": 64.36,
+     "end": 64.65
+    },
+    {
+     "vi": "đôi lúc,",
+     "fr": "parfois",
+     "start": 64.66,
+     "end": 65.08
+    },
+    {
+     "vi": "chú",
+     "fr": "il (un animal)",
+     "start": 65.94,
+     "end": 66.14
+    },
+    {
+     "vi": "cũng",
+     "fr": "aussi",
+     "start": 66.16,
+     "end": 66.35
+    },
+    {
+     "vi": "cảm thấy",
+     "fr": "se sentir",
+     "start": 66.4,
+     "end": 67.37
+    },
+    {
+     "vi": "buồn",
+     "fr": "triste",
+     "start": 67.37,
+     "end": 68.37
+    },
+    {
+     "vi": "vì",
+     "fr": "parce qu'il était",
+     "start": 68.37,
+     "end": 68.55
+    },
+    {
+     "vi": "cô đơn,",
+     "fr": "tout seul",
+     "start": 68.67,
+     "end": 69.9
+    }
+   ],
+   "start": 64.21,
+   "end": 69.9
+  },
+  {
+   "scene": 4,
+   "speaker": "conteuse",
+   "vi": "và chú cũng phải đối phó với những cơn bão tố thật đáng sợ.",
+   "fr": "et il devait aussi affronter des tempêtes vraiment effrayantes.",
+   "words": [
+    {
+     "vi": "và",
+     "fr": "et",
+     "start": 69.91,
+     "end": 70.06
+    },
+    {
+     "vi": "chú",
+     "fr": "il (un animal)",
+     "start": 70.09,
+     "end": 70.24
+    },
+    {
+     "vi": "cũng",
+     "fr": "aussi",
+     "start": 70.27,
+     "end": 70.51
+    },
+    {
+     "vi": "phải",
+     "fr": "devoir",
+     "start": 70.57,
+     "end": 71.29
+    },
+    {
+     "vi": "đối phó",
+     "fr": "faire face à",
+     "start": 71.29,
+     "end": 71.98
+    },
+    {
+     "vi": "với",
+     "fr": "avec",
+     "start": 71.99,
+     "end": 72.18
+    },
+    {
+     "vi": "những",
+     "fr": "les (plusieurs)",
+     "start": 72.19,
+     "end": 72.47
+    },
+    {
+     "vi": "cơn",
+     "fr": "(un coup de : tempête, pluie)",
+     "start": 72.61,
+     "end": 72.95
+    },
+    {
+     "vi": "bão tố",
+     "fr": "la tempête",
+     "image": "story/img/tempete.jpg",
+     "start": 72.95,
+     "end": 73.58
+    },
+    {
+     "vi": "thật",
+     "fr": "vraiment",
+     "start": 74.22,
+     "end": 74.5
+    },
+    {
+     "vi": "đáng sợ.",
+     "fr": "effrayant",
+     "start": 74.5,
+     "end": 75.05
+    }
+   ],
+   "start": 69.76,
+   "end": 75.05
+  },
+  {
+   "scene": 5,
+   "speaker": "conteuse",
+   "vi": "Vào một buổi tối mùa đông, mệt mỏi và lạnh căm buốt,",
+   "fr": "Un soir d'hiver, fatigué et transi de froid,",
+   "words": [
+    {
+     "vi": "Vào",
+     "fr": "dans, en",
+     "start": 77.58,
+     "end": 77.78
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 77.78,
+     "end": 77.98
+    },
+    {
+     "vi": "buổi tối",
+     "fr": "le soir",
+     "start": 77.98,
+     "end": 78.51
+    },
+    {
+     "vi": "mùa đông,",
+     "fr": "l'hiver",
+     "image": "story/img/arbre-hiver.jpg",
+     "start": 78.52,
+     "end": 80.73
+    },
+    {
+     "vi": "mệt mỏi",
+     "fr": "fatigué",
+     "start": 80.74,
+     "end": 81.44
+    },
+    {
+     "vi": "và",
+     "fr": "et",
+     "start": 81.44,
+     "end": 81.62
+    },
+    {
+     "vi": "lạnh căm buốt,",
+     "fr": "glacé, transi de froid",
+     "start": 81.62,
+     "end": 82.26
+    }
+   ],
+   "start": 77.43,
+   "end": 82.26
+  },
+  {
+   "scene": 5,
+   "speaker": "conteuse",
+   "vi": "chú quay trở về bên ông cây già năm xưa.",
+   "fr": "il revint auprès du vieil arbre d'autrefois.",
+   "words": [
+    {
+     "vi": "chú",
+     "fr": "il (un animal)",
+     "start": 83.21,
+     "end": 83.4
+    },
+    {
+     "vi": "quay trở về",
+     "fr": "revenir",
+     "start": 83.47,
+     "end": 84.43
+    },
+    {
+     "vi": "bên",
+     "fr": "auprès de",
+     "start": 84.43,
+     "end": 84.75
+    },
+    {
+     "vi": "ông cây",
+     "fr": "le vieil arbre (« grand-père arbre »)",
+     "image": "story/img/arbre.jpg",
+     "start": 84.75,
+     "end": 85.15
+    },
+    {
+     "vi": "già",
+     "fr": "vieux",
+     "start": 85.15,
+     "end": 85.47
+    },
+    {
+     "vi": "năm xưa.",
+     "fr": "d'autrefois",
+     "start": 85.47,
+     "end": 86.03
+    }
+   ],
+   "start": 83.06,
+   "end": 86.03
+  },
+  {
+   "scene": 5,
+   "speaker": "conteuse",
+   "vi": "Lúc này, ông cây đã rụng hết lá,",
+   "fr": "À ce moment-là, le vieil arbre avait perdu toutes ses feuilles,",
+   "words": [
+    {
+     "vi": "Lúc này,",
+     "fr": "à ce moment-là",
+     "start": 87.73,
+     "end": 88.53
+    },
+    {
+     "vi": "ông cây",
+     "fr": "le vieil arbre (« grand-père arbre »)",
+     "image": "story/img/arbre.jpg",
+     "start": 88.53,
+     "end": 89.01
+    },
+    {
+     "vi": "đã",
+     "fr": "(c'est passé)",
+     "start": 89.01,
+     "end": 89.19
+    },
+    {
+     "vi": "rụng",
+     "fr": "tomber (les feuilles)",
+     "start": 89.19,
+     "end": 89.47
+    },
+    {
+     "vi": "hết",
+     "fr": "tout, jusqu'au dernier",
+     "start": 89.49,
+     "end": 89.76
+    },
+    {
+     "vi": "lá,",
+     "fr": "la feuille",
+     "start": 89.77,
+     "end": 90.03
+    }
+   ],
+   "start": 87.58,
+   "end": 90.03
+  },
+  {
+   "scene": 5,
+   "speaker": "conteuse",
+   "vi": "và cành cây cũng trở nên cằn cỗi.",
+   "fr": "et ses branches étaient devenues toutes sèches.",
+   "words": [
+    {
+     "vi": "và",
+     "fr": "et",
+     "start": 90.91,
+     "end": 91.07
+    },
+    {
+     "vi": "cành cây",
+     "fr": "la branche",
+     "start": 91.11,
+     "end": 91.66
+    },
+    {
+     "vi": "cũng",
+     "fr": "aussi",
+     "start": 91.71,
+     "end": 91.87
+    },
+    {
+     "vi": "trở nên",
+     "fr": "devenir",
+     "start": 91.91,
+     "end": 92.27
+    },
+    {
+     "vi": "cằn cỗi.",
+     "fr": "tout sec, sans vie",
+     "start": 92.35,
+     "end": 92.98
+    }
+   ],
+   "start": 90.76,
+   "end": 92.98
+  },
+  {
+   "scene": 5,
+   "speaker": "conteuse",
+   "vi": "Thế nhưng, vừa thoáng thấy bóng dáng chú chim nhỏ,",
+   "fr": "Pourtant, dès qu'il aperçut la silhouette du petit oiseau,",
+   "words": [
+    {
+     "vi": "Thế nhưng,",
+     "fr": "pourtant",
+     "start": 94.17,
+     "end": 95.48
+    },
+    {
+     "vi": "vừa",
+     "fr": "à peine, dès que",
+     "start": 95.48,
+     "end": 95.67
+    },
+    {
+     "vi": "thoáng",
+     "fr": "un instant",
+     "start": 95.7,
+     "end": 95.95
+    },
+    {
+     "vi": "thấy",
+     "fr": "voir",
+     "start": 95.96,
+     "end": 96.12
+    },
+    {
+     "vi": "bóng dáng",
+     "fr": "la silhouette",
+     "start": 96.12,
+     "end": 96.63
+    },
+    {
+     "vi": "chú chim",
+     "fr": "ami oiseau",
+     "image": "story/img/oiseau.jpg",
+     "start": 96.64,
+     "end": 97.06
+    },
+    {
+     "vi": "nhỏ,",
+     "fr": "petit",
+     "start": 97.06,
+     "end": 98.42
+    }
+   ],
+   "start": 94.02,
+   "end": 98.42
+  },
+  {
+   "scene": 5,
+   "speaker": "conteuse",
+   "vi": "ông cây liền khẽ thì thầm:",
+   "fr": "le vieil arbre murmura aussitôt, tout doucement :",
+   "words": [
+    {
+     "vi": "ông cây",
+     "fr": "le vieil arbre (« grand-père arbre »)",
+     "image": "story/img/arbre.jpg",
+     "start": 98.42,
+     "end": 98.81
+    },
+    {
+     "vi": "liền",
+     "fr": "aussitôt",
+     "start": 98.82,
+     "end": 99.12
+    },
+    {
+     "vi": "khẽ",
+     "fr": "doucement",
+     "start": 99.12,
+     "end": 99.34
+    },
+    {
+     "vi": "thì thầm:",
+     "fr": "murmurer",
+     "start": 99.36,
+     "end": 100.3
+    }
+   ],
+   "start": 98.27,
+   "end": 100.3
+  },
+  {
+   "scene": 6,
+   "speaker": "ong-cay",
+   "vi": "Lại đây nào, lúc nào ông cũng có một chỗ cho con.",
+   "fr": "Viens ici, j'ai toujours une place pour toi.",
+   "words": [
+    {
+     "vi": "Lại đây",
+     "fr": "viens ici",
+     "start": 100.92,
+     "end": 101.4
+    },
+    {
+     "vi": "nào,",
+     "fr": "allez !",
+     "start": 101.4,
+     "end": 102.56
+    },
+    {
+     "vi": "lúc nào",
+     "fr": "toujours (avec « cũng »)",
+     "start": 102.57,
+     "end": 103.37
+    },
+    {
+     "vi": "ông",
+     "fr": "je (grand-père)",
+     "start": 103.37,
+     "end": 103.55
+    },
+    {
+     "vi": "cũng",
+     "fr": "aussi",
+     "start": 103.55,
+     "end": 103.73
+    },
+    {
+     "vi": "có",
+     "fr": "il y a, avoir",
+     "start": 103.73,
+     "end": 103.89
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 103.89,
+     "end": 104.03
+    },
+    {
+     "vi": "chỗ",
+     "fr": "une place",
+     "start": 104.13,
+     "end": 104.4
+    },
+    {
+     "vi": "cho",
+     "fr": "pour",
+     "start": 104.41,
+     "end": 104.59
+    },
+    {
+     "vi": "con.",
+     "fr": "toi (mon enfant)",
+     "start": 104.66,
+     "end": 104.9
+    }
+   ],
+   "start": 100.77,
+   "end": 104.9
+  },
+  {
+   "scene": 7,
+   "speaker": "conteuse",
+   "vi": "Và ngày hôm đấy, chú chim nhỏ đã hiểu rằng:",
+   "fr": "Et ce jour-là, le petit oiseau comprit que",
+   "words": [
+    {
+     "vi": "Và",
+     "fr": "et",
+     "start": 107.48,
+     "end": 107.9
+    },
+    {
+     "vi": "ngày",
+     "fr": "le jour",
+     "start": 107.9,
+     "end": 108.18
+    },
+    {
+     "vi": "hôm đấy,",
+     "fr": "ce jour-là",
+     "start": 108.18,
+     "end": 108.74
+    },
+    {
+     "vi": "chú chim",
+     "fr": "ami oiseau",
+     "image": "story/img/oiseau.jpg",
+     "start": 109.52,
+     "end": 109.94
+    },
+    {
+     "vi": "nhỏ",
+     "fr": "petit",
+     "start": 109.94,
+     "end": 110.23
+    },
+    {
+     "vi": "đã",
+     "fr": "(c'est passé)",
+     "start": 110.23,
+     "end": 110.45
+    },
+    {
+     "vi": "hiểu",
+     "fr": "comprendre",
+     "start": 110.45,
+     "end": 110.69
+    },
+    {
+     "vi": "rằng:",
+     "fr": "que",
+     "start": 110.73,
+     "end": 111.01
+    }
+   ],
+   "start": 107.33,
+   "end": 111.01
+  },
+  {
+   "scene": 7,
+   "speaker": "conteuse",
+   "vi": "những ai thật sự yêu thương ta",
+   "fr": "ceux qui nous aiment vraiment",
+   "words": [
+    {
+     "vi": "những",
+     "fr": "les (plusieurs)",
+     "start": 111.97,
+     "end": 112.27
+    },
+    {
+     "vi": "ai",
+     "fr": "qui",
+     "start": 112.27,
+     "end": 112.42
+    },
+    {
+     "vi": "thật sự",
+     "fr": "vraiment",
+     "start": 112.45,
+     "end": 113.11
+    },
+    {
+     "vi": "yêu thương",
+     "fr": "aimer",
+     "start": 113.11,
+     "end": 113.65
+    },
+    {
+     "vi": "ta",
+     "fr": "nous",
+     "start": 113.75,
+     "end": 113.94
+    }
+   ],
+   "start": 111.82,
+   "end": 113.94
+  },
+  {
+   "scene": 7,
+   "speaker": "conteuse",
+   "vi": "sẽ không bao giờ trói buộc ta,",
+   "fr": "ne nous retiendront jamais,",
+   "words": [
+    {
+     "vi": "sẽ",
+     "fr": "(plus tard, futur)",
+     "start": 114.55,
+     "end": 114.75
+    },
+    {
+     "vi": "không",
+     "fr": "non, ne… pas",
+     "start": 114.75,
+     "end": 114.97
+    },
+    {
+     "vi": "bao giờ",
+     "fr": "jamais (avec « không »)",
+     "start": 114.97,
+     "end": 115.44
+    },
+    {
+     "vi": "trói buộc",
+     "fr": "attacher, retenir",
+     "start": 115.49,
+     "end": 115.99
+    },
+    {
+     "vi": "ta,",
+     "fr": "nous",
+     "start": 116.09,
+     "end": 117.09
+    }
+   ],
+   "start": 114.4,
+   "end": 117.09
+  },
+  {
+   "scene": 7,
+   "speaker": "conteuse",
+   "vi": "và họ lúc nào cũng dành một chỗ cho ta trong lòng họ.",
+   "fr": "et qu'ils gardent toujours une place pour nous dans leur cœur.",
+   "words": [
+    {
+     "vi": "và",
+     "fr": "et",
+     "start": 117.09,
+     "end": 117.31
+    },
+    {
+     "vi": "họ",
+     "fr": "ils",
+     "start": 117.31,
+     "end": 117.61
+    },
+    {
+     "vi": "lúc nào",
+     "fr": "toujours (avec « cũng »)",
+     "start": 117.61,
+     "end": 118.21
+    },
+    {
+     "vi": "cũng",
+     "fr": "aussi",
+     "start": 118.29,
+     "end": 118.56
+    },
+    {
+     "vi": "dành",
+     "fr": "garder, réserver",
+     "start": 118.56,
+     "end": 118.86
+    },
+    {
+     "vi": "một",
+     "fr": "un, une",
+     "start": 118.86,
+     "end": 119.02
+    },
+    {
+     "vi": "chỗ",
+     "fr": "une place",
+     "start": 119.1,
+     "end": 119.37
+    },
+    {
+     "vi": "cho",
+     "fr": "pour",
+     "start": 119.4,
+     "end": 119.55
+    },
+    {
+     "vi": "ta",
+     "fr": "nous",
+     "start": 119.68,
+     "end": 119.87
+    },
+    {
+     "vi": "trong",
+     "fr": "dans",
+     "start": 120.58,
+     "end": 120.81
+    },
+    {
+     "vi": "lòng",
+     "fr": "le cœur",
+     "start": 120.82,
+     "end": 121.11
+    },
+    {
+     "vi": "họ.",
+     "fr": "ils",
+     "start": 121.16,
+     "end": 122.5
+    }
+   ],
+   "start": 116.94,
+   "end": 122.5
+  }
+ ],
+ "credits": {
+  "story/img/arbre-ete.jpg": "Image envoyée par la famille",
+  "story/img/arbre-hiver.jpg": "Image envoyée par la famille",
+  "story/img/arbre.jpg": "Image envoyée par la famille",
+  "story/img/oiseau.jpg": "Image envoyée par la famille",
+  "story/img/tempete.jpg": "Image envoyée par la famille"
+ }
+}

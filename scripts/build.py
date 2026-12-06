@@ -1,6 +1,6 @@
 """Build dist/index.html (the song), dist/animaux.html (the animal game) and dist/imagier.html (all animals),
 dist/memoire.html (memory game with the family voices),
-dist/histoire.html (the story told by bà, from story/hat-de.json).
+and one page per story told by bà (STORIES, from story/<name>.json).
 
 The song audio goes into the page as a data URI. The images stay as files in dist/img.
 The animal pages read anki/animal.json; its pictures and sounds stay as files in dist/anki.
@@ -17,6 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
+STORIES = {"histoire.html": "hat-de", "histoire-oiseau.html": "chim-nho"}
 STANDALONE_HEAD = (
     '<!doctype html>\n<html lang="fr">\n<head>\n<meta charset="utf-8">\n'
     '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
@@ -48,10 +49,11 @@ def main() -> None:
         page = (ROOT / "src" / name).read_text()
         write(page.replace("__ANIMALS__", json.dumps(animals, ensure_ascii=False)), name)
 
-    story = json.loads((ROOT / "story" / "hat-de.json").read_text())
     shutil.copytree(ROOT / "assets" / "story", DIST / "story", dirs_exist_ok=True)
-    page = (ROOT / "src" / "histoire.html").read_text()
-    write(page.replace("__STORY__", json.dumps(story, ensure_ascii=False)), "histoire.html")
+    template = (ROOT / "src" / "histoire.html").read_text()
+    for name, story_name in STORIES.items():
+        story = json.loads((ROOT / "story" / f"{story_name}.json").read_text())
+        write(template.replace("__STORY__", json.dumps(story, ensure_ascii=False)), name)
 
 
 def write(page: str, name: str) -> None:
