@@ -1001,7 +1001,7 @@
   "audio_source": "grand-père",
   "voice": {
    "recording": "voice/2026-12-05-animaux-2.m4a",
-   "use": 0,
+   "use": 1,
    "takes": [
     {
      "start": 337.32,
@@ -1142,11 +1142,11 @@
    "use": 0,
    "takes": [
     {
-     "start": 377.71,
-     "end": 379.31
+     "start": 378.0,
+     "end": 379.43
     },
     {
-     "start": 379.31,
+     "start": 380.15,
      "end": 381.56
     }
    ]

@@ -781,7 +781,7 @@
      "id": 1739970827729,
      "vi": "con lừa",
      "fr": "âne",
-     "use": 0,
+     "use": 1,
      "takes": [
       {
        "start": 337.32,
@@ -892,12 +892,12 @@
      "use": 0,
      "takes": [
       {
-       "start": 377.71,
-       "end": 379.31,
+       "start": 378.0,
+       "end": 379.43,
        "heard": "corrigé à la main"
       },
       {
-       "start": 379.31,
+       "start": 380.15,
        "end": 381.56,
        "heard": "corrigé à la main"
       }
