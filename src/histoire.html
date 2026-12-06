@@ -301,8 +301,7 @@
       return button;
     }));
     document.getElementById("fr").textContent = sentence.fr;
-    document.getElementById("progress").textContent =
-      story.scenes[sentence.scene].title_fr + " · phrase " + (index + 1) + " sur " + sentences.length;
+    document.getElementById("progress").textContent = "Phrase " + (index + 1) + " sur " + sentences.length;
     refreshReview();
   }
 
