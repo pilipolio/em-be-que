@@ -63,7 +63,9 @@ def runs(recording: str, spans: list[tuple[float, float]]) -> None:
             if level > RUN_LEVEL and first is None:
                 first = i
             elif level <= RUN_LEVEL and first is not None:
-                found.append(f"{start + first * RUN_STEP:.2f}-{start + i * RUN_STEP:.2f}({loudness[first:i].max():.0f})")
+                found.append(
+                    f"{start + first * RUN_STEP:.2f}-{start + i * RUN_STEP:.2f}({loudness[first:i].max():.0f})"
+                )
                 first = None
         print(f"{start:.2f}-{end:.2f}  {'  '.join(found)}")
 
