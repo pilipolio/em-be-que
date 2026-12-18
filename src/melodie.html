@@ -1,0 +1,1081 @@
+<meta charset="utf-8">
+<title>La mélodie d’ông ngoại</title>
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #f5eedc; --paper-deep: #eadfc4; --ink: #29251e; --muted: #655c4d;
+    --line: #c9ba98; --red: #af3e31; --green: #296347; --card: #fffcf4;
+    --font: "Be Vietnam Pro", system-ui, sans-serif;
+  }
+  [hidden] { display: none !important; }
+  body { margin: 0; padding: 14px max(12px, env(safe-area-inset-right)) 32px max(12px, env(safe-area-inset-left)); color: var(--ink); background: var(--paper); font-family: var(--font); }
+  .melody-page { max-width: 860px; margin: 22px auto 0; }
+  .stage { border: 1px solid var(--line); border-radius: 18px; overflow: hidden; background: var(--card); }
+  .stage-top { display: flex; align-items: center; gap: clamp(10px, 3vw, 22px); padding: clamp(10px, 2.4vw, 18px) clamp(12px, 3vw, 22px) 4px; }
+  .stage-top img { width: clamp(64px, 14vw, 104px); aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 3px solid var(--green); flex: none; }
+  h1, p { margin: 0; }
+  h1 { font-size: clamp(2.1rem, 7vw, 3.8rem); line-height: 1.05; letter-spacing: -.04em; }
+  h1 .lead { color: var(--muted); opacity: .55; font-weight: 500; }
+  .voices { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; font-size: .9rem; font-weight: 650; }
+  .voices span { display: inline-flex; align-items: center; gap: 6px; }
+  .voices i { width: 22px; height: 6px; border-radius: 3px; background: var(--green); }
+  .voices .me i { background: var(--red); }
+  .picture-tools { display: flex; justify-content: flex-end; gap: 6px; padding: 4px clamp(10px, 2.4vw, 18px) 0; }
+  .toggle { min-height: 36px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--muted); font: 600 .85rem var(--font); }
+  .toggle[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .toggle span { font-weight: 750; }
+  #melody { display: block; width: 100%; height: clamp(240px, 44vw, 370px); touch-action: manipulation; }
+  .controls { display: flex; justify-content: center; flex-wrap: wrap; gap: clamp(8px, 2.4vw, 16px); padding: 6px 12px clamp(12px, 2.6vw, 20px); }
+  button { touch-action: manipulation; font-family: inherit; cursor: pointer; }
+  button:disabled { opacity: .4; cursor: default; }
+  button:focus-visible, summary:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .action { display: grid; align-content: center; justify-items: center; gap: 4px; width: clamp(64px, 16vw, 86px); min-height: clamp(64px, 15vw, 82px); padding: 4px 2px; border: 0; border-radius: 16px; background: var(--green); color: white; font-size: clamp(.72rem, 2.3vw, .9rem); font-weight: 650; }
+  .action svg { width: clamp(26px, 6vw, 34px); height: clamp(26px, 6vw, 34px); }
+  .action.name { background: var(--card); color: var(--green); border: 2px solid var(--green); font-size: clamp(.9rem, 3vw, 1.15rem); }
+  #record, #replay { background: var(--red); }
+  [data-playing="true"], #record[data-recording="true"] { outline: 3px solid var(--ink); outline-offset: 2px; }
+  .status { min-height: 1.4em; padding: 0 14px 12px; text-align: center; font-size: .95rem; color: var(--muted); }
+  .animal-picker { display: flex; gap: 10px; justify-content: center; margin: 14px 0; }
+  .animal-picker a { width: 60px; height: 48px; border: 2px solid var(--line); border-radius: 9px; overflow: hidden; }
+  .animal-picker img { width: 100%; height: 100%; object-fit: cover; }
+  .animal-picker a[aria-current], .animal-picker a:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+  details { margin-top: 12px; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+  summary { min-height: 44px; align-content: center; cursor: pointer; font-weight: 650; }
+  details p { margin: 6px 0 10px; max-width: 76ch; }
+  details h2 { margin: 18px 0 4px; font-size: 1rem; color: var(--ink); }
+  .row { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin: 6px 0 10px; }
+  select { min-height: 40px; max-width: 100%; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink); font: .95rem var(--font); padding: 4px 8px; }
+  label { display: inline-flex; gap: 6px; align-items: center; min-height: 32px; }
+  .tech { display: block; width: 100%; height: 270px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+  .legend { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 4px 0 8px; font-size: .82rem; }
+  .legend span { display: inline-flex; gap: 5px; align-items: center; }
+  .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
+  .numbers { margin: 4px 0; padding-left: 18px; }
+  pre { overflow-x: auto; padding: 8px 10px; border-radius: 10px; background: var(--paper-deep); color: var(--ink); font-size: .78rem; white-space: pre-wrap; }
+  @media (max-width: 480px) { .tech { height: 240px; } }
+</style>
+
+<header>__NAV__</header>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="speaker-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></symbol>
+  <symbol id="microphone-icon" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3" fill="currentColor"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4m-4 0h8"/></g></symbol>
+  <symbol id="play-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M6 3v18l15-9z"/></symbol>
+  <symbol id="stop-icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3" fill="currentColor"/></symbol>
+</svg>
+
+<main class="melody-page">
+  <section class="stage" aria-labelledby="word">
+    <div class="stage-top">
+      <img id="animal-picture" alt="">
+      <div>
+        <h1 id="word" lang="vi"></h1>
+        <div class="voices" aria-hidden="true"><span><i></i>ông ngoại</span><span class="me"><i></i>Moi</span></div>
+      </div>
+    </div>
+    <div class="picture-tools" role="group" aria-label="Dessin">
+      <button type="button" class="toggle" id="style-line" aria-pressed="true">Ligne</button>
+      <button type="button" class="toggle" id="style-bubbles" aria-pressed="false">Bulles</button>
+      <button type="button" class="toggle" id="zoom" aria-pressed="false">Zoom sur <span lang="vi" id="zoom-name"></span></button>
+    </div>
+    <canvas id="melody" role="img" aria-label="Mélodie d’ông ngoại"></canvas>
+    <div class="controls" role="group" aria-label="Pratique">
+      <button id="reference" type="button" class="action" aria-label="Écouter ông ngoại" disabled><svg aria-hidden="true"><use href="#speaker-icon"/></svg>Écouter</button>
+      <button id="name-only" type="button" class="action name" disabled><svg aria-hidden="true"><use href="#speaker-icon"/></svg><span lang="vi"></span></button>
+      <button id="record" type="button" class="action" aria-label="Enregistrer ta voix" disabled><svg aria-hidden="true"><use id="record-icon" href="#microphone-icon"/></svg><span id="record-label">Parler</span></button>
+      <button id="replay" type="button" class="action" aria-label="Réécouter ta voix" disabled><svg aria-hidden="true"><use href="#play-icon"/></svg>Rejouer</button>
+    </div>
+    <p class="status" id="status" role="status"></p>
+  </section>
+  <nav class="animal-picker" aria-label="Choisir un animal"></nav>
+
+  <details id="parents">
+    <summary>Pour les parents · coulisses de l’expérience</summary>
+    <p>La ligne verte suit la hauteur de la voix d’ông ngoại pendant qu’il parle ; un petit animal la parcourt au rythme du son. Quand l’enfant parle, sa ligne rouge se dessine sur la même image, en direct. Chaque voix est dessinée autour de sa propre hauteur moyenne (le trait pointillé du milieu), en demi-tons : une voix grave d’adulte et une voix aiguë d’enfant tiennent sur la même image. Le haut et le bas de l’image sont à dix demi-tons du milieu.</p>
+    <p>Le mot <i lang="vi">con</i> est pâle : ông ngoại le dit en montant avant une pause, ce n’est pas la mélodie à copier. Le nom de l’animal, sur fond beige, porte le ton. Les pointillés marquent une voix rauque ou grinçante : forte, mais trop irrégulière pour que le suivi soit sûr. Un trou dans une ligne veut dire qu’aucune hauteur n’a été trouvée.</p>
+    <p>La page ne donne ni note ni score : comparer les courbes de deux voix différentes n’est pas assez fiable pour juger. Elle montre, l’adulte écoute.</p>
+    <p id="tones"></p>
+
+    <h2>Choisir un enregistrement</h2>
+    <div class="row">
+      <select id="clip-select" aria-label="Enregistrement d’ông ngoại"></select>
+    </div>
+    <div class="row" role="radiogroup" aria-label="Placer la courbe de l’enfant">
+      <span>Placer la ligne rouge :</span>
+      <label><input type="radio" name="align" value="end" checked> fin de la voix sur fin de la voix</label>
+      <label><input type="radio" name="align" value="start"> début sur début</label>
+    </div>
+    <p>L’axe horizontal est le temps réel, sans étirement. Le nom est la dernière syllabe : aligner les fins le place sous celui d’ông ngoại même si l’enfant ne dit pas <i lang="vi">con</i>. Pendant l’enregistrement, la ligne rouge part du début de la ligne verte.</p>
+
+    <h2>Voix d’ông ngoại, en hertz</h2>
+    <canvas class="tech" id="tech-reference" role="img" aria-label="Hauteur en hertz, confiance et volume de la voix d’ông ngoại"></canvas>
+    <div class="legend" id="legend-reference"></div>
+    <ul class="numbers" id="reference-numbers"></ul>
+    <p id="agreement"></p>
+
+    <h2>Dernière prise, en hertz</h2>
+    <canvas class="tech" id="tech-take" role="img" aria-label="Hauteur en hertz, confiance et volume de la dernière prise"></canvas>
+    <div class="legend" id="legend-take"></div>
+    <ul class="numbers" id="take-numbers"><li>Pas encore de prise.</li></ul>
+
+    <h2>Moteur et micro</h2>
+    <ul class="numbers" id="engine-numbers"></ul>
+    <pre id="microphone-settings">Le micro n’a pas encore été ouvert.</pre>
+  </details>
+</main>
+<audio id="family-voice" preload="auto"></audio>
+<audio id="child-voice" preload="none"></audio>
+
+<script type="module">
+  import { startRecording, yinFrequencies } from "./practice-audio.js";
+  import {
+    FRAME_SECONDS, SAMPLE_RATE, PitchTracker, StreamResampler, TONE_HINTS, compareWithOffline, decodeClip, describe,
+    estimateNameStart, loudnessOf, semitones, tonesOf,
+  } from "./pitch-tracker.js";
+
+  const clips = __MELODY_CLIPS__;
+  const offlineTracker = __TRACKER__;
+  // A child's voice can pass 500 Hz; the model reaches 2 kHz, but a wider band only adds room for octave slips.
+  const VOICE_RANGE = { fmin: 50, fmax: 1000 };
+  const VIEW = 10; // semitones above and below each voice's middle
+  const STOP_AFTER_SILENCE = 0.9;
+  const MAX_RECORDING_MS = 5000;
+  const GREEN = "#296347";
+  const RED = "#af3e31";
+  const YIN_COLOUR = "#7a5c99";
+
+  const byId = (id) => document.getElementById(id);
+  const params = new URLSearchParams(location.search);
+  const clip = clips.find((item) => String(item.id) === params.get("clip"))
+    || clips.find((item) => item.fr === params.get("animal")) || clips[0];
+  const name = clip.vi.replace(/^con\s+/u, "");
+  const familyVoice = byId("family-voice");
+  const childVoice = byId("child-voice");
+  const canvas = byId("melody");
+  const status = byId("status");
+  const buttons = { reference: byId("reference"), name: byId("name-only"), record: byId("record"), replay: byId("replay") };
+  const thumbnail = new Image();
+  thumbnail.src = "anki/" + clip.thumbnail;
+  thumbnail.onload = () => requestRender();
+
+  // Page text for this clip.
+  document.title = "La mélodie d’ông ngoại · " + clip.vi;
+  byId("animal-picture").src = "anki/" + clip.image;
+  byId("animal-picture").alt = clip.fr;
+  const lead = document.createElement("span");
+  lead.className = "lead";
+  lead.textContent = clip.vi.slice(0, clip.vi.length - name.length);
+  byId("word").replaceChildren(lead, name);
+  byId("zoom-name").textContent = name;
+  buttons.name.querySelector("span").textContent = name;
+  buttons.name.setAttribute("aria-label", "Écouter " + name);
+  familyVoice.src = "anki/" + clip.audio;
+  byId("tones").replaceChildren(...tonesOf(name).flatMap(({ syllable, tone }, index) => {
+    const word = document.createElement("i");
+    word.lang = "vi";
+    word.textContent = syllable;
+    const late = tone === "hỏi" || tone === "ngã" ? " Ce ton est parmi les derniers que les enfants maîtrisent." : "";
+    return [index ? " " : "", word, ` : ton ${tone}, ${TONE_HINTS[tone]}.${late}`];
+  }));
+  const picker = document.querySelector(".animal-picker");
+  for (const item of clips.filter((entry) => entry.syllableStart !== null)) {
+    const link = document.createElement("a");
+    link.href = "?clip=" + item.id;
+    if (item === clip) link.setAttribute("aria-current", "page");
+    const picture = document.createElement("img");
+    picture.src = "anki/" + item.thumbnail;
+    picture.alt = item.fr;
+    link.append(picture);
+    picker.append(link);
+  }
+  const select = byId("clip-select");
+  for (const item of clips) {
+    const option = new Option(`${item.fr} · ${item.vi}${item.syllableStart !== null ? " (repère manuel)" : ""}`, item.id);
+    option.selected = item === clip;
+    select.append(option);
+  }
+  select.addEventListener("change", () => { location.search = "?clip=" + select.value; });
+
+  // State.
+  const reference = { melody: null, raw: null, yin: null, source: null, nameStart: null, nameSource: null };
+  let take = null; // { melody, raw, yin, live, url, liveFrames, settings }
+  let style = "line";
+  let zoom = false;
+  let alignment = "end";
+  let captureState = "idle";
+  let captureNumber = 0;
+  let recorder = null;
+  let liveRaw = null;
+  let liveAnchor = null; // the offset that puts the first sound of the live take under ông ngoại's start
+  let glide = null;
+  let playing = null; // { who, audio, until }
+  let view = null;
+  let tracker = null;
+  let trackerError = null;
+  const engine = { loadMs: null, detectMs: [], pushMs: [], inputRate: null, frames: 0 };
+
+  function setStatus(text) { status.textContent = text; }
+
+  function updateControls() {
+    const idle = captureState === "idle";
+    const recording = captureState === "recording";
+    const ready = reference.melody !== null;
+    buttons.reference.disabled = !idle || !ready;
+    buttons.name.disabled = !idle || !ready || reference.nameStart === null;
+    buttons.record.disabled = !(recording || (idle && ready && tracker && !trackerError));
+    buttons.record.dataset.recording = String(recording);
+    buttons.record.setAttribute("aria-label", recording ? "Arrêter l’enregistrement" : "Enregistrer ta voix");
+    byId("record-label").textContent = recording ? "Stop" : "Parler";
+    byId("record-icon").setAttribute("href", recording ? "#stop-icon" : "#microphone-icon");
+    buttons.replay.disabled = !idle || !take?.url;
+  }
+
+  // Drawing geometry shared by both picture styles.
+  function prepare(target) {
+    const box = target.getBoundingClientRect();
+    const scale = window.devicePixelRatio || 1;
+    const width = Math.max(1, Math.round(box.width * scale));
+    const height = Math.max(1, Math.round(box.height * scale));
+    if (target.width !== width || target.height !== height) {
+      target.width = width;
+      target.height = height;
+    }
+    const context = target.getContext("2d");
+    context.setTransform(scale, 0, 0, scale, 0, 0);
+    context.clearRect(0, 0, box.width, box.height);
+    return { context, width: box.width, height: box.height };
+  }
+
+  const font = (size, weight = 600) => `${weight} ${size}px ${getComputedStyle(document.body).fontFamily}`;
+  const clampView = (value) => Math.max(-VIEW, Math.min(VIEW, value));
+  const easeInOut = (value) => value < 0.5 ? 2 * value * value : 1 - (-2 * value + 2) ** 2 / 2;
+
+  // Semitone points around the voice's middle, lightly smoothed (median of three) inside each sounding stretch.
+  function pointsOf(melody) {
+    if (!melody?.middle) return [];
+    const values = melody.frames.map((frame) => frame.kind === "silent" ? null : semitones(frame.hz, melody.middle));
+    return melody.frames.map((frame, index) => {
+      if (values[index] === null) return null;
+      const near = [values[index - 1], values[index], values[index + 1]].filter((value) => value !== null && value !== undefined);
+      near.sort((a, b) => a - b);
+      return { time: frame.time, st: near.length === 3 ? near[1] : values[index], kind: frame.kind, loudness: frame.loudness };
+    });
+  }
+
+  function valueAt(points, time) {
+    const index = Math.round(time / FRAME_SECONDS);
+    for (let distance = 0; distance < 40; distance++) {
+      const before = points[index - distance];
+      if (before) return before.st;
+      const after = distance < 10 ? points[index + distance] : null;
+      if (after) return after.st;
+    }
+    return 0;
+  }
+
+  // Where the child's line sits on ông ngoại's time axis.
+  function referenceAnchor() {
+    return zoom && reference.nameStart !== null ? reference.nameStart : reference.melody.start;
+  }
+
+  function finalOffset() {
+    if (!take?.melody || take.melody.start === null) return referenceAnchor();
+    if (alignment === "end") return reference.melody.end - take.melody.end;
+    return referenceAnchor() - take.melody.start;
+  }
+
+  function takeOffset(now) {
+    if (take?.live) return liveAnchor ?? referenceAnchor() - take.head;
+    if (glide) {
+      const progress = Math.min(1, (now - glide.started) / 650);
+      if (progress >= 1) glide = null;
+      else return glide.from + (finalOffset() - glide.from) * easeInOut(progress);
+    }
+    return finalOffset();
+  }
+
+  function targetView(now) {
+    const melody = reference.melody;
+    let from = zoom && reference.nameStart !== null ? reference.nameStart - 0.12 : melody.start - 0.2;
+    let to = melody.end + 0.25;
+    if (take?.melody && take.melody.start !== null) {
+      const offset = takeOffset(now);
+      from = Math.min(from, take.melody.start + offset - 0.15);
+      to = Math.max(to, take.melody.end + offset + 0.2);
+    }
+    if (take?.live) to = Math.max(to, take.head + takeOffset(now) + 0.15);
+    if (to - from < 1.1) {
+      const middle = (from + to) / 2;
+      from = middle - 0.55;
+      to = middle + 0.55;
+    }
+    return { from, to };
+  }
+
+  function drawMelody(now) {
+    const { context, width, height } = prepare(canvas);
+    const left = 44;
+    const right = 30;
+    const top = 30;
+    const bottom = 40;
+    const plotHeight = height - top - bottom;
+    const y = (value) => top + (VIEW - clampView(value)) / (2 * VIEW) * plotHeight;
+
+    context.fillStyle = "#fffcf4";
+    context.fillRect(0, 0, width, height);
+    if (!reference.melody) {
+      context.fillStyle = "#655c4d";
+      context.font = font(16);
+      context.textAlign = "center";
+      context.fillText("…", width / 2, height / 2);
+      return false;
+    }
+
+    const target = targetView(now);
+    if (!view) view = target;
+    view = { from: view.from + (target.from - view.from) * 0.18, to: view.to + (target.to - view.to) * 0.18 };
+    const settled = Math.abs(view.from - target.from) < 0.002 && Math.abs(view.to - target.to) < 0.002;
+    if (settled) view = target;
+    const x = (time) => left + (time - view.from) / (view.to - view.from) * (width - left - right);
+
+    // Bands: the middle of each voice, and five semitones above and below it.
+    context.save();
+    context.lineWidth = 1;
+    context.strokeStyle = "#eadfc4";
+    for (const level of [-5, 5]) {
+      context.beginPath();
+      context.moveTo(left, y(level));
+      context.lineTo(width - 8, y(level));
+      context.stroke();
+    }
+    context.strokeStyle = "#c9ba98";
+    context.lineWidth = 2;
+    context.setLineDash([6, 6]);
+    context.beginPath();
+    context.moveTo(left, y(0));
+    context.lineTo(width - 8, y(0));
+    context.stroke();
+    context.restore();
+    context.fillStyle = "#655c4d";
+    context.font = font(12);
+    context.textAlign = "left";
+    context.fillText("▲ aigu", 6, top - 10);
+    context.fillText("▼ grave", 6, height - 10);
+
+    // The animal name on a beige ground; "con" stays pale.
+    const nameStart = reference.nameStart;
+    const labelY = height - bottom + 26;
+    context.textAlign = "center";
+    if (nameStart !== null) {
+      const zoneStart = Math.max(left, x(nameStart));
+      const zoneEnd = Math.min(width - 8, x(reference.melody.end + 0.12));
+      context.fillStyle = "rgba(234, 223, 196, 0.55)";
+      context.beginPath();
+      context.roundRect(zoneStart, top - 6, Math.max(0, zoneEnd - zoneStart), plotHeight + 12, 10);
+      context.fill();
+      context.fillStyle = "#29251e";
+      context.font = font(20, 750);
+      context.fillText(name, (zoneStart + zoneEnd) / 2, labelY);
+      const leadEnd = x(nameStart);
+      const leadStart = x(reference.melody.start);
+      if (leadEnd > left + 20) {
+        context.fillStyle = "rgba(101, 92, 77, 0.6)";
+        context.font = font(15, 500);
+        context.fillText("con", Math.max(left + 16, (leadStart + leadEnd) / 2), labelY);
+      }
+      // A name without pitch must show as missing, not vanish.
+      const named = reference.melody.frames.filter((frame) => frame.time >= nameStart && frame.kind !== "silent");
+      if (named.length < 3) {
+        context.save();
+        context.strokeStyle = "rgba(175, 62, 49, 0.35)";
+        context.lineWidth = 2;
+        context.beginPath();
+        for (let offset = -plotHeight; offset < zoneEnd - zoneStart; offset += 14) {
+          context.moveTo(zoneStart + offset, top + plotHeight);
+          context.lineTo(zoneStart + offset + plotHeight, top);
+        }
+        context.rect(zoneStart, top, zoneEnd - zoneStart, plotHeight);
+        context.clip();
+        context.stroke();
+        context.restore();
+        context.fillStyle = "#af3e31";
+        context.font = font(30, 750);
+        context.fillText("?", (zoneStart + zoneEnd) / 2, y(0) + 10);
+      }
+    } else {
+      context.fillStyle = "#29251e";
+      context.font = font(20, 750);
+      context.fillText(clip.vi, (x(reference.melody.start) + x(reference.melody.end)) / 2, labelY);
+    }
+
+    context.save();
+    context.beginPath();
+    context.rect(left - 14, 0, width - left + 6, height);
+    context.clip();
+    const referencePoints = pointsOf(reference.melody);
+    const referenceTime = playing?.who === "reference" ? playing.audio.currentTime : null;
+    drawVoice(context, referencePoints, { x, y, colour: GREEN, offset: 0, played: referenceTime, nameStart });
+    let takePoints = [];
+    let offset = 0;
+    const takeTime = playing?.who === "take" ? playing.audio.currentTime : null;
+    if (take?.melody?.middle) {
+      offset = takeOffset(now);
+      takePoints = pointsOf(take.melody);
+      drawVoice(context, takePoints, { x, y, colour: RED, offset, played: takeTime, nameStart: null });
+    } else if (take?.live) {
+      offset = takeOffset(now);
+    }
+    context.restore();
+
+    // Travelling markers: the animal rides ông ngoại's line, a little red face rides the child's.
+    const size = Math.max(15, Math.min(24, height * 0.07));
+    const referenceMarker = referenceTime !== null ? referenceTime : reference.melody.start;
+    const markerTime = Math.max(reference.melody.start, Math.min(reference.melody.end, referenceMarker));
+    const quiet = playing?.who !== "reference" && (take?.live || playing?.who === "take");
+    drawAnimal(context, x(markerTime), y(valueAt(referencePoints, markerTime)), size, quiet ? 0.45 : 1);
+    if (take?.live) {
+      const lastFrame = take.melody?.frames[take.melody.frames.length - 1];
+      const sounding = lastFrame && lastFrame.kind !== "silent";
+      const value = takePoints.length ? valueAt(takePoints, take.head) : 0;
+      const loud = sounding ? Math.max(0, Math.min(1, (lastFrame.loudness - take.melody.peak + 30) / 30)) : 0;
+      drawFace(context, x(take.head + offset), y(value), size * (0.75 + 0.35 * loud), sounding ? 1 : 0.55);
+    } else if (takeTime !== null && takePoints.length) {
+      const time = Math.max(take.melody.start, Math.min(take.melody.end, takeTime));
+      drawFace(context, x(time + offset), y(valueAt(takePoints, time)), size * 0.9, 1);
+    }
+    return !settled;
+  }
+
+  function drawVoice(context, points, { x, y, colour, offset, played, nameStart }) {
+    const shade = (point) => {
+      let alpha = nameStart !== null && point.time < nameStart ? 0.32 : 1;
+      if (played !== null && point.time > played) alpha *= 0.3;
+      return alpha;
+    };
+    context.strokeStyle = colour;
+    context.fillStyle = colour;
+    context.lineCap = "round";
+    context.lineJoin = "round";
+    if (style === "bubbles") {
+      const peak = Math.max(...points.filter(Boolean).map((point) => point.loudness));
+      for (const point of points) {
+        if (!point) continue;
+        const loud = Math.max(0, Math.min(1, (point.loudness - peak + 30) / 30));
+        const radius = 2.5 + 8 * loud;
+        context.globalAlpha = shade(point) * (point.kind === "voiced" ? 0.75 : 0.9);
+        context.beginPath();
+        context.arc(x(point.time + offset), y(point.st), radius, 0, 2 * Math.PI);
+        if (point.kind === "voiced") context.fill();
+        else {
+          context.lineWidth = 2;
+          context.stroke();
+        }
+      }
+      context.globalAlpha = 1;
+      return;
+    }
+    // Consecutive pieces of one look go into one path, so pale stretches do not darken where pieces overlap.
+    let run = null;
+    const finish = () => {
+      if (!run) return;
+      context.globalAlpha = run.alpha;
+      context.lineWidth = run.width;
+      context.setLineDash(run.rough ? [2, 7] : []);
+      context.stroke();
+      run = null;
+    };
+    for (let index = 1; index < points.length; index++) {
+      const from = points[index - 1];
+      const to = points[index];
+      if (!from || !to || Math.abs(to.st - from.st) > 5) {
+        finish();
+        continue;
+      }
+      const rough = from.kind === "rough" || to.kind === "rough";
+      const lead = nameStart !== null && to.time < nameStart;
+      const look = { alpha: Math.min(shade(from), shade(to)), width: lead || rough ? 4 : 7, rough };
+      if (!run || run.alpha !== look.alpha || run.width !== look.width || run.rough !== look.rough || run.last !== index - 1) {
+        finish();
+        run = look;
+        context.beginPath();
+        context.moveTo(x(from.time + offset), y(from.st));
+      }
+      context.lineTo(x(to.time + offset), y(to.st));
+      run.last = index;
+    }
+    finish();
+    // A lone voiced frame still shows as a dot.
+    for (let index = 0; index < points.length; index++) {
+      const point = points[index];
+      if (!point || points[index - 1] || points[index + 1]) continue;
+      context.globalAlpha = shade(point);
+      context.beginPath();
+      context.arc(x(point.time + offset), y(point.st), 3, 0, 2 * Math.PI);
+      context.fill();
+    }
+    context.setLineDash([]);
+    context.globalAlpha = 1;
+  }
+
+  function drawAnimal(context, cx, cy, radius, alpha) {
+    context.save();
+    context.globalAlpha = alpha;
+    context.beginPath();
+    context.arc(cx, cy, radius + 3, 0, 2 * Math.PI);
+    context.fillStyle = GREEN;
+    context.fill();
+    context.beginPath();
+    context.arc(cx, cy, radius, 0, 2 * Math.PI);
+    context.clip();
+    if (thumbnail.complete && thumbnail.naturalWidth) {
+      const side = Math.min(thumbnail.naturalWidth, thumbnail.naturalHeight);
+      context.drawImage(thumbnail, (thumbnail.naturalWidth - side) / 2, (thumbnail.naturalHeight - side) / 2, side, side,
+        cx - radius, cy - radius, radius * 2, radius * 2);
+    } else {
+      context.fillStyle = "#fffcf4";
+      context.fill();
+    }
+    context.restore();
+  }
+
+  function drawFace(context, cx, cy, radius, alpha) {
+    context.save();
+    context.globalAlpha = alpha;
+    context.fillStyle = RED;
+    context.strokeStyle = "#fffcf4";
+    context.lineWidth = 3;
+    context.beginPath();
+    context.arc(cx, cy, radius, 0, 2 * Math.PI);
+    context.fill();
+    context.stroke();
+    context.fillStyle = "#fffcf4";
+    for (const side of [-1, 1]) {
+      context.beginPath();
+      context.arc(cx + side * radius * 0.35, cy - radius * 0.2, radius * 0.12, 0, 2 * Math.PI);
+      context.fill();
+    }
+    context.lineWidth = Math.max(1.5, radius * 0.12);
+    context.beginPath();
+    context.arc(cx, cy + radius * 0.05, radius * 0.42, 0.15 * Math.PI, 0.85 * Math.PI);
+    context.stroke();
+    context.restore();
+  }
+
+  // The parent chart: Hz on a log axis over the clip's real time, with confidence and loudness strips.
+  function drawTech(target, data, colour) {
+    const { context, width, height } = prepare(target);
+    const left = 46;
+    const right = 10;
+    const pitchTop = 10;
+    const pitchHeight = height - 130;
+    const confidenceTop = pitchTop + pitchHeight + 12;
+    const stripHeight = 38;
+    const loudnessTop = confidenceTop + stripHeight + 10;
+    const axisY = loudnessTop + stripHeight + 16;
+    const duration = Math.max(0.5, data?.melody?.duration ?? 1);
+    const x = (time) => left + time / duration * (width - left - right);
+    const low = 50;
+    const high = 1000;
+    const y = (hz) => pitchTop + (1 - Math.log(Math.max(low, Math.min(high, hz)) / low) / Math.log(high / low)) * pitchHeight;
+    context.fillStyle = "#fffcf4";
+    context.fillRect(0, 0, width, height);
+    context.font = font(11, 500);
+    context.fillStyle = "#655c4d";
+    context.strokeStyle = "#eadfc4";
+    context.lineWidth = 1;
+    context.textAlign = "right";
+    for (const hz of [50, 100, 200, 400, 800]) {
+      context.beginPath();
+      context.moveTo(left, y(hz));
+      context.lineTo(width - right, y(hz));
+      context.stroke();
+      context.fillText(hz + " Hz", left - 4, y(hz) + 4);
+    }
+    context.fillText("conf.", left - 4, confidenceTop + stripHeight / 2 + 4);
+    context.fillText("dB", left - 4, loudnessTop + stripHeight / 2 + 4);
+    context.textAlign = "center";
+    for (let second = 0; second <= duration + 1e-6; second += duration > 3 ? 1 : 0.5) {
+      context.beginPath();
+      context.moveTo(x(second), pitchTop);
+      context.lineTo(x(second), loudnessTop + stripHeight);
+      context.stroke();
+      context.fillText(second.toFixed(1) + " s", x(second), axisY);
+    }
+    context.strokeStyle = "#c9ba98";
+    context.strokeRect(left, confidenceTop, width - left - right, stripHeight);
+    context.strokeRect(left, loudnessTop, width - left - right, stripHeight);
+    if (!data?.melody) return;
+
+    const { melody, offline, yin, nameStart, nameSource } = data;
+    if (nameStart !== null && nameStart !== undefined) {
+      context.save();
+      context.strokeStyle = "#29251e";
+      context.lineWidth = 1.5;
+      context.setLineDash(nameSource === "manual" ? [] : [5, 4]);
+      context.beginPath();
+      context.moveTo(x(nameStart), pitchTop);
+      context.lineTo(x(nameStart), loudnessTop + stripHeight);
+      context.stroke();
+      context.restore();
+      context.fillStyle = "#29251e";
+      context.textAlign = "left";
+      context.fillText(nameSource === "manual" ? "nom (repère)" : "nom (estimé)", x(nameStart) + 4, pitchTop + 12);
+    }
+    // Offline file: a thin dark line through its voiced frames.
+    if (offline) {
+      context.strokeStyle = "#29251e";
+      context.lineWidth = 1.2;
+      context.beginPath();
+      offline.hz.forEach((hz, index) => {
+        const voiced = offline.confidence[index] >= 0.5;
+        const previous = index > 0 && offline.confidence[index - 1] >= 0.5;
+        if (!voiced) return;
+        if (previous) context.lineTo(x(index * FRAME_SECONDS), y(hz));
+        else context.moveTo(x(index * FRAME_SECONDS), y(hz));
+      });
+      context.stroke();
+    }
+    for (const frame of melody.frames) {
+      const cx = x(frame.time);
+      if (frame.kind === "silent") {
+        context.fillStyle = "rgba(101, 92, 77, 0.22)";
+        context.fillRect(cx - 1, y(frame.hz) - 1, 2, 2);
+      } else if (frame.kind === "rough") {
+        context.strokeStyle = colour;
+        context.lineWidth = 1.5;
+        context.beginPath();
+        context.arc(cx, y(frame.hz), 3.2, 0, 2 * Math.PI);
+        context.stroke();
+      } else {
+        context.fillStyle = colour;
+        context.globalAlpha = 0.35 + 0.65 * frame.confidence;
+        context.beginPath();
+        context.arc(cx, y(frame.hz), 3, 0, 2 * Math.PI);
+        context.fill();
+        context.globalAlpha = 1;
+      }
+      const bar = Math.max(0, Math.min(1, frame.confidence)) * stripHeight;
+      context.fillStyle = frame.kind === "voiced" ? colour : frame.kind === "rough" ? "#b07a3a" : "#c9ba98";
+      context.fillRect(cx - 1, confidenceTop + stripHeight - bar, Math.max(1.5, x(FRAME_SECONDS) - x(0) - 0.5), bar);
+    }
+    context.strokeStyle = "#29251e";
+    context.setLineDash([3, 3]);
+    context.beginPath();
+    context.moveTo(left, confidenceTop + stripHeight / 2);
+    context.lineTo(width - right, confidenceTop + stripHeight / 2);
+    context.stroke();
+    context.setLineDash([]);
+    const loudY = (db) => loudnessTop + stripHeight * (1 - (Math.max(-70, Math.min(0, db)) + 70) / 70);
+    context.strokeStyle = "#655c4d";
+    context.lineWidth = 1.5;
+    context.beginPath();
+    melody.frames.forEach((frame, index) => index ? context.lineTo(x(frame.time), loudY(frame.loudness)) : context.moveTo(x(frame.time), loudY(frame.loudness)));
+    context.stroke();
+    context.strokeStyle = "#b07a3a";
+    context.setLineDash([4, 3]);
+    context.beginPath();
+    context.moveTo(left, loudY(melody.peak - 20));
+    context.lineTo(width - right, loudY(melody.peak - 20));
+    context.stroke();
+    context.setLineDash([]);
+    if (yin) {
+      context.strokeStyle = YIN_COLOUR;
+      context.lineWidth = 1.4;
+      yin.forEach((hz, index) => {
+        if (hz === null) return;
+        const cx = x((index * 240 + 315) / SAMPLE_RATE);
+        const cy = y(hz);
+        context.beginPath();
+        context.moveTo(cx - 3, cy - 3);
+        context.lineTo(cx + 3, cy + 3);
+        context.moveTo(cx + 3, cy - 3);
+        context.lineTo(cx - 3, cy + 3);
+        context.stroke();
+      });
+    }
+  }
+
+  function legend(id, colour, withOffline) {
+    const items = [
+      [`<i class="swatch" style="background:${colour}"></i>SwiftF0 dans le navigateur, voisé (confiance ≥ 0,5)`],
+      [`<i class="swatch" style="border:2px solid ${colour}"></i>rauque : confiance 0,15–0,5, fort, près de la voix`],
+      [`<i class="swatch" style="background:rgba(101,92,77,.3)"></i>sans voix (valeur brute du modèle)`],
+      [`<span style="color:${YIN_COLOUR};font-weight:700">×</span>ancien suivi YIN`],
+    ];
+    if (withOffline) items.splice(1, 0, ["<i class=\"swatch\" style=\"background:#29251e;height:2px;border-radius:0\"></i>fichier hors ligne (Python)"]);
+    items.push(["<i class=\"swatch\" style=\"background:#b07a3a;height:2px;border-radius:0\"></i>seuil de volume des passages rauques"]);
+    byId(id).innerHTML = items.map(([html]) => `<span>${html}</span>`).join("");
+  }
+
+  let renderPending = false;
+  function requestRender() {
+    if (renderPending) return;
+    renderPending = true;
+    requestAnimationFrame((now) => {
+      renderPending = false;
+      const moving = drawMelody(now);
+      if (moving || playing || take?.live || glide) requestRender();
+    });
+  }
+
+  function renderTech() {
+    drawTech(byId("tech-reference"), reference, GREEN);
+    drawTech(byId("tech-take"), take?.melody ? { ...take, nameStart: null } : null, RED);
+  }
+
+  function describeCanvas() {
+    const parts = [`Mélodie d’ông ngoại pour ${clip.vi}`];
+    if (take?.melody?.voicedCount) parts.push("et ta mélodie en rouge sur la même image");
+    canvas.setAttribute("aria-label", parts.join(", ") + ".");
+  }
+
+  function listNumbers(id, lines) {
+    byId(id).replaceChildren(...lines.map((line) => {
+      const item = document.createElement("li");
+      item.textContent = line;
+      return item;
+    }));
+  }
+
+  const hz = (value) => value ? Math.round(value) + " Hz" : "—";
+  const seconds = (value) => value === null || value === undefined ? "—" : value.toFixed(2).replace(".", ",") + " s";
+  const percent = (value) => (100 * value).toFixed(1).replace(".", ",") + " %";
+  const average = (values) => values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : null;
+
+  function showEngine() {
+    const lines = [
+      trackerError ? `Suivi SwiftF0 indisponible (${trackerError}). Lancez python3 scripts/prepare_pitch.py, puis rechargez.`
+        : `Suivi : SwiftF0 0.3.0 dans un worker, ONNX Runtime Web (WebAssembly, un fil)${engine.loadMs !== null ? `, chargé en ${Math.round(engine.loadMs)} ms` : ""}.`,
+      `Fichier de référence : ${offlineTracker.tracker}, ${offlineTracker.fmin}–${offlineTracker.fmax} Hz. Navigateur : même bande pour ông ngoại, ${VOICE_RANGE.fmin}–${VOICE_RANGE.fmax} Hz pour le micro.`,
+    ];
+    const detect = average(engine.detectMs);
+    if (detect !== null) lines.push(`Analyse d’un enregistrement entier : ${detect.toFixed(1).replace(".", ",")} ms en moyenne.`);
+    const push = average(engine.pushMs);
+    if (push !== null) {
+      lines.push(`En direct : ${engine.frames} trames, ${push.toFixed(1).replace(".", ",")} ms de calcul par paquet de micro. Une trame est sûre 10 trames plus tard : environ 160 ms de retard, plus le paquet du micro (${engine.inputRate ? Math.round(2048 / engine.inputRate * 1000) : "—"} ms).`);
+    }
+    listNumbers("engine-numbers", lines);
+  }
+
+  function showReferenceNumbers() {
+    const melody = reference.melody;
+    const source = reference.source === "browser" ? "SwiftF0 dans le navigateur" : "fichier hors ligne (le suivi du navigateur n’a pas démarré)";
+    const label = reference.nameStart === null ? "inconnu" : seconds(reference.nameStart) + (reference.nameSource === "manual" ? " (repère à la main)" : " (estimé après la pause de con)");
+    listNumbers("reference-numbers", [
+      `Courbe : ${source}.`,
+      `Hauteur du milieu : ${hz(melody.middle)}. ${melody.voicedCount} trames voisées, ${melody.roughCount} rauques, sur ${melody.frames.length} (16 ms chacune).`,
+      `Voix de ${seconds(melody.start)} à ${seconds(melody.end)} ; début du nom : ${label}.`,
+    ]);
+  }
+
+  function showAgreement(result) {
+    const paragraph = byId("agreement");
+    if (!result) {
+      paragraph.textContent = "";
+      return;
+    }
+    Object.assign(paragraph.dataset, {
+      coverage: result.coverage.toFixed(4), agreement: result.agreement.toFixed(4), lag: result.lag,
+      offlineVoiced: result.offlineVoiced, found: result.found, close: result.close, extra: result.extra,
+      medianError: result.medianError.toFixed(4), browserFrames: result.browserFrames, offlineFrames: result.offlineFrames,
+    });
+    const lag = result.lag ? ` Meilleur accord avec un décalage de ${result.lag} trame(s).` : "";
+    paragraph.textContent = `Navigateur contre fichier hors ligne : ${result.found} des ${result.offlineVoiced} trames voisées hors ligne sont voisées ici (${percent(result.coverage)}), et ${percent(result.agreement)} de celles-ci à moins d’un demi-ton (écart médian ${result.medianError.toFixed(2).replace(".", ",")} demi-ton). ${result.extra} trames voisées en plus. ${result.browserFrames} trames ici, ${result.offlineFrames} hors ligne.${lag}`;
+  }
+
+  function showTakeNumbers() {
+    if (!take?.melody) return;
+    const melody = take.melody;
+    const lines = [
+      `${take.live ? "En cours" : "Prise finale (enregistrement entier ré-analysé)"} : hauteur du milieu ${hz(melody.middle)}, ${melody.voicedCount} trames voisées, ${melody.roughCount} rauques, sur ${melody.frames.length}.`,
+      `Voix de ${seconds(melody.start)} à ${seconds(melody.end)}.`,
+    ];
+    if (!take.live && take.liveFrames) {
+      lines.push(`En direct : ${take.liveFrames.count} trames suivies, dont ${take.liveFrames.voiced} voisées ; ${percent(take.liveFrames.agree)} des trames voisées dans les deux analyses à moins d’un demi-ton.`);
+    }
+    if (reference.melody?.middle && melody.middle) {
+      lines.push(`Écart entre les deux voix : ${semitones(melody.middle, reference.melody.middle).toFixed(1).replace(".", ",")} demi-tons (chaque ligne est dessinée autour de son propre milieu).`);
+    }
+    listNumbers("take-numbers", lines);
+  }
+
+  // Playback with the marker in sync.
+  function stopPlayback() {
+    familyVoice.pause();
+    childVoice.pause();
+    for (const button of Object.values(buttons)) delete button.dataset.playing;
+    playing = null;
+    requestRender();
+  }
+
+  async function play(who, audio, button, from = 0) {
+    stopPlayback();
+    playing = { who, audio };
+    button.dataset.playing = "true";
+    try {
+      audio.currentTime = from;
+      await audio.play();
+      requestRender();
+    } catch (error) {
+      if (error.name === "AbortError" || playing?.audio !== audio) return;
+      stopPlayback();
+      setStatus("Son indisponible.");
+    }
+  }
+
+  familyVoice.addEventListener("ended", stopPlayback);
+  childVoice.addEventListener("ended", stopPlayback);
+  buttons.reference.addEventListener("click", () => play("reference", familyVoice, buttons.reference));
+  buttons.name.addEventListener("click", () => play("reference", familyVoice, buttons.name, reference.nameStart));
+  buttons.replay.addEventListener("click", () => play("take", childVoice, buttons.replay));
+
+  // Recording: the line grows while the child speaks, then the whole take is analysed again.
+  function appendLive(reply) {
+    if (!liveRaw) return;
+    liveRaw.pitch.push(...reply.pitch);
+    liveRaw.confidence.push(...reply.confidence);
+    liveRaw.loudness.push(...reply.loudness);
+    engine.pushMs.push(reply.runMs);
+    engine.frames = liveRaw.pitch.length;
+    take.melody = describe(liveRaw);
+    take.head = liveRaw.pitch.length * FRAME_SECONDS;
+    if (liveAnchor === null && take.melody.start !== null) liveAnchor = referenceAnchor() - take.melody.start;
+    // Stop on its own after a pause that follows the voice: a small child need not find the stop button.
+    if (take.melody.voicedCount >= 6 && take.head - take.melody.end > STOP_AFTER_SILENCE && captureState === "recording") {
+      finishRecording();
+    }
+    requestRender();
+  }
+
+  function finishRecording() {
+    if (!recorder) return;
+    captureState = "finishing";
+    updateControls();
+    recorder.stop();
+  }
+
+  async function showTake(next, current) {
+    const live = take;
+    const liveMelody = live?.melody;
+    const startOffset = live ? takeOffset(performance.now()) : null;
+    try {
+      const result = await tracker.detect(next.samples, VOICE_RANGE);
+      if (captureNumber !== current) {
+        URL.revokeObjectURL(next.url);
+        return;
+      }
+      engine.detectMs.push(result.runMs);
+      if (take?.url) URL.revokeObjectURL(take.url);
+      const melody = describe(result);
+      let liveFrames = null;
+      if (liveRaw?.pitch.length) {
+        let both = 0;
+        let agree = 0;
+        liveRaw.confidence.forEach((confidence, index) => {
+          if (confidence < 0.5 || index >= result.confidence.length || result.confidence[index] < 0.5) return;
+          both++;
+          if (Math.abs(semitones(liveRaw.pitch[index], result.pitch[index])) <= 0.5) agree++;
+        });
+        liveFrames = { count: liveRaw.pitch.length, voiced: liveMelody?.voicedCount ?? 0, agree: both ? agree / both : 0 };
+      }
+      take = { melody, raw: result, yin: yinFrequencies(next.samples), live: false, url: next.url, liveFrames, head: melody.duration };
+      liveRaw = null;
+      childVoice.src = next.url;
+      glide = startOffset !== null && melody.start !== null ? { from: startOffset, started: performance.now() } : null;
+      captureState = "idle";
+      recorder = null;
+      document.body.dataset.take = "final";
+      setStatus(melody.voicedCount >= 4 ? "" : "Je n’entends pas bien ta voix. Plus près du micro ?");
+      describeCanvas();
+      showTakeNumbers();
+      showEngine();
+      renderTech();
+    } catch (error) {
+      if (captureNumber === current) microphoneError(error);
+      URL.revokeObjectURL(next.url);
+      return;
+    }
+    updateControls();
+    requestRender();
+  }
+
+  function microphoneError(error) {
+    recorder = null;
+    captureState = "idle";
+    liveRaw = null;
+    if (take?.live) take = null;
+    if (error?.name === "NotAllowedError") setStatus("Autorise le micro.");
+    else if (error?.name === "NotFoundError") setStatus("Branche un micro.");
+    else if (error?.message === "Recording too short") setStatus("Encore une fois ?");
+    else setStatus("Micro indisponible.");
+    updateControls();
+    requestRender();
+  }
+
+  async function recordAttempt() {
+    if (recorder) {
+      finishRecording();
+      return;
+    }
+    if (captureState !== "idle" || !tracker) return;
+    stopPlayback();
+    const current = ++captureNumber;
+    captureState = "starting";
+    setStatus("Le micro s’ouvre…");
+    updateControls();
+    let resampler = null;
+    let stream = null;
+    try {
+      stream = await tracker.startStream({
+        ...VOICE_RANGE,
+        onFrames(reply) {
+          if (captureNumber === current) appendLive(reply);
+        },
+      });
+      const session = await startRecording({
+        audio: { channelCount: 1, echoCancellation: false, noiseSuppression: false, autoGainControl: false },
+        maxDuration: MAX_RECORDING_MS,
+        onChunk(chunk, inputRate) {
+          if (captureNumber !== current) return;
+          resampler ??= new StreamResampler(inputRate);
+          engine.inputRate = inputRate;
+          stream.push(resampler.push(chunk));
+        },
+        onComplete(next) {
+          stream?.close();
+          if (captureNumber === current) showTake(next, current);
+          else URL.revokeObjectURL(next.url);
+        },
+        onError(error) {
+          stream?.close();
+          if (captureNumber === current) microphoneError(error);
+        },
+      });
+      if (captureNumber !== current || captureState !== "starting") {
+        session.cancel();
+        stream.close();
+        return;
+      }
+      recorder = session;
+      byId("microphone-settings").textContent = "Réglages demandés : echoCancellation, noiseSuppression et autoGainControl désactivés.\n"
+        + "Réglages obtenus (track.getSettings()) :\n" + JSON.stringify(session.settings, null, 2)
+        + `\nFréquence du contexte audio : ${session.inputRate} Hz, ré-échantillonné à ${SAMPLE_RATE} Hz pour le modèle.`;
+      liveRaw = { pitch: [], confidence: [], loudness: [] };
+      liveAnchor = null;
+      glide = null;
+      take = { melody: null, live: true, head: 0 };
+      delete document.body.dataset.take;
+      captureState = "recording";
+      setStatus("Je t’écoute…");
+      updateControls();
+      requestRender();
+    } catch (error) {
+      stream?.close();
+      if (captureNumber === current) microphoneError(error);
+    }
+  }
+
+  buttons.record.addEventListener("click", recordAttempt);
+
+  function cancelCapture() {
+    ++captureNumber;
+    recorder?.cancel();
+    recorder = null;
+    liveRaw = null;
+    if (take?.live) take = null;
+    if (captureState !== "idle") setStatus("");
+    captureState = "idle";
+    stopPlayback();
+    updateControls();
+  }
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) cancelCapture();
+  });
+  window.addEventListener("pagehide", cancelCapture);
+
+  // Picture switches.
+  function setStyle(next) {
+    style = next;
+    byId("style-line").setAttribute("aria-pressed", String(next === "line"));
+    byId("style-bubbles").setAttribute("aria-pressed", String(next === "bubbles"));
+    requestRender();
+  }
+  byId("style-line").addEventListener("click", () => setStyle("line"));
+  byId("style-bubbles").addEventListener("click", () => setStyle("bubbles"));
+  byId("zoom").addEventListener("click", () => {
+    zoom = !zoom;
+    byId("zoom").setAttribute("aria-pressed", String(zoom));
+    requestRender();
+  });
+  for (const input of document.querySelectorAll("input[name=align]")) {
+    input.addEventListener("change", () => {
+      const before = take?.melody && !take.live ? takeOffset(performance.now()) : null;
+      alignment = input.value;
+      if (before !== null) glide = { from: before, started: performance.now() };
+      requestRender();
+    });
+  }
+  new ResizeObserver(() => {
+    requestRender();
+    renderTech();
+  }).observe(document.body);
+  byId("parents").addEventListener("toggle", renderTech);
+
+  // Start: decode the clip, then track it in the browser (or fall back to the offline file).
+  legend("legend-reference", GREEN, true);
+  legend("legend-take", RED, false);
+  try {
+    tracker = new PitchTracker();
+    tracker.ready.then((reply) => {
+      engine.loadMs = reply.loadMs;
+      showEngine();
+    }, (error) => {
+      trackerError = error.message;
+      showEngine();
+      updateControls();
+    });
+  } catch (error) {
+    trackerError = error.message;
+  }
+  showEngine();
+  updateControls();
+  requestRender();
+
+  try {
+    const samples = await decodeClip(familyVoice.src);
+    reference.yin = yinFrequencies(samples);
+    let result = null;
+    try {
+      if (!tracker) throw new Error(trackerError);
+      result = await tracker.detect(samples, { fmin: offlineTracker.fmin, fmax: offlineTracker.fmax });
+      engine.detectMs.push(result.runMs);
+      reference.source = "browser";
+    } catch (error) {
+      trackerError ??= error.message;
+      const frames = clip.offline.hz.length;
+      result = { pitch: clip.offline.hz, confidence: clip.offline.confidence, loudness: loudnessOf(samples, frames) };
+      reference.source = "offline";
+      setStatus("La voix d’ông ngoại vient du fichier hors ligne ; le micro attend le suivi local.");
+    }
+    reference.raw = result;
+    reference.melody = describe(result);
+    reference.offline = clip.offline;
+    if (clip.syllableStart !== null) {
+      reference.nameStart = clip.syllableStart;
+      reference.nameSource = "manual";
+    } else {
+      reference.nameStart = estimateNameStart(reference.melody);
+      reference.nameSource = reference.nameStart === null ? null : "estimate";
+    }
+    showAgreement(reference.source === "browser" ? compareWithOffline(result, clip.offline) : null);
+    showReferenceNumbers();
+    showEngine();
+    describeCanvas();
+    document.body.dataset.state = "ready";
+  } catch (error) {
+    setStatus("La voix d’ông ngoại n’a pas pu être chargée.");
+    document.body.dataset.state = "error";
+  }
+  updateControls();
+  renderTech();
+  requestRender();
+</script>

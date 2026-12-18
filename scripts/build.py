@@ -7,7 +7,9 @@ The song audio goes into the page as a data URI. The images stay as files in dis
 The animal pages read anki/animal.json; its pictures and sounds stay as files in dist/anki.
 Each page gets the picture navigation of src/nav.html in place of __NAV__.
 The Claude artifact host wraps the page in a document itself. Any other host needs --standalone.
-Use --practice to include the local pronunciation game.
+Use --practice to include the local pronunciation game (dist/prononciation.html) and the melody experiment
+(dist/melodie.html: the pitch of ông ngoại's family clips from anki/pitch.json, and SwiftF0 in the browser once
+scripts/prepare_pitch.py has put its runtime in dist/pitch).
 Usage: python3 scripts/build.py [--standalone] [--practice]
 """
 
@@ -73,7 +75,23 @@ def main() -> None:
         practice = (ROOT / "src" / "prononciation.html").read_text()
         practice = practice.replace("__PRACTICE_CARDS__", json.dumps(cards, ensure_ascii=False))
         write(practice, "prononciation.html")
-        for name in ("practice-audio.js", "microphone-worklet.js", "whisper-worker.js"):
+
+        offline = json.loads((ROOT / "anki" / "pitch.json").read_text())
+        clips = []
+        for animal in animals:
+            pitch = offline["clips"].get(str(animal["id"]))
+            if not animal["audio"].startswith("voice/") or pitch is None:
+                continue
+            clip = {field: animal[field] for field in ("id", "fr", "vi", "thumbnail", "image", "audio")}
+            clip["syllableStart"] = PRACTICE_SYLLABLE_STARTS.get(animal["fr"])
+            clip["offline"] = {"hz": pitch["hz"], "confidence": pitch["confidence"]}
+            clips.append(clip)
+        clips.sort(key=lambda clip: (clip["syllableStart"] is None, clip["fr"]))
+        tracker = {key: offline[key] for key in ("tracker", "fmin", "fmax")}
+        melody = (ROOT / "src" / "melodie.html").read_text().replace("__TRACKER__", json.dumps(tracker))
+        write(melody.replace("__MELODY_CLIPS__", json.dumps(clips, ensure_ascii=False)), "melodie.html")
+        scripts = ("practice-audio.js", "microphone-worklet.js", "whisper-worker.js")
+        for name in scripts + ("pitch-tracker.js", "pitch-worker.js"):
             shutil.copy(ROOT / "src" / name, DIST / name)
 
     shutil.copytree(ROOT / "assets" / "story", DIST / "story", dirs_exist_ok=True)

@@ -26,12 +26,18 @@ function frameFrequency(samples, offset, differences) {
   return null;
 }
 
-export function pitchContour(samples) {
+// One reading every 15 ms (240 samples), in Hz, or null where YIN finds no pitch.
+export function yinFrequencies(samples) {
   const differences = new Float32Array(230);
   const frequencies = [];
   for (let offset = 0; offset + 630 <= samples.length; offset += 240) {
     frequencies.push(frameFrequency(samples, offset, differences));
   }
+  return frequencies;
+}
+
+export function pitchContour(samples) {
+  const frequencies = yinFrequencies(samples);
   const voiced = frequencies.filter(value => value !== null).sort((a, b) => a - b);
   if (voiced.length < 4) return [];
   const median = voiced[Math.floor(voiced.length / 2)];
@@ -103,7 +109,9 @@ async function makeTake(chunks, inputRate) {
   return { samples, pitch: pitchContour(samples), url: URL.createObjectURL(waveFile(samples)) };
 }
 
-export async function startRecording({ onComplete, onError }) {
+// onChunk, when given, receives each block of microphone samples at the context rate while recording.
+// audio holds the getUserMedia constraints; the result also reports the track settings the device chose.
+export async function startRecording({ onComplete, onError, onChunk, audio = { channelCount: 1 }, maxDuration = 3200 }) {
   if (!navigator.mediaDevices?.getUserMedia) throw new Error("Microphone unavailable");
   const context = new AudioContext();
   const inputRate = context.sampleRate;
@@ -133,7 +141,7 @@ export async function startRecording({ onComplete, onError }) {
   try {
     await context.resume();
     if (cancelled) throw new Error("Recording cancelled");
-    stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1 } });
+    stream = await navigator.mediaDevices.getUserMedia({ audio });
     if (cancelled) throw new Error("Recording cancelled");
     await context.audioWorklet.addModule(new URL("./microphone-worklet.js", import.meta.url));
     if (cancelled) throw new Error("Recording cancelled");
@@ -143,6 +151,7 @@ export async function startRecording({ onComplete, onError }) {
       if (cancelled) return;
       if (data !== null) {
         chunks.push(data);
+        onChunk?.(data, inputRate);
         return;
       }
       release();
@@ -160,8 +169,9 @@ export async function startRecording({ onComplete, onError }) {
     };
     microphone.connect(processor);
     processor.connect(context.destination); // The worklet leaves its output silent.
-    timeout = setTimeout(stop, 3200);
-    return { stop, cancel };
+    timeout = setTimeout(stop, maxDuration);
+    const settings = stream.getAudioTracks()[0]?.getSettings?.() ?? {};
+    return { stop, cancel, settings, inputRate };
   } catch (error) {
     cancel();
     throw error;
