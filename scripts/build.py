@@ -48,7 +48,7 @@ def main() -> None:
     write(page, "chanson.html")
 
     # The landing page shows every page of the nav but itself, each as a large picture with its name.
-    links = re.findall(r'<a href="([^"]+)" aria-label="([^"]+)">(.*?)</a>', (ROOT / "src" / "nav.html").read_text())
+    links = re.findall(r'<a href="([^"]+)" aria-label="([^"]+)"[^>]*>(.*?)</a>', navigation())
     tiles = "\n    ".join(
         f'<a href="{href}"><span class="tile">{inner}</span>{label}</a>'
         for href, label, inner in links
@@ -83,10 +83,14 @@ def main() -> None:
         write(template.replace("__STORY__", json.dumps(story, ensure_ascii=False)), name)
 
 
-def write(page: str, name: str) -> None:
+def navigation() -> str:
     nav = (ROOT / "src" / "nav.html").read_text()
     before, practice_link, after = nav.split("<!-- local practice -->")
-    nav = before + (practice_link if "--practice" in sys.argv else "") + after
+    return before + (practice_link if "--practice" in sys.argv else "") + after
+
+
+def write(page: str, name: str) -> None:
+    nav = navigation()
     current = f'href="{name}"'
     assert nav.count(current) == 1, f"no nav link for {name}"
     page = page.replace("__NAV__", nav.replace(current, f'{current} aria-current="page"'))
