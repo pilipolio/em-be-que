@@ -23,7 +23,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build the page
-        run: python3 scripts/build.py --standalone
+        run: python3 scripts/build.py --standalone --practice
+      - name: Prepare the speech model for browser transcription
+        run: python3 scripts/prepare_whisper.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
