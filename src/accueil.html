@@ -1,0 +1,56 @@
+<meta charset="utf-8">
+<title>Em bé quê</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>
+  /* Landing page: the same pictures as the navigation, large, with the page name under each. */
+  :root {
+    color-scheme: light;
+    --paper: #f5eedc;
+    --paper-deep: #eadfc4;
+    --ink: #221c18;
+    --muted: #6d6152;
+    --line: #c9ba98;
+    --red: #c0392b;
+    --green: #2f6b4f;
+    --font: "Be Vietnam Pro", system-ui, -apple-system, "Helvetica Neue", sans-serif;
+  }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font);
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 20px 32px;
+  }
+  .page { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; text-align: center; }
+  h1 { margin: 0; font-size: clamp(1.6rem, 6vw, 2.4rem); color: var(--red); }
+  .home { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 3vw, 24px); }
+  @media (min-width: 600px) { .home { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .home a {
+    display: flex; flex-direction: column; gap: 8px;
+    color: var(--ink); text-decoration: none; font-weight: 600; font-size: clamp(0.95rem, 3.5vw, 1.15rem);
+    touch-action: manipulation;
+  }
+  .home .tile {
+    display: flex; aspect-ratio: 1; overflow: hidden;
+    border: 3px solid var(--line); border-radius: 20px; background: #fff;
+    transition: transform 150ms ease, border-color 150ms ease;
+  }
+  .home a:hover .tile { transform: translateY(-3px); border-color: var(--ink); }
+  .home a:focus-visible { outline: none; }
+  .home a:focus-visible .tile { outline: 4px solid var(--green); outline-offset: 3px; }
+  .home img { flex: 1; min-width: 0; height: 100%; object-fit: cover; display: block; }
+  .home img + img { border-left: 3px solid var(--line); }
+  .home .card-back { flex: 1; display: grid; place-items: center; background: var(--paper-deep); }
+  .home .card-back svg { width: 62%; color: var(--red); opacity: 0.85; }
+  @media (prefers-reduced-motion: reduce) { .home .tile { transition: none; } .home a:hover .tile { transform: none; } }
+</style>
+
+<div class="page">
+  <h1 lang="vi">Em bé quê</h1>
+  <nav class="home" aria-label="Pages">
+    __TILES__
+  </nav>
+</div>

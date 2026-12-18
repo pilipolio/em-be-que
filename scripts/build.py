@@ -1,4 +1,5 @@
-"""Build dist/index.html (the song), dist/animaux.html (the animal game) and dist/imagier.html (all animals),
+"""Build dist/index.html (the landing page: big pictures of the pages of src/nav.html), dist/chanson.html (the song),
+dist/animaux.html (the animal game), dist/imagier.html (all animals),
 dist/memoire.html (memory game with the family voices),
 and one page per story told by bà (STORIES, from story/<name>.json).
 
@@ -11,6 +12,7 @@ Usage: python3 scripts/build.py [--standalone]
 
 import base64
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -40,7 +42,16 @@ def main() -> None:
     (DIST / "img").mkdir(parents=True, exist_ok=True)
     for name in credits:
         shutil.copy(ROOT / "assets" / "img" / name, DIST / "img" / name)
-    write(page, "index.html")
+    write(page, "chanson.html")
+
+    # The landing page shows every page of the nav but itself, each as a large picture with its name.
+    links = re.findall(r'<a href="([^"]+)" aria-label="([^"]+)">(.*?)</a>', (ROOT / "src" / "nav.html").read_text())
+    tiles = "\n    ".join(
+        f'<a href="{href}"><span class="tile">{inner}</span>{label}</a>'
+        for href, label, inner in links
+        if href != "index.html"
+    )
+    write((ROOT / "src" / "accueil.html").read_text().replace("__TILES__", tiles), "index.html")
 
     animals = json.loads((ROOT / "anki" / "animal.json").read_text())
     shutil.copytree(ROOT / "assets" / "anki", DIST / "anki", dirs_exist_ok=True)
