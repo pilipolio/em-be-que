@@ -7,7 +7,8 @@ The song audio goes into the page as a data URI. The images stay as files in dis
 The animal pages read anki/animal.json; its pictures and sounds stay as files in dist/anki.
 Each page gets the picture navigation of src/nav.html in place of __NAV__.
 The Claude artifact host wraps the page in a document itself. Any other host needs --standalone.
-Usage: python3 scripts/build.py [--standalone]
+Use --practice to include the local pronunciation game.
+Usage: python3 scripts/build.py [--standalone] [--practice]
 """
 
 import base64
@@ -20,6 +21,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 STORIES = {"histoire.html": "hat-de", "histoire-oiseau.html": "chim-nho"}
+# Each offset marks the start of the animal name in its family recording.
+PRACTICE_SYLLABLE_STARTS = {"éléphant": 0.73, "cheval": 0.61, "lapin": 0.52, "cochon": 0.265}
 STANDALONE_HEAD = (
     '<!doctype html>\n<html lang="fr">\n<head>\n<meta charset="utf-8">\n'
     '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
@@ -60,6 +63,19 @@ def main() -> None:
         page = (ROOT / "src" / name).read_text()
         write(page.replace("__ANIMALS__", json.dumps(animals, ensure_ascii=False)), name)
 
+    if "--practice" in sys.argv:
+        by_name = {animal["fr"]: animal for animal in animals}
+        cards = []
+        for name, start in PRACTICE_SYLLABLE_STARTS.items():
+            animal = by_name[name]
+            card = {field: animal[field] for field in ("fr", "vi", "thumbnail", "image", "audio")}
+            cards.append({**card, "syllableStart": start})
+        practice = (ROOT / "src" / "prononciation.html").read_text()
+        practice = practice.replace("__PRACTICE_CARDS__", json.dumps(cards, ensure_ascii=False))
+        write(practice, "prononciation.html")
+        for name in ("practice-audio.js", "microphone-worklet.js", "whisper-worker.js"):
+            shutil.copy(ROOT / "src" / name, DIST / name)
+
     shutil.copytree(ROOT / "assets" / "story", DIST / "story", dirs_exist_ok=True)
     template = (ROOT / "src" / "histoire.html").read_text()
     for name, story_name in STORIES.items():
@@ -69,6 +85,8 @@ def main() -> None:
 
 def write(page: str, name: str) -> None:
     nav = (ROOT / "src" / "nav.html").read_text()
+    before, practice_link, after = nav.split("<!-- local practice -->")
+    nav = before + (practice_link if "--practice" in sys.argv else "") + after
     current = f'href="{name}"'
     assert nav.count(current) == 1, f"no nav link for {name}"
     page = page.replace("__NAV__", nav.replace(current, f'{current} aria-current="page"'))

@@ -2,19 +2,19 @@
 
 ## Why
 
-Ông says *con voi* (elephant). The family sometimes hears “con zoi” when the child repeats it.
+ông ngoại says *con voi* (elephant). The family sometimes hears “con zoi” when the child repeats it.
 A pre-reader needs a clue she can use on her own.
 
 ## What
 
-Try one elephant card in a separate game on localhost. Use Ông’s recording as the family model.
+Try one elephant card in a separate game on localhost. Use ông ngoại’s recording as the family model.
 
 | The child can | What she hears or sees |
 | --- | --- |
-| Tap the speaker | Ông says *con voi*. A second button plays *voi* alone. |
+| Tap the speaker | ông ngoại says *con voi*. A second button plays *voi* alone. |
 | Try the first sound | A mouth picture shows the upper teeth touching the lower lip for *v*. |
 | Record and replay | Two lines show how each voice rises and falls around its own middle pitch. |
-| Try the ending again | An arrow shows a clear rise or fall when Ông’s ending stays near level. |
+| Try the ending again | An arrow shows a clear rise or fall when ông ngoại’s ending stays near level. |
 
 ## How
 
@@ -33,11 +33,11 @@ Use the recording for listening practice. Keep machine transcription in the pare
 
 ## Prototype tests
 
-PhoWhisper Tiny recognized Ông’s recording. Neither model identified the intended words of the synthetic pair.
+PhoWhisper Tiny recognized ông ngoại’s recording. Neither model identified the intended words of the synthetic pair.
 
 | Input | Whisper Tiny | PhoWhisper Tiny |
 | --- | --- | --- |
-| [Ông’s recording](../assets/anki/voice/1733736382285.m4a) | Con, con, con. | con voi. |
+| [ông ngoại’s recording](../assets/anki/voice/1733736382285.m4a) | Con, con, con. | con voi. |
 | Synthetic *con voi*, with /v/ | Vào tên. | tôi vô. |
 | Synthetic “con zoi,” with /z/ | Thôi | tôi. |
 
